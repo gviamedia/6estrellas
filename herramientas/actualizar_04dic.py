@@ -212,6 +212,50 @@ articulo("problemas/xbox-one-ps4.html",
          title="¿GTA 6 se puede jugar en PS4? No, y en Xbox One solo en la nube",
          h1="¿Se puede jugar GTA 6 en PS4 o Xbox One?")
 
+# ---------------------------------------------------------------- sin internet (mejora para subir posiciones, 04/12 tarde)
+PS_HELP = "https://www.playstation.com/es-es/support/games/gta-vi-game/"
+PS_SHARE = "https://www.playstation.com/es-es/support/account/ps5-console-sharing-offline-play/"
+SIN_INTERNET = """<h2>Jugar sin conexión</h2>
+<p>La ficha de la PlayStation Store de España indica que es compatible con el juego offline. La tienda de Xbox avisa de que algunas funciones pueden requerir conexión o una cuenta de Rockstar Games. La campaña es lo único que hay: GTA 6 no tiene modo online (ver <a href="../novedades/gta-6-online.html">estado de GTA 6 Online</a>).</p>
+<h2>Cómo prepararlo en PS5</h2>
+<p>Hazlo con internet, antes de desconectarte, y con la cuenta que compró el juego:</p>
+<ol>
+<li>Ve a <strong>Ajustes › Usuarios y cuentas › Otros › Compartir consola y juego sin conexión</strong>.</li>
+<li>Elige <strong>Habilitar</strong>.</li>
+<li>Abre GTA 6 una vez con conexión para comprobar que arranca.</li>
+</ol>
+<p>Según PlayStation, esta opción viene activada en la primera PS5 en la que iniciaste sesión, y solo puede estar activa en una consola a la vez. Si juegas con otro usuario de la consola, la cuenta propietaria tiene que tenerla activada en esa PS5.</p>
+<h2>Cómo prepararlo en Xbox Series X|S</h2>
+<ol>
+<li>Ve a <strong>Configuración › Personalización › Mi Xbox principal</strong>.</li>
+<li>Elige <strong>Convertir en mi Xbox principal</strong>.</li>
+</ol>
+<p>Según Shacknews, solo se puede cambiar la Xbox principal cinco veces al año.</p>
+<h2>¿Te echa a la hora sin internet?</h2>
+<p><span class="chip warn">Sin confirmar</span> Una web francesa, Gamewave, contó el 18 de noviembre, antes del lanzamiento, que en su prueba la PS5 pedía volver a verificar la licencia tras unos 60 minutos sin conexión. games.gg dice que esa reconexión cada hora no está confirmada y no lo hemos visto en ninguna fuente oficial. Lo que sí explicó Sony, según GTA Boom, es que los juegos digitales necesitan una comprobación en línea tras la compra y que después la licencia queda permanente. Si te pasa, conéctate un momento y vuelve a desconectarte.</p>
+<h2>Descargarlo sí exige internet</h2>
+<p>La edición física no trae disco: es una caja con un código de descarga (ver <a href="../problemas/edicion-fisica-sin-disco.html">edición física sin disco</a>). Siempre hay que bajar el juego entero, que ocupa unos 212 GB según las fuentes citadas (la cifra varía con la versión; ver <a href="../problemas/tamano-descarga.html">cuánto ocupa</a>). Las actualizaciones también necesitan conexión, y conviene instalarlas: la del 30 de noviembre corrige muchos fallos (ver <a href="../novedades/actualizaciones-parches.html">parches</a>).</p>
+<h2>Qué no funciona sin internet</h2>
+<ul>
+<li>Descargar el juego y sus actualizaciones.</li>
+<li>Jugar en la nube (Xbox Cloud Gaming), que siempre necesita conexión. Ver <a href="../problemas/xbox-one-ps4.html">GTA 6 en PS4 y Xbox One</a>.</li>
+<li>Las funciones que piden cuenta de Rockstar, según la tienda de Xbox.</li>
+</ul>
+<h2>Si PlayStation Network falla</h2>
+<p>Con «Compartir consola y juego sin conexión» activado puedes jugar aunque PSN esté caído. Si aun así no arranca, revisa las <a href="../problemas/no-carga-errores.html">soluciones cuando GTA 6 no carga</a> y la <a href="../problemas/psn-caido-inicio-sesion.html">página de PSN caído</a>.</p>"""
+
+articulo("preguntas/jugar-sin-internet.html",
+         desc="Sí: GTA 6 se juega sin internet una vez descargado. Cómo activarlo en PS5 y Xbox paso a paso, qué pasa con la licencia y qué no funciona sin conexión.",
+         answer="Sí. Es un juego para un jugador y la PlayStation Store lo marca como compatible con juego sin conexión. Para que funcione, activa antes «Compartir consola y juego sin conexión» en PS5 o «Mi Xbox principal» en Xbox. Lo que sí necesita internet es descargarlo, también con la edición física, y las actualizaciones.",
+         chip=("ok", "Según las fuentes citadas"),
+         body=SIN_INTERNET,
+         add_sources=[(PS_SHARE, "PlayStation: cómo activar Compartir consola y juego sin conexión"),
+                      (PS_HELP, "PlayStation: solución de problemas de GTA VI"),
+                      ("https://www.shacknews.com/article/151439/how-to-play-gta6-offline", "Shacknews: cómo jugar a GTA 6 sin conexión (19-11-2026)"),
+                      ("https://games.gg/grand-theft-auto-vi/guides/can-you-play-grand-theft-auto-6-offline/", "games.gg: ¿se puede jugar a GTA 6 sin conexión?"),
+                      ("https://gamewave.fr/gta-6/gta-6-peut-on-jouer-hors-ligne-sans-connexion-internet/", "Gamewave (francés): prueba sin conexión en PS5 (18-11-2026)"),
+                      ("https://www.gtaboom.com/sony-playstation-30-day-drm-timer-explained-9a9a", "GTA Boom: Sony explica la comprobación de licencia de los juegos digitales")])
+
 # ---------------------------------------------------------------- enlaces e índices con el título o la descripción antiguos
 for p in ROOT.rglob("*.html"):
     rel = p.relative_to(ROOT).as_posix()
@@ -228,3 +272,4 @@ for p in ROOT.rglob("*.html"):
     if s != s0:
         escribir(rel, s)
 print("títulos cambiados:", len(cambios_titulo), "descripciones:", len(cambios_desc))
+

@@ -252,23 +252,51 @@ dict(es="preguntas/idioma-espanol.html", en="questions/languages.html",
  related=["questions/play-offline.html", "pc-online/price-editions.html", "questions/first-person-mode.html"]),
 
 dict(es="preguntas/jugar-sin-internet.html", en="questions/play-offline.html",
- title="Can You Play GTA 6 Offline? Yes, After the Download",
+ reviewed=DEC04,
+ title="Can You Play GTA 6 Offline? Yes — How to Set It Up on PS5 and Xbox",
  h1="Can you play GTA 6 offline?",
- desc="GTA 6 is single-player and supports offline play, but you need internet to download it, even if you buy the physical edition.",
- chip=PART,
- answer="Yes. It's a single-player game and the PlayStation Store lists it as supporting offline play. But you need internet to download it, even with the physical edition.",
+ desc="Yes, GTA 6 plays offline once downloaded. How to set up offline play on PS5 and Xbox step by step, the license check, and what doesn't work offline.",
+ chip=OK,
+ answer="Yes. It's a single-player game and the PlayStation Store lists it as supporting offline play. Turn on Console Sharing and Offline Play on PS5, or set your home Xbox, before you disconnect. You do need internet to download it, even with the physical edition, and for updates.",
  body="""<h2>Playing offline</h2>
-<p>The PlayStation Store listing marks GTA 6 as compatible with offline play. The Xbox Store notes that some features may require an internet connection and signing up for a Rockstar Games account.</p>
+<p>The PlayStation Store listing marks GTA 6 as compatible with offline play. The Xbox Store notes that some features may require an internet connection and a Rockstar Games account. The campaign is all there is: GTA 6 has no online mode (see <a href="../pc-online/gta-6-online.html">GTA 6 Online status</a>).</p>
+<h2>How to set it up on PS5</h2>
+<p>Do this while connected, on the account that bought the game:</p>
+<ol>
+<li>Go to <strong>Settings › Users and Accounts › Other › Console Sharing and Offline Play</strong>.</li>
+<li>Select <strong>Enable</strong>.</li>
+<li>Launch GTA 6 once while online to check it starts.</li>
+</ol>
+<p>According to PlayStation, the setting is on by default on the first PS5 you signed in on, and it can only be active on one console at a time. If someone else plays on your PS5, the owning account needs it turned on for that console.</p>
+<h2>How to set it up on Xbox Series X|S</h2>
+<ol>
+<li>Go to <strong>Settings › Personalization › My home Xbox</strong>.</li>
+<li>Select <strong>Make this my home Xbox</strong>.</li>
+</ol>
+<p>Shacknews notes you can only change your home Xbox five times a year.</p>
+<h2>Does it kick you out after an hour offline?</h2>
+<p><span class="chip warn">Unconfirmed</span> French site Gamewave reported on November 18, before launch, that its PS5 asked to re-verify the license after about 60 minutes offline. games.gg says an hourly reconnection isn't confirmed, and we haven't seen it in any official source. What Sony did explain, per GTA Boom, is that digital games need one online check after purchase, after which the license becomes permanent. If it happens to you, reconnect briefly and go offline again.</p>
 <h2>Downloading requires internet</h2>
-<p>The physical edition has no disc: the box contains a download code, according to Rockstar. You always have to download the full game, and Rockstar says it needs up to 212 GB of free space depending on your console. See <a href="../issues/download-size.html">GTA 6 download size</a>.</p>
+<p>The physical edition has no disc: the box contains a download code (see <a href="../issues/physical-edition-no-disc.html">physical edition, no disc</a>). You always download the full game, and Rockstar says it needs up to 212 GB of free space depending on your console (see <a href="../issues/download-size.html">download size</a>). Updates need a connection too, and they're worth installing: the November 30 one fixes a lot (see <a href="../pc-online/patch-notes-updates.html">patch notes</a>).</p>
+<h2>What doesn't work offline</h2>
+<ul>
+<li>Downloading the game and its updates.</li>
+<li>Cloud play (Xbox Cloud Gaming), which always needs a connection. See <a href="../issues/ps4-xbox-one.html">GTA 6 on PS4 and Xbox One</a>.</li>
+<li>Features that require a Rockstar account, according to the Xbox Store.</li>
+</ul>
 <h2>If PlayStation Network is down</h2>
-<p>If the game won't start because of a network problem, check <a href="../issues/not-loading-fixes.html">what to do when GTA 6 won't load</a>. Looking for multiplayer? Here's the <a href="../pc-online/gta-6-online.html">status of GTA 6 Online</a>.</p>""",
+<p>With Console Sharing and Offline Play on, you can play even when PSN is down. If it still won't start, check <a href="../issues/not-loading-fixes.html">what to do when GTA 6 won't load</a> and <a href="../issues/psn-down.html">PSN outages</a>.</p>""",
  sources=[("https://store.playstation.com/es-es/product/EP1004-PPSA01547_00-GTAVISTANDARD001/", "PlayStation Store listing for GTA VI (Spain)"),
           ("https://www.xbox.com/es-es/games/store/grand-theft-auto-vi/9p3h4968grsm", "Xbox Store listing for GTA VI (Spain)"),
+          ("https://www.playstation.com/en-us/support/account/ps5-console-sharing-offline-play/", "PlayStation: how to turn on PS5 Console Sharing and Offline Play"),
+          ("https://www.playstation.com/en-us/support/games/gta-vi-game/", "PlayStation: Grand Theft Auto VI game troubleshooting"),
+          ("https://www.shacknews.com/article/151439/how-to-play-gta6-offline", "Shacknews: How to play GTA 6 offline (Nov 19, 2026)"),
+          ("https://games.gg/grand-theft-auto-vi/guides/can-you-play-grand-theft-auto-6-offline/", "games.gg: Can you play Grand Theft Auto 6 offline?"),
+          ("https://gamewave.fr/gta-6/gta-6-peut-on-jouer-hors-ligne-sans-connexion-internet/", "Gamewave (French): offline test on PS5 (Nov 18, 2026)"),
+          ("https://www.gtaboom.com/sony-playstation-30-day-drm-timer-explained-9a9a", "GTA Boom: Sony explains the digital license check"),
           (RS_ED, "Rockstar Support: GTA VI platforms, editions and versions"),
           (RS_INST, "Rockstar Support: GTA VI installation requirements")],
- related=["issues/physical-edition-no-disc.html", "issues/download-size.html", "pc-online/gta-6-online.html"]),
-
+ related=["issues/physical-edition-no-disc.html", "issues/psn-down.html", "pc-online/gta-6-online.html"]),
 dict(es="preguntas/notas-analisis.html", en="questions/review-scores.html",
  title="GTA 6 Metacritic Score: 99 — Review Roundup",
  h1="What is GTA 6's review score?",

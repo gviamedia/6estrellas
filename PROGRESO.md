@@ -3,6 +3,7 @@
 Estado a 04/12/2026. Todo lo descrito como "hecho" está publicado en `main` y comprobado en vivo.
 
 ## Hecho
+- **Posicionamiento diario (desde el 04/12/2026):** una tarea programada mejora cada día UNA página que ya sale en Google en posición 4-20 con CTR bajo, mirando qué ponen las páginas que van por delante. Registro y cola en `herramientas/seguimiento-seo.md`. Primera: `jugar-sin-internet` / `play-offline` (pasos PS5 y Xbox con fuentes oficiales).
 - **Actualización semanal del 04/12/2026 (es y en).** Script `herramientas/actualizar_04dic.py` (español, idempotente) y entradas de `paginas_en.py` (inglés; campo nuevo `reviewed` para la fecha de revisión por artículo).
   - **Datos de Search Console (últimos 3 meses, leídos el 04/12):** 108 clics, 18 mil impresiones, CTR 0,6 %, posición media 8,8; 92 páginas indexadas y 15 sin indexar. Consultas con más impresiones y 0 clics: «how much is gta 6» (589, pos. 12), «se puede jugar gta 6 sin internet» y variantes (~600 sumadas), «gta 6 tiene online» y variantes (~300), «gta 6 está en español», «cómo quedarte un coche (robado)», «gta 6 en play 4», «gta plus», «buckme money when you die», «cómo bajar el perfil criminal».
   - `actualizaciones-parches` / `patch-notes-updates`: reescrita con las notas oficiales de la 01.002.002 (23/11, 7 arreglos) y la 01.003.000 = TU 930.087.001 (30/11, más de 100), tabla de versiones, tamaños (no oficiales) y la filtración del 7/12 marcada como sin confirmar.
