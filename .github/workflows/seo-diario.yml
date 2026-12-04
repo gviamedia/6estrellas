@@ -1,5 +1,6 @@
-# Mejora diaria de una página con Gemini (gratis, sin Claude). Los jueves no corre: ese día va la revisión semanal.
-name: SEO diario (Gemini)
+# Mejora diaria de una página con un modelo gratuito (OpenRouter «:free»; Gemini si algún día hay clave), sin Claude.
+# Repositorio público: los minutos de GitHub Actions con runners estándar (ubuntu-latest) son gratis. No cambiar a runners «larger». Los jueves no corre: ese día va la revisión semanal.
+name: SEO diario (gratis)
 on:
   schedule:
     - cron: "20 21 * * 0,1,2,3,5,6"   # 22:20 en Madrid (invierno)
@@ -27,6 +28,8 @@ jobs:
           python-version: "3.12"
       - name: Mejorar una página
         env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
         run: python -I herramientas/seo_gemini.py ${{ inputs.prueba && '--dry-run' || '' }}
@@ -39,7 +42,7 @@ jobs:
           git config user.name "Pulsa Start"
           git config user.email "gvia.media@gmail.com"
           git add -A
-          git commit -m "SEO diario (Gemini): $(date +%F)"
+          git commit -m "SEO diario (automático): $(date +%F)"
           python herramientas/mantenimiento.py todo
           git add -A
           git diff --cached --quiet || git commit -m "Fechas: SEO diario"

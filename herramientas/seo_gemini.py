@@ -9,7 +9,9 @@ Lo lanza .github/workflows/seo-diario.yml. Sin dependencias (solo biblioteca est
    longitud, título y descripción. Si algo falla, no cambia nada (sale con código 0 y lo explica).
 5. Aplica los cambios (español en el HTML; inglés en herramientas/en_overrides.json) y apunta la fila en el registro.
 
-Uso: GEMINI_API_KEY=... python herramientas/seo_gemini.py [--dry-run]
+Modelo: OpenRouter (modelos gratuitos «:free», sin tarjeta) si hay OPENROUTER_API_KEY; si no, Gemini si hay GEMINI_API_KEY
+(la clave gratuita de Gemini está bloqueada para gvia.media desde el 03/12/2026).
+Uso: OPENROUTER_API_KEY=... python herramientas/seo_gemini.py [--dry-run]
 """
 import datetime, html, json, os, pathlib, re, sys, urllib.parse, urllib.request
 from html.parser import HTMLParser
@@ -22,6 +24,8 @@ sys.path.insert(0, str(HERR))
 from paginas_en import ARTICULOS, MAPA  # noqa: E402
 
 KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+OR_KEY = os.environ.get("OPENROUTER_API_KEY", "").strip()
+OR_MODEL = os.environ.get("OPENROUTER_MODEL", "").strip()
 MODELO = os.environ.get("GEMINI_MODEL", "").strip()
 DRY = "--dry-run" in sys.argv
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36"
@@ -111,6 +115,53 @@ def texto_gemini(r):
     return "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
 
 
+def openrouter(prompt):
+    """Modelos gratuitos de OpenRouter (id terminado en «:free»): coste 0, límite diario de peticiones."""
+    global MODELO
+    modelos = [OR_MODEL] if OR_MODEL else []
+    try:
+        _, _, txt = get("https://openrouter.ai/api/v1/models")
+        libres = [m for m in json.loads(txt)["data"]
+                  if m["id"].endswith(":free") and int(m.get("context_length") or 0) >= 60000
+                  and "text" in (m.get("architecture", {}).get("output_modalities") or ["text"])]
+        pref = ("deepseek", "qwen", "gemini", "llama", "mistral", "gpt-oss", "glm", "kimi")
+        libres.sort(key=lambda m: next((i for i, p in enumerate(pref) if p in m["id"]), 99))
+        modelos += [m["id"] for m in libres[:4]]
+    except Exception as e:
+        print("aviso: no se pudo listar modelos de OpenRouter:", e)
+    ultimo = None
+    for m in modelos:
+        try:
+            _, _, txt = get("https://openrouter.ai/api/v1/chat/completions", timeout=240,
+                            data=json.dumps({"model": m, "temperature": 0.3,
+                                             "messages": [{"role": "user", "content": prompt}]}).encode(),
+                            headers={"Content-Type": "application/json", "Authorization": f"Bearer {OR_KEY}",
+                                     "HTTP-Referer": "https://6estrellas.org", "X-Title": "6 Estrellas"})
+            r = json.loads(txt)
+            if "choices" not in r:
+                ultimo = f"{m}: {str(r)[:200]}"
+                continue
+            MODELO = m
+            return r["choices"][0]["message"]["content"]
+        except urllib.error.HTTPError as e:
+            ultimo = f"{m}: HTTP {e.code} {e.read()[:200]!r}"
+        except Exception as e:
+            ultimo = f"{m}: {e}"
+    raise RuntimeError(ultimo or "no hay modelos gratuitos disponibles")
+
+
+def json_de(t):
+    t = re.sub(r"^```(?:json)?|```$", "", t.strip(), flags=re.M).strip()
+    i, j = t.find("{"), t.rfind("}")
+    return json.loads(t[i:j + 1])
+
+
+def llm(prompt):
+    if OR_KEY:
+        return json_de(openrouter(prompt))
+    return json_de(texto_gemini(gemini(prompt)))
+
+
 # ---------------------------------------------------------------- búsqueda
 def buscar_ddg(q):
     try:
@@ -147,7 +198,7 @@ def buscar_google_via_gemini(q):
 
 
 def competidores(q):
-    urls = buscar_ddg(q) or buscar_google_via_gemini(q)
+    urls = buscar_ddg(q) or (buscar_google_via_gemini(q) if KEY else [])
     leidas = []
     for u in urls:
         if any(d in urllib.parse.urlparse(u).netloc for d in NO_FUENTE):
@@ -302,7 +353,7 @@ def elegir():
 
 def apuntar(ruta, consulta, resumen):
     s = SEG.read_text(encoding="utf-8")
-    fila = f"| {HOY.isoformat()} | {ruta} | {consulta} | — | — | — | Gemini ({MODELO}): {resumen.replace('|', '/')} | |\n"
+    fila = f"| {HOY.isoformat()} | {ruta} | {consulta} | — | — | — | Automático ({MODELO}): {resumen.replace('|', '/')} | |\n"
     i = s.index("\n## Cola")
     SEG.write_text(s[:i].rstrip("\n") + "\n" + fila + s[i:], encoding="utf-8")
 
@@ -353,8 +404,8 @@ def relativos(rel, en=False):
 
 
 def main():
-    if not KEY:
-        fin("falta el secreto GEMINI_API_KEY")
+    if not (OR_KEY or KEY):
+        fin("falta el secreto OPENROUTER_API_KEY (o GEMINI_API_KEY)")
     consulta, rel = elegir()
     if not rel:
         fin("no hay páginas en la cola sin tocar en 14 días")
@@ -371,9 +422,9 @@ def main():
         en=json.dumps({k: en[k] for k in ("title", "desc", "answer", "body")}, ensure_ascii=False) if en else "(no hay versión inglesa; deja en vacío)",
         comp="\n\n".join(f"--- URL: {c['url']}\n{c['texto']}" for c in comp))
     try:
-        r = json.loads(texto_gemini(gemini(p)))
+        r = llm(p)
     except Exception as e:
-        fin(f"Gemini falló: {e}")
+        fin(f"el modelo falló: {e}")
     err = validar("es", rel, r.get("es", {}), fuentes_ok, es["body"])
     if en:
         err += validar("en", en_rel, r.get("en", {}), fuentes_ok, en["body"], en=True)
