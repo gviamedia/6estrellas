@@ -21,6 +21,12 @@ AD = dict(key="158c978735c70c7880dc5557f51a12d1", src="https://bauval.org/22/158
 LOGO = {"@type": "ImageObject", "url": BASE + "assets/logo-512.png", "width": 512, "height": 512}
 PUBLISHER = {"@type": "Organization", "name": "Six Stars", "url": BASE + "en/", "logo": LOGO}
 AUTHOR = {"@type": "Organization", "name": "Six Stars Editorial Team", "url": BASE + "en/about.html"}
+# Cambios diarios de herramientas/seo_gemini.py (title, desc, answer, body, sources, reviewed) sobre paginas_en.py
+_OVR = pathlib.Path(__file__).resolve().parent / "en_overrides.json"
+if _OVR.exists():
+    _o = json.loads(_OVR.read_text(encoding="utf-8"))
+    for _a in ARTICULOS:
+        _a.update({k: v for k, v in _o.get(_a["en"], {}).items() if k in ("title", "desc", "answer", "body", "sources", "reviewed")})
 POR_EN = {a["en"]: a for a in ARTICULOS}
 
 
