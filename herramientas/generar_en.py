@@ -156,7 +156,7 @@ def articulo(a):
 {crumbs(en_rel, sec, esc(a["h1"]))}
 <article>
 <h1>{esc(a["h1"])}</h1>
-<p class="meta"><time datetime="{REVIEW[0]}">{REVIEW[1]}</time><span>By <a href="{p}about.html">Six Stars Editorial Team</a></span><span class="chip {cls}">{label}</span></p>
+<p class="meta"><time datetime="{a.get("reviewed", REVIEW)[0]}">{a.get("reviewed", REVIEW)[1]}</time><span>By <a href="{p}about.html">Six Stars Editorial Team</a></span><span class="chip {cls}">{label}</span></p>
 <div class="answer"><p class="answer-label">Short answer</p><p>{esc(a["answer"])}</p></div>{fig(en_rel)}
 <div class="prose">
 {sitio.con_galerias(a["body"], a["es"], "en", s)}

@@ -27,7 +27,7 @@ SECCIONES_EN = {
                       h1="GTA 6 on PC, GTA 6 Online, GTA+ and editions",
                       lead="What is known about a PC version, online multiplayer, GTA+, prices, patches and mods.",
                       title="GTA 6 PC, Online, GTA+ and Editions | Six Stars",
-                      desc="Is GTA 6 coming to PC? Does it have online? What GTA+ includes, Standard vs Ultimate pricing, patch 1.002 and Rockstar's mod rules."),
+                      desc="Is GTA 6 coming to PC? Does it have online? What GTA+ includes, Standard vs Ultimate pricing, the latest patch notes and Rockstar's mod rules."),
     "leonida": dict(es="lugares", name="Leonida",
                     h1="GTA 6 map, characters and radio",
                     lead="The state of Leonida, its regions, the two protagonists and the radio stations Rockstar has revealed.",
@@ -35,6 +35,7 @@ SECCIONES_EN = {
                     desc="The six regions of Leonida, who Jason Duval and Lucia Caminos are, and the GTA 6 radio stations Rockstar has officially revealed."),
 }
 
+DEC04 = ("2026-12-04", "Reviewed December 4, 2026")
 OK = ("ok", "Per cited sources")
 PART = ("warn", "Partly confirmed")
 ONE = ("warn", "Single source")
@@ -117,6 +118,7 @@ dict(es="preguntas/cuanto-dura.html", en="questions/how-long-to-beat.html",
  related=["questions/endings-choices.html", "questions/chapter-1-missions.html", "questions/trophies-achievements.html"]),
 
 dict(es="preguntas/guardar-partida.html", en="questions/how-to-save.html",
+ reviewed=DEC04,
  title="How to Save in GTA 6: 15 Save Slots and How Autosave Works",
  h1="How do you save your game in GTA 6?",
  desc="GTA 6 has 15 manual save slots plus a separate autosave. How to save, when you can't, and why cheats block saving.",
@@ -140,11 +142,19 @@ dict(es="preguntas/guardar-partida.html", en="questions/how-to-save.html",
 </ul>
 <p>There's also no in-game quit option, per GamesRadar: if you close the app from the console home screen without saving, you're back to your last autosave.</p>
 <h2>Tip</h2>
-<p>Since you <a href="replay-missions.html">can't replay missions</a>, keep one slot for your main run and save to a new one before any mission with a choice.</p>""",
+<p>Since you <a href="replay-missions.html">can't replay missions</a>, keep one slot for your main run and save to a new one before any mission with a choice.</p>
+<h2>Autosave bugs, now fixed</h2>
+<ul>
+<li><strong>November 23:</strong> update 01.002.002 fixes the game not autosaving correctly.</li>
+<li><strong>November 30:</strong> 01.003.000 removes the "unable to autosave" warning that appeared for no reason.</li>
+</ul>
+<p>Both are in Rockstar's official notes. Still, keep a manual save in another slot before big missions. Details in <a href="../pc-online/patch-notes-updates.html">GTA 6 patch notes</a>.</p>""",
  sources=[("https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-save/", "GamesRadar: How to save your game in GTA 6"),
           ("https://www.pcgamer.com/games/grand-theft-auto/gta-6-save-game/", "PC Gamer: Saving in GTA 6"),
           ("https://www.powerpyx.com/gta-6-all-cheats/", "PowerPyx: cheats disable trophies and saving"),
-          ("https://vandal.elespanol.com/noticia/2026322036/gta-6-cambia-un-aspecto-clave-respecto-a-gta-5-la-nueva-entrega-de-la-saga-no-permite-rejugar-misiones/", "Vandal (Spanish): no mission replay, 15 save slots")],
+          ("https://vandal.elespanol.com/noticia/2026322036/gta-6-cambia-un-aspecto-clave-respecto-a-gta-5-la-nueva-entrega-de-la-saga-no-permite-rejugar-misiones/", "Vandal (Spanish): no mission replay, 15 save slots"),
+          ("https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s", "Rockstar Support: November 23, 2026 update (autosave)"),
+          ("https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", "Rockstar Support: Title Update 930.087.001 (autosave warning)")],
  related=["questions/replay-missions.html", "questions/cheats.html", "questions/endings-choices.html"]),
 
 dict(es="preguntas/comprar-casas.html", en="questions/buy-houses.html",
@@ -281,6 +291,7 @@ dict(es="preguntas/notas-analisis.html", en="questions/review-scores.html",
  related=["questions/how-long-to-beat.html", "questions/endings-choices.html", "issues/ps5-pro-vs-ps5-vs-xbox.html"]),
 
 dict(es="preguntas/perder-a-la-policia.html", en="questions/lose-wanted-level.html",
+ reviewed=DEC04,
  title="How to Lose the Cops in GTA 6: Wanted Level and Criminal Profile",
  h1="How do you lose the cops in GTA 6?",
  desc="GTA 6 police remember what you look like and track a criminal profile. Changing clothes and your getaway car helps you slip away.",
@@ -294,9 +305,13 @@ dict(es="preguntas/perder-a-la-policia.html", en="questions/lose-wanted-level.ht
 <li><strong>Non-lethal shots:</strong> you can target non-vital areas to incapacitate people without killing them (Push Square). Kotaku notes that a violent streak can get you labeled a psycho by the criminal profile system.</li>
 </ul>
 <h2>What follows from that</h2>
-<p>Getting out of sight and changing your look works better than fleeing at full speed in the same car and outfit. This page summarizes what reviews describe; we'll expand it as reliable guides cover the wanted system in more detail.</p>""",
+<p>Getting out of sight and changing your look works better than fleeing at full speed in the same car and outfit. This page summarizes what reviews describe; we'll expand it as reliable guides cover the wanted system in more detail.</p>
+<h2>If your Wanted Level won't drop</h2>
+<p>That was a bug. Per Rockstar's official notes, the November 23 update fixes not being able to lose your Wanted Level, and the November 30 update fixes Wanted levels rising, falling or applying with no witnesses. Install the latest version (see <a href="../pc-online/patch-notes-updates.html">patch notes</a>).</p>""",
  sources=[(TK, "Kotaku: Grand Theft Auto 6 review"),
-          (PSQ, "Push Square: Grand Theft Auto 6 review")],
+          (PSQ, "Push Square: Grand Theft Auto 6 review"),
+          ("https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s", "Rockstar Support: November 23, 2026 update (Wanted Level)"),
+          ("https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", "Rockstar Support: Title Update 930.087.001 (police and Wanted system)")],
  related=["questions/weapons.html", "money/make-money.html", "questions/cheats.html"]),
 
 dict(es="preguntas/trofeos-logros.html", en="questions/trophies-achievements.html",
@@ -412,9 +427,10 @@ dict(es="dinero/ganar-dinero.html", en="money/make-money.html",
  related=["money/buckme-bank.html", "money/keep-cars-garages.html", "questions/lose-wanted-level.html"]),
 
 dict(es="dinero/banco-y-ahorros.html", en="money/buckme-bank.html",
+ reviewed=DEC04,
  title="GTA 6 BuckMe Bank: Do You Lose Money When You Die?",
  h1="Do you lose money when you die in GTA 6?",
- desc="In GTA 6 you lose all pocket cash when Wasted or Busted. How the BuckMe checking account works and why Family Savings is a one-way trip.",
+ desc="In GTA 6 you lose pocket cash when Wasted or Busted, but not what's in BuckMe. How the account works, interest, and why Family Savings is a one-way trip.",
  chip=ONE,
  answer="Yes: all the cash you're carrying is lost if you're Wasted or Busted. Move it into your BuckMe checking account. And be careful: money put into Family Savings can never come back out.",
  body="""<h2>Pocket cash</h2>
@@ -423,8 +439,11 @@ dict(es="dinero/banco-y-ahorros.html", en="money/buckme-bank.html",
 <p>It unlocks during Chapter 1 and handles every purchase over $1,000. Open the BuckMe app from your phone (d-pad up). Each character has their own account, and balance limits rise as the story goes on, with upgrades flagged in Chapters 2, 3 and 4. If you hit the limit, incoming payments sit as pending until there's room.</p>
 <h2>Family Savings: one-way only</h2>
 <p>Family Savings is shared between Jason and Lucia and has five savings goals. Once money goes in, it can never be transferred out, though bigger balances earn more interest when the limit rises. Think before you transfer.</p>
-<p>All of the above comes from GamesRadar's guide; we haven't found a second source yet.</p>""",
- sources=[("https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/", "GamesRadar: How to manage money in GTA 6 and use BuckMe bank")],
+<h2>BuckMe interest: fixed on November 30</h2>
+<p>Rockstar's official notes for the November 30 update fix an issue that blocked interest payments on BuckMe balances. If you weren't getting interest, install the update. More in <a href="../pc-online/patch-notes-updates.html">GTA 6 patch notes</a>.</p>
+<p>Everything above that section comes from GamesRadar's guide.</p>""",
+ sources=[("https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/", "GamesRadar: How to manage money in GTA 6 and use BuckMe bank"),
+          ("https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", "Rockstar Support: Title Update 930.087.001 notes (BuckMe interest)")],
  related=["money/make-money.html", "money/keep-cars-garages.html", "questions/how-to-save.html"]),
 
 dict(es="dinero/coches-garajes.html", en="money/keep-cars-garages.html",
@@ -612,28 +631,33 @@ dict(es="problemas/psn-caido-inicio-sesion.html", en="issues/psn-down.html",
 
 # ---------------------------------------------------------------- PC & ONLINE
 dict(es="novedades/gta-6-online.html", en="pc-online/gta-6-online.html",
- title="Does GTA 6 Have Online? Not at Launch — What We Know",
- h1="Does GTA 6 have an online mode?",
- desc="GTA 6 launched without online multiplayer. What Rockstar and Take-Two have said, what happens to GTA Online, and why a 2027 date is a rumor.",
+ reviewed=DEC04,
+ title="Does GTA 6 Have Online? No, and Still No Date (December 2026)",
+ h1="Does GTA 6 have online? Status as of December 2026",
+ desc="GTA 6 still has no online mode as of December 3, 2026. What Rockstar and Take-Two have said, where the 2027 rumor comes from and what happens to GTA Online.",
  chip=OK,
- answer="No. GTA 6 launched as a single-player experience and Rockstar hasn't announced an online mode or a date.",
+ answer="No. GTA 6 launched as a single-player experience and, as of December 3, 2026, Rockstar hasn't announced an online mode, a date or a name.",
  body="""<h2>What's confirmed</h2>
 <ul>
 <li>Take-Two's official pre-order announcement (June 24, 2026) says: “Grand Theft Auto VI features a single-player experience.”</li>
 <li>The PlayStation Store describes GTA 6 as a single-player experience.</li>
-<li>Rockstar hasn't mentioned any online mode, Push Square noted on November 13, 2026.</li>
+<li>As of December 3, 2026, two weeks after launch, Rockstar hasn't announced an online mode, a date or a name, per Saffarazzi, Techloy and GTABase. Both post-launch updates only fix bugs (see <a href="patch-notes-updates.html">patch notes</a>).</li>
 <li>GTA Online (the GTA V one) carries on: Take-Two CEO Strauss Zelnick said in May 2026 that it will remain on sale.</li>
 </ul>
 <h2>What's rumor</h2>
-<p>The most specific claim is unofficial: in September 2026, Twitch CEO Dan Clancy told Bloomberg that multiplayer would launch “next year,” meaning 2027, as reported by VGC. Rockstar hasn't confirmed it.</p>
+<p>The most specific claim is unofficial: in September 2026, Twitch CEO Dan Clancy told Bloomberg that multiplayer would launch “next year,” meaning 2027, as reported by VGC. According to Techloy (December 2), Clancy later clarified that he doesn't know the date. Rockstar hasn't confirmed anything.</p>
+<p>Specific dates you may see (December 2026, a spring beta) come from leakers or press estimates, not Rockstar.</p>
 <h2>Change log</h2>
-<p>Nov 20, 2026: added Take-Two's official single-player statement. Nov 19, 2026: the game launches without online.</p>
+<p>Dec 4, 2026: still no announcement as of December 3; Clancy's clarification. Nov 20, 2026: added Take-Two's official single-player statement. Nov 19, 2026: the game launches without online.</p>
 <p>We'll update this page when there's an official announcement.</p>""",
  sources=[("https://ir.take2games.com/node/32311", "Take-Two: Rockstar Games announces Grand Theft Auto VI pre-orders (June 24, 2026)"),
           ("https://www.videogameschronicle.com/news/twitch-ceo-says-grand-theft-auto-6s-multiplayer-mode-will-launch-next-year/", "VGC: Twitch CEO says GTA 6 multiplayer will launch next year"),
           ("https://www.pushsquare.com/news/2026/11/psa-gta-6-does-not-have-online-multiplayer-at-launch", "Push Square: GTA 6 doesn't have online multiplayer at launch"),
           ("https://wccftech.com/gta-6-november-19-date-holds-take-two-beats-earnings-zelnick-pc-port/", "Wccftech: Take-Two holds the date; Zelnick on PC"),
-          ("https://store.playstation.com/es-es/product/EP1004-PPSA01547_00-GTAVISTANDARD001/", "PlayStation Store listing for GTA VI (Spain)")],
+          ("https://store.playstation.com/es-es/product/EP1004-PPSA01547_00-GTAVISTANDARD001/", "PlayStation Store listing for GTA VI (Spain)"),
+          ("https://www.saffarazzi.com/games/gta-6-online-release-date/", "Saffarazzi: GTA 6 Online release date, what we know on December 3, 2026"),
+          ("https://www.techloy.com/gta-6-online-release-date/", "Techloy: what Rockstar and Take-Two have said (Dec 2, 2026)"),
+          ("https://www.gtabase.com/articles/gta-6/when-is-gta-6-online-coming-out", "GTABase: When is GTA 6 Online coming out?")],
  related=["questions/co-op.html", "pc-online/gta-6-pc.html", "pc-online/gta-plus.html"]),
 
 dict(es="novedades/gta-6-pc.html", en="pc-online/gta-6-pc.html",
@@ -666,7 +690,7 @@ dict(es="novedades/gta-6-pc.html", en="pc-online/gta-6-pc.html",
  related=["pc-online/mods.html", "pc-online/gta-6-online.html", "issues/ps5-pro-vs-ps5-vs-xbox.html"]),
 
 dict(es="novedades/precio-ediciones.html", en="pc-online/price-editions.html",
- title="GTA 6 Price: Standard $79.99 vs Ultimate Edition $99.99",
+ title="How Much Is GTA 6? $79.99 Standard, $99.99 Ultimate Edition",
  h1="How much is GTA 6? Standard vs Ultimate Edition",
  desc="GTA 6 costs $79.99 for the Standard Edition and $99.99 for the Ultimate Edition. What Ultimate adds, the physical copy and pre-order bonuses.",
  chip=OK,
@@ -715,28 +739,69 @@ dict(es="novedades/gta-plus.html", en="pc-online/gta-plus.html",
  related=["pc-online/price-editions.html", "questions/buy-houses.html", "money/make-money.html"]),
 
 dict(es="novedades/actualizaciones-parches.html", en="pc-online/patch-notes-updates.html",
- title="GTA 6 Patch Notes: What We Know About Update 1.002",
- h1="Are there GTA 6 patches? What we know about update 1.002",
- desc="Update 1.002.000 arrived before launch. Its size on PS5 and Xbox, whether it's mandatory, and why nobody knows what it changes.",
- chip=PART,
- answer="Yes. Update 1.002.000 arrived before launch, marked as mandatory on PS5 (about 1.07 GB) and about 2.18 GB on Xbox. Rockstar hasn't published patch notes, so what it changes is unknown.",
- body="""<h2>What we know</h2>
+ reviewed=DEC04,
+ title="GTA 6 Patch Notes: Update 1.003 (November 30) and Every Fix",
+ h1="GTA 6 patch notes: what each update fixes",
+ desc="Official GTA 6 patch notes: update 01.003.000 from November 30 with 100+ fixes, and 01.002.002 from November 23. What changed and what didn't.",
+ chip=OK,
+ answer="The latest is 01.003.000 (Title Update 930.087.001), released November 30, 2026. Per Rockstar's official notes, it fixes story progress blockers, crashes, black screens, weather, GPS, the Wanted system and BuckMe interest, with no new content. Before it came 01.002.002 on November 23, with seven fixes.",
+ body="""<h2>Every update so far</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table (scroll for more)">
+<table>
+<thead><tr><th>Version</th><th>Date</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td>01.003.000 (1.0.3.0 on Xbox; Rockstar calls it Title Update 930.087.001)</td><td>Nov 30, 2026</td><td>100+ fixes, no new content. Latest as of December 4.</td></tr>
+<tr><td>01.002.002 (1.0.2.2 on Xbox)</td><td>Nov 23, 2026</td><td>First post-launch update: seven fixes.</td></tr>
+<tr><td>01.002.001</td><td>Nov 16, 2026</td><td>Pre-launch, no notes.</td></tr>
+<tr><td>01.002.000</td><td>Nov 13, 2026</td><td>Pre-launch, mandatory on PS5, no notes.</td></tr>
+</tbody>
+</table>
+</div>
+<p>The official notes are on Rockstar Support (links under Sources). Outlets count between 100 and 120 fixes in the November 30 notes depending on how they group lines; TalkEsport counts 117.</p>
+<h2>What 01.003.000 fixes (November 30)</h2>
 <ul>
-<li><strong>Version:</strong> 1.002.000, cited for PS5.</li>
-<li><strong>Size:</strong> about 1.07 GB on PS5 and about 2.18 GB on Xbox Series X|S.</li>
-<li><strong>Mandatory:</strong> KeenGamer calls it a mandatory download, and it's flagged as such on PS5.</li>
-<li><strong>Patch notes:</strong> Rockstar hasn't published any or confirmed it as a “day-one patch.”</li>
+<li><strong>Story:</strong> progress blockers in every chapter, story missions not appearing and optional missions getting stuck. Time of day now advances in Chapter 2. If the Catering Truck mission showed up twice and couldn't be completed, Rockstar says restarting the game after the patch fixes it.</li>
+<li><strong>Stability:</strong> a large number of crashes, black-screen lockups and audio problems.</li>
+<li><strong>Weather:</strong> weather getting stuck or changing too fast.</li>
+<li><strong>Police:</strong> Wanted levels rising, falling or applying with no witnesses. More in <a href="../questions/lose-wanted-level.html">how to lose the cops</a>.</li>
+<li><strong>Money and stores:</strong> BuckMe interest not being paid (see <a href="../money/buckme-bank.html">BuckMe bank</a>), wrong store prices, missing clerks, stores staying closed too long or not closing after a robbery, unavailable Pay 'n' Sprays and owned clothing vanishing from the wardrobe.</li>
+<li><strong>Phone:</strong> getting stuck in first person after using the phone, not being able to take it out or put it away, every app showing as unavailable and a camera gallery showing as full.</li>
+<li><strong>Saving:</strong> the "unable to autosave" warning appearing for no reason.</li>
+<li><strong>GPS:</strong> early turn prompts and routes to the wrong destination.</li>
+<li><strong>Vehicles:</strong> unrealistic damage with the reduced-damage setting on, cars falling through the ground and bumpers coming off too easily.</li>
+<li><strong>Graphics:</strong> flickering shadows, ghosting and jagged edges around characters, texture issues, and grass, water or lighting popping in.</li>
+<li><strong>Xbox Series X|S:</strong> fixes an incorrect frame rate after resuming the game. VGC and Final Weapon say this ends the Quick Resume trick that ran the game at 60 fps.</li>
 </ul>
-<h2>Other updates</h2>
-<p>Gaming press reported a later update, 01.002.001, in mid-November, smaller on PS5. Its changes aren't known either. If you see detailed “fix lists,” be skeptical: they're guesses, not Rockstar's notes.</p>
+<p><strong>Size:</strong> Rockstar doesn't publish it. VGC says just over 1 GB; Vice and Rockstar Intel, as summarized by Cut.Pro, list 1.18 GB on PS5 and 2.34 GB on Xbox.</p>
+<h2>What 01.002.002 fixed (November 23)</h2>
+<ul>
+<li>Several crashes.</li>
+<li>Weather not changing for long periods.</li>
+<li>Autosave not working correctly (see <a href="../questions/how-to-save.html">how to save</a>).</li>
+<li>Phone calls not triggering, including ones that advance the story or unlock missions.</li>
+<li>Not being able to lose your Wanted Level.</li>
+<li>The gym deadlift bar being unusable.</li>
+<li>Partners not handing over loot bags to sell to fences.</li>
+</ul>
+<p>It was about 604 MB on PS5 and 1.6 GB on Xbox, according to Exputer (Rockstar doesn't publish sizes).</p>
+<h2>What's not in the notes</h2>
+<p>Neither update mentions infinite-money glitches or new content. According to Cut.Pro, as of November 30 nobody had confirmed whether the circulating money glitch still works after 01.003.000.</p>
+<h2>Is another update coming?</h2>
+<p><span class="chip warn">Unconfirmed</span> Mexican outlet El Informador reported on December 1, based on a leak, that another update would arrive on December 7. Rockstar hasn't announced anything. We'll update this page if it lands.</p>
 <h2>What to do</h2>
-<p>Install pending updates before you play. If the game won't start, see <a href="../issues/not-loading-fixes.html">GTA 6 won't load</a>, and for space, <a href="../issues/download-size.html">GTA 6 download size</a>.</p>""",
- sources=[("https://www.keengamer.com/articles/news/gta-6-update-1-002-starts-rolling-out-on-ps5-and-xbox-ahead-of-launch/", "KeenGamer: GTA 6 update 1.002 rolls out on PS5 and Xbox (Nov 13, 2026)"),
-          ("https://mp1st.com/?p=318409", "MP1st: GTA 6 update 1.002"),
-          ("https://www.ggrecon.com/articles/gta-6-update-1-002-before-launch/", "GGRecon: GTA 6 gets a 1 GB update before launch"),
-          ("https://beatcopgame.com/gta-6-patch-notes-and-updates-tracker/", "BeatCop: GTA 6 patch notes tracker")],
- related=["issues/download-size.html", "issues/not-loading-fixes.html", "pc-online/gta-6-online.html"]),
-
+<p>Install pending updates before you play. If the game won't start, see <a href="../issues/not-loading-fixes.html">GTA 6 won't load</a>, and for space, <a href="../issues/download-size.html">GTA 6 download size</a>.</p>
+<h2>Change log</h2>
+<p>Dec 4, 2026: official notes for 01.002.002 and 01.003.000. Nov 20, 2026: page created with the pre-launch updates.</p>""",
+ sources=[("https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", "Rockstar Support: GTAVI Title Update 930.087.001 notes (Nov 30, 2026)"),
+          ("https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s", "Rockstar Support: Grand Theft Auto VI launch updates (Nov 23, 2026)"),
+          ("https://videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues", "VGC: GTA 6 has a new update which fixes around 120 bugs"),
+          ("https://www.talkesport.com/gta-6/gta-6-title-update-930-087-001-patch-notes/", "TalkEsport: the 117 entries in the notes, by section"),
+          ("https://finalweapon.net/2026/11/30/grand-theft-auto-vi-title-update-930-087-001-patch-notes/", "Final Weapon: update fixes the Quick Resume trick"),
+          ("https://cut.pro/es/blog/gta-6-actualizacion-01-003-000-notas-parche-2026", "Cut.Pro (Spanish): 01.003.000 notes, sizes and what it doesn't fix"),
+          ("https://exputer.com/?p=446495", "Exputer: GTA 6's first post-launch update (Nov 23, 2026)"),
+          ("https://www.gtaboom.com/gta-6-update-1-002-002-autosave-story-call-fixes-1b03", "GTA Boom: pre-launch versions 1.002.000 and 1.002.001"),
+          ("https://www.informador.mx/entretenimiento/gta-6-filtran-la-fecha-de-su-proxima-actualizacion-tras-el-parche-1.003-20261201-0072.html", "El Informador (Spanish): leaked December 7 update (unconfirmed)")],
+ related=["issues/not-loading-fixes.html", "money/buckme-bank.html", "pc-online/gta-6-online.html"]),
 dict(es="novedades/mods.html", en="pc-online/mods.html",
  title="Will GTA 6 Have Mods? Rockstar's Mod Rules Explained",
  h1="Will GTA 6 have mods? What Rockstar's rules say",
