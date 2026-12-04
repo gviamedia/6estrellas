@@ -124,7 +124,7 @@ def openrouter(prompt):
         libres = [m for m in json.loads(txt)["data"]
                   if m["id"].endswith(":free") and int(m.get("context_length") or 0) >= 60000
                   and "text" in (m.get("architecture", {}).get("output_modalities") or ["text"])]
-        pref = ("deepseek", "qwen", "gemini", "llama", "mistral", "gpt-oss", "glm", "kimi")
+        pref = ("nemotron-3-ultra", "gemma-4-31b", "nemotron-3.5-super", "ernie", "deepseek", "qwen", "llama", "gpt-oss")  # lista gratuita vista el 04/12/2026
         libres.sort(key=lambda m: next((i for i, p in enumerate(pref) if p in m["id"]), 99))
         modelos += [m["id"] for m in libres[:4]]
     except Exception as e:
