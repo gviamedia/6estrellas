@@ -354,6 +354,7 @@ PRIVACY = '''<p class="note">Draft under the EU General Data Protection Regulati
 </ul>
 <h2>Advertising</h2>
 <p>If you accept it in the cookie notice, Adsterra Network, as an independent controller, processes online identifiers and device data to show and measure ads. Legal basis: your consent (Art. 6(1)(a) GDPR and Art. 22(2) LSSI), which you can withdraw at any time from “Cookie settings.” International transfers may occur; see <a href="https://adsterra.com/privacy-policy/" rel="noopener" target="_blank">Adsterra's privacy policy</a>.</p>
+<p>We also use Google AdSense (Google Ireland Limited) to show ads. Google and its partners may use cookies and device identifiers to show ads, including personalized ads based on your visits to this and other sites, and to measure them. In the European Economic Area, personalized ads are only shown with your consent. Learn more about <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">how Google uses data from sites that use its services</a>; you can turn off personalized ads in <a href="https://adssettings.google.com/" rel="noopener" target="_blank">Google Ad Settings</a>.</p>
 <h2>How long we keep it</h2>
 <p>Messages you send us, as long as needed to reply. Your cookie choice is stored in your browser for 12 months.</p>
 <h2>Your rights</h2>

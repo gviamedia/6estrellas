@@ -110,9 +110,29 @@ def fechas():
     print(f"fechas: sitemap actualizado, {cambiadas} artículos con dateModified nuevo")
 
 
+ADSENSE = ('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2706654738948573"\n'
+           '     crossorigin="anonymous"></script>')
+
+
+def adsense():
+    """Código de AdSense (cuenta gvia.media, 04/12/2026) en el <head> de todas las páginas, también 404 y buscar."""
+    n = 0
+    for p in ROOT.rglob("*.html"):
+        if set(p.relative_to(ROOT).parts) & {".git", "auditoria", "herramientas"} or p.name.startswith("google"):
+            continue
+        s = p.read_text(encoding="utf-8")
+        if "ca-pub-2706654738948573" in s or "</head>" not in s:
+            continue
+        p.write_text(s.replace("</head>", ADSENSE + "\n</head>", 1), encoding="utf-8", newline="")
+        n += 1
+    print(f"adsense: código añadido en {n} páginas")
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "todo"
     if cmd in ("indice", "todo"):
         indice()
+    if cmd in ("adsense", "todo"):
+        adsense()
     if cmd in ("fechas", "todo"):
         fechas()
