@@ -232,23 +232,28 @@ dict(es="preguntas/finales-decisiones.html", en="questions/endings-choices.html"
  related=["questions/how-to-save.html", "questions/how-long-to-beat.html", "leonida/characters.html"]),
 
 dict(es="preguntas/idioma-espanol.html", en="questions/languages.html",
- title="GTA 6 Languages: Voice Acting and Subtitle Options",
- h1="What languages is GTA 6 in?",
- desc="GTA 6's voice acting is English only, with subtitles and menus in other languages. What the PlayStation and Xbox store listings show.",
+ reviewed=("2026-12-05", "Reviewed December 5, 2026"),
+ title="Is GTA 6 in Spanish? Text yes, voices English only",
+ h1="Is GTA 6 in Spanish?",
+ desc="Is GTA 6 in Spanish? Yes for text and subtitles (Spain and Mexico), but voices are English only, with no dub. What the PlayStation and Xbox listings show.",
  chip=OK,
- answer="Voices are English only, as in previous GTA games. Menus and subtitles come in several languages, including Spanish for Spain and for Mexico.",
+ answer="Yes for text and subtitles (Spanish for Spain and for Mexico), but not for voices: there is no Spanish dub and the characters speak English.",
  body="""<p>GTA 6 sticks with series tradition: no dubbed versions. The PlayStation Store lists the voice language as English only.</p>
-<h2>Text and subtitles</h2>
+<h2>What is in Spanish and what isn't</h2>
 <ul>
-<li>The Xbox Store listing says 13 languages are supported, without naming them.</li>
-<li>The PlayStation Store lists 12 screen languages, including Spanish and Spanish (Mexico).</li>
+<li><strong>Text and subtitles:</strong> yes, in Spanish (Spain) and Spanish (Mexico). The PlayStation Store lists 12 screen languages, including both; the Xbox Store says 13 languages are supported, without naming them.</li>
+<li><strong>Character voices:</strong> no, English only. There is no Spanish or Latin American dub.</li>
 </ul>
-<p>Spanish outlet Vandal, reading the store listing back in June, reported the same: English audio only, with Spanish text for Spain and Mexico.</p>
+<p>Spanish outlet Vandal, reading the store listing back in June, reported the same: English audio only, with Spanish text for Spain and Mexico. Rockstar hasn't announced a dub since; we'll update this page if it does.</p>
+<h2>What if I want to hear it in Spanish?</h2>
+<p>You can't today. The only thing around is unofficial: according to Vandal, two dubbing actors voiced Jason and Lucia in a fan video, which isn't part of the game.</p>
 <h2>Tip</h2>
-<p>If it's hard to follow dialogue while driving, increase the subtitle size in the game's display or accessibility settings.</p>""",
+<p>If it's hard to follow dialogue while driving, increase the subtitle size in the game's display or accessibility settings.</p>
+<p>Language is the same on every edition. See <a href="../pc-online/price-editions.html">price and editions</a> and whether <a href="play-offline.html">you can play offline</a>.</p>""",
  sources=[("https://store.playstation.com/es-es/product/EP1004-PPSA01547_00-GTAVISTANDARD001/", "PlayStation Store listing for GTA VI (Spain)"),
           ("https://www.xbox.com/es-es/games/store/grand-theft-auto-vi/9p3h4968grsm", "Xbox Store listing for GTA VI (Spain)"),
-          ("https://vandal.elespanol.com/noticia/1350791241/sin-doblaje-espanol-gta-6-confirma-que-mantiene-la-tradicion-y-solo-llegara-con-voces-en-ingles/", "Vandal (Spanish): GTA 6 keeps English-only voices (June 29, 2026)")],
+          ("https://vandal.elespanol.com/noticia/1350791241/sin-doblaje-espanol-gta-6-confirma-que-mantiene-la-tradicion-y-solo-llegara-con-voces-en-ingles/", "Vandal (Spanish): GTA 6 keeps English-only voices (June 29, 2026)"),
+          ("https://vandal.elespanol.com/noticia/2026294014/asi-sonaria-gta-6-con-voces-en-espanol-dos-actores-de-doblaje-ponen-voz-a-jason-y-lucia-en-un-video-no-oficial/", "Vandal (Spanish): unofficial Spanish voices video")],
  related=["questions/play-offline.html", "pc-online/price-editions.html", "questions/first-person-mode.html"]),
 
 dict(es="preguntas/jugar-sin-internet.html", en="questions/play-offline.html",
