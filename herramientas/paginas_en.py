@@ -158,16 +158,24 @@ dict(es="preguntas/guardar-partida.html", en="questions/how-to-save.html",
  related=["questions/replay-missions.html", "questions/cheats.html", "questions/endings-choices.html"]),
 
 dict(es="preguntas/comprar-casas.html", en="questions/buy-houses.html",
- title="Can You Buy Houses in GTA 6? Safehouses, Garages and Businesses",
+ title="Can You Buy Houses in GTA 6? Homes, Garages, Businesses",
  h1="Can you buy houses or businesses in GTA 6?",
- desc="What's confirmed about buying property in GTA 6: homes come with the story, garages can be bought, and businesses are unconfirmed.",
+ desc="Can you buy houses in GTA 6? Not confirmed: homes come with the story, garages can be bought, and buyable businesses are unconfirmed.",
+ reviewed=("2026-12-05", "Reviewed December 5, 2026"),
  chip=PART,
- answer="There's no reliable confirmation yet that you can buy houses or businesses. Homes come through the story. What you can buy is garages.",
- body="""<h2>Homes</h2>
+ answer="Based on what's been published so far, you can't buy houses in GTA 6: the homes we know about come with the story. What you can buy is garages, and buyable businesses are unconfirmed.",
+ body="""<h2>In short</h2>
+<ul>
+<li><strong>Houses:</strong> no confirmation they can be bought. They come with the story (VICE, Push Square).</li>
+<li><strong>Garages:</strong> yes, you can buy them for more than 3 vehicles (PC Games, citing Famitsu).</li>
+<li><strong>Businesses:</strong> unconfirmed. <span class="chip warn">Unconfirmed</span></li>
+<li><strong>GTA+:</strong> includes a Crosstown garage with an armory (Vandal). See <a href="../pc-online/gta-plus.html">what GTA+ includes</a>.</li>
+</ul>
+<h2>Homes</h2>
 <p>The homes we know about come with the story. Jason, for example, lives rent-free in one of Brian Heder's properties in the Leonida Keys in exchange for helping with local shakedowns, according to VICE, which also says Rockstar hasn't confirmed whether houses can be bought. Push Square mentions a beach house and the pair's Vice City penthouse.</p>
 <p>At a safehouse you can grab something from the fridge, trim or shave your hair (a new style needs a barber or salon) and switch characters when the story allows it, per VICE.</p>
 <h2>Garages</h2>
-<p>You start with room for just three personal vehicles and can buy garages for more space, according to German site PC Games in a pre-launch article citing a Famitsu interview with Rockstar. More in <a href="../money/keep-cars-garages.html">how to keep a car</a>.</p>
+<p>You start with room for just three personal vehicles and can buy garages for more space, according to German site PC Games in a pre-launch article citing a Famitsu interview with Rockstar. More in <a href="../money/keep-cars-garages.html">how to keep a car</a>. Wondering whether money is lost on death? See <a href="../money/buckme-bank.html">BuckMe bank and savings</a>.</p>
 <h2>What about businesses?</h2>
 <p>We haven't found a reliable post-launch source confirming businesses you can buy. GTA+ members get a Crosstown garage with an armory and a place to sell stolen goods, according to Vandal's launch coverage (see <a href="../pc-online/gta-plus.html">what GTA+ includes</a>).</p>
 <p class="note">Still unconfirmed by reliable sources: whether houses or businesses can be bought. We'll update this page as soon as that changes.</p>""",

@@ -11,9 +11,9 @@ Datos de Search Console: últimos 7 días salvo que se diga otra cosa. Posición
 | 2026-12-04 | problemas/xbox-one-ps4.html | el gta 6 se puede jugar en play 4 | 46 (3 meses) | 0 | 10,6 | Solo título y h1 | |
 | 2026-12-04 | dinero/coches-garajes.html | como quedarte un coche en gta 6 | 66 (3 meses) | 0 | 8,5 | Solo título y h1 | |
 | 2026-12-05 | preguntas/idioma-espanol.html (+ en/questions/languages.html) | gta 6 está en español | — | — | — | Respuesta con la consulta exacta, apartado qué está en español y qué no, nota sobre voces no oficiales (según Vandal), enlaces internos, título, h1 y descripción nuevos | |
+| 2026-12-05 | preguntas/comprar-casas.html (+ en/questions/buy-houses.html) | se pueden comprar casas en gta 6 | — | — | — | Respuesta con la consulta exacta, apartado «En resumen» (casas, garajes, negocios sin confirmar, GTA+), enlaces internos a GTA+ y banco, título y descripción nuevos. No se pudieron leer páginas de la competencia (sin WebFetch en la nube): sin hechos nuevos | |
 
 ## Cola (de más a menos impresiones con CTR bajo, a 04/12/2026)
-1. se pueden comprar casas en gta 6 → preguntas/comprar-casas.html
 2. how much is gta 6 → en/pc-online/price-editions.html (solo cambió el título el 04/12)
 3. gta plus / gta 6 plus → novedades/gta-plus.html
 4. gta 6 2 jugadores / cooperativo → preguntas/cooperativo.html
