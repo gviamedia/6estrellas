@@ -177,6 +177,8 @@ PAGINAS = {
     "preguntas/armas.html": "pistolas",
     "preguntas/cooperativo.html": "jason-lucia-tiroteo-coche",
     "preguntas/misiones-capitulo-1.html": "jason-pesca",
+    "preguntas/gta-6-para-padres.html": "atardecer-arbol",
+    "preguntas/regalos-gta-6.html": "jason-lucia-descapotable",
     "dinero/ganar-dinero.html": "jason-lucia-banco",
     "dinero/banco-y-ahorros.html": "lucia-cheques",
     "dinero/coches-garajes.html": "taller-coches",

@@ -72,7 +72,10 @@ def portada():
         mas = f'Ver las {len(its)} →' if len(its) > 6 else 'Ver sección →'
         bloques.append(f'<section class="sec-block" aria-labelledby="h-{sec}"><div class="sec-head"><h2 id="h-{sec}"><a href="{sec}/">{SEC_LARGO[sec]}</a></h2>'
                        f'<a class="more" href="{sec}/">{mas}</a></div><ul class="list">{lis}</ul></section>')
-    tops = [("novedades/gta-6-online.html", "¿GTA 6 tiene modo online? Estado actual"),
+    # Temporada: quitar las dos primeras el 7/1/2027.
+    tops = [("preguntas/regalos-gta-6.html", "Qué regalar a un fan de GTA 6 (Navidad y Reyes)"),
+            ("preguntas/gta-6-para-padres.html", "¿GTA 6 es para niños? PEGI y control parental"),
+            ("novedades/gta-6-online.html", "¿GTA 6 tiene modo online? Estado actual"),
             ("problemas/no-carga-errores.html", "GTA 6 no carga o no arranca: qué hacer"),
             ("preguntas/trucos.html", "Trucos de GTA 6: todos los códigos"),
             ("preguntas/secretos-easter-eggs.html", "Secretos y easter eggs encontrados"),

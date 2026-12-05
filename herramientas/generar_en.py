@@ -145,7 +145,8 @@ def articulo(a):
     sec = en_rel.split("/")[0]
     p, s = prefijos(en_rel)
     path = EN / en_rel
-    pub = pub_anterior(path)
+    pub = pub_anterior(path) if path.exists() else a.get("pub", PUB)
+    review = a.get("review", (REVIEW[0], REVIEW[1], "November 20, 2026"))
     art = {"@context": "https://schema.org", "@type": "Article", "headline": a["h1"], "description": a["desc"],
            "image": [sitio.img_url(clave_img(en_rel))], "datePublished": pub, "dateModified": pub, "inLanguage": "en",
            "author": AUTHOR, "publisher": PUBLISHER, "mainEntityOfPage": url(en_rel)}
@@ -168,7 +169,7 @@ def articulo(a):
 {sitio.con_galerias(a["body"], a["es"], "en", s)}
 </div>
 <section class="sources"><h2>Sources</h2><ul>{src}</ul>
-<p class="small">Written by Six Stars from the sources above, checked on November 20, 2026. Spot a mistake? Tell us via <a href="{p}about.html">About us</a>.</p></section>
+<p class="small">Written by Six Stars from the sources above, checked on {review[2]}. Spot a mistake? Tell us via <a href="{p}about.html">About us</a>.</p></section>
 </article>
 
 <section class="related" aria-labelledby="rel-t"><h2 id="rel-t">Related questions</h2><ul>{rel}</ul></section>
@@ -194,7 +195,10 @@ def indice(sec):
     return EN / sec / "index.html", html
 
 
-TOPS = [("pc-online/gta-6-online.html", "Does GTA 6 have online? Current status"),
+# Temporada: quitar las dos primeras el 7/1/2027.
+TOPS = [("questions/gta-6-gift-guide.html", "GTA 6 gift guide for the holidays"),
+        ("questions/gta-6-for-parents.html", "Is GTA 6 OK for kids? Ratings and controls"),
+        ("pc-online/gta-6-online.html", "Does GTA 6 have online? Current status"),
         ("issues/not-loading-fixes.html", "GTA 6 won't load: what to try"),
         ("questions/cheats.html", "GTA 6 cheats: every known code"),
         ("questions/secrets-easter-eggs.html", "Secrets and Easter eggs found so far"),

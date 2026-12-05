@@ -588,7 +588,7 @@ dict(es="problemas/edicion-fisica-sin-disco.html", en="issues/physical-edition-n
 <li>PlayStation codes are region-locked to your account's region; Xbox codes aren't.</li>
 </ul>
 <h2>Buying it as a gift?</h2>
-<p>If it's for someone whose PlayStation account is registered in another country, check the code's region first. Xbox doesn't have that problem.</p>""",
+<p>If it's for someone whose PlayStation account is registered in another country, check the code's region first. Xbox doesn't have that problem. More checks and ideas in our <a href="../questions/gta-6-gift-guide.html">GTA 6 gift guide</a>.</p>""",
  sources=[(RS_ED, "Rockstar Support: GTA VI platforms, editions and versions (updated Nov 18, 2026)"),
           (RS_INST, "Rockstar Support: GTA VI installation requirements")],
  related=["issues/download-size.html", "pc-online/price-editions.html", "questions/play-offline.html"]),
@@ -634,7 +634,8 @@ dict(es="problemas/xbox-one-ps4.html", en="issues/ps4-xbox-one.html",
 <p>Rockstar's support site confirms GTA 6 is available through Xbox Cloud Gaming on Xbox Series X|S and Xbox One consoles, using Series S graphics settings. Rockstar only mentions Xbox consoles, not PC or phones, and warns that connection speed can affect performance.</p>
 <p>Rockstar doesn't spell out which subscription or purchase is required, and the Xbox Store listing only says “Cloud Gaming on Xbox consoles.” Check on your console before paying.</p>
 <h2>PS4</h2>
-<p>There's no PS4 version and no cloud option for PS4. Rockstar says the game supports Remote Play, but Remote Play streams from a PS5 you own, so it doesn't help if you only have a PS4.</p>""",
+<p>There's no PS4 version and no cloud option for PS4. Rockstar says the game supports Remote Play, but Remote Play streams from a PS5 you own, so it doesn't help if you only have a PS4.</p>
+<p>Thinking of buying it for someone with a PS4? See our <a href="../questions/gta-6-gift-guide.html">GTA 6 gift guide</a>.</p>""",
  sources=[(RS_ED, "Rockstar Support: GTA VI platforms, editions and versions"),
           (NW_LAUNCH, "Rockstar Newswire: Grand Theft Auto VI Now Available (Nov 19, 2026)"),
           ("https://kotaku.com/gta-6-30-fps-confirmed-ps5-pro-pssr-xbox-cloud-streaming-2000755517", "Kotaku: 30fps, PSSR and Xbox Cloud")],
@@ -738,7 +739,8 @@ dict(es="novedades/precio-ediciones.html", en="pc-online/price-editions.html",
 <h2>Pre-order bonuses</h2>
 <p>Digital purchases before November 20, 2026 included the Vintage Vice City Pack ('55 Vapid Stanier sedan and garage, outfits and hairstyles, an exclusive weapon pattern) and a month of GTA+. Physical pre-orders included the Vintage Vice City Pack but not GTA+. Rockstar's launch post called November 19 the last day.</p>
 <h2>Rating</h2>
-<p>Rockstar's posts list these content descriptors: Blood and Gore, Intense Violence, Mature Humor, Nudity, Strong Language, Strong Sexual Content, Use of Drugs and Alcohol, plus In-Game Purchases. In Europe it's rated PEGI 18.</p>
+<p>Rockstar's posts list these content descriptors: Blood and Gore, Intense Violence, Mature Humor, Nudity, Strong Language, Strong Sexual Content, Use of Drugs and Alcohol, plus In-Game Purchases. In Europe it's rated PEGI 18. What that means and how to set limits on the console: <a href="../questions/gta-6-for-parents.html">is GTA 6 OK for kids?</a></p>
+<p>Buying it as a gift? See our <a href="../questions/gta-6-gift-guide.html">GTA 6 gift guide</a> first.</p>
 <p>Prices can change with sales. Always check the current price in the store.</p>""",
  sources=[("https://ir.take2games.com/node/32311", "Take-Two: Grand Theft Auto VI pre-orders announcement (June 24, 2026)"),
           (RS_ED, "Rockstar Support: GTA VI platforms, editions and versions"),
@@ -1214,6 +1216,92 @@ _c["body"] = _c["body"].replace("<h2>Other official characters</h2>", """<h2>Who
 <p>According to the official credits, Jason is played by Dylan Rourke and Lucia by Manni L. Perez. The full cast is in <a href="voice-actors-cast.html">GTA 6 voice actors and cast</a>.</p>
 <h2>Other official characters</h2>""", 1)
 _c["sources"] = _c["sources"] + [_CREDITS]
+
+# Navidad y Reyes (5/12/2026): guía para padres y guía de regalos. Español en paginas_reyes.py.
+_REYES = dict(pub="2026-12-05T12:00:00+01:00", reviewed=("2026-12-05", "Reviewed December 5, 2026"),
+              review=("2026-12-05", "Reviewed December 5, 2026", "December 5, 2026"))
+ARTICULOS.append(dict(es="preguntas/gta-6-para-padres.html", en="questions/gta-6-for-parents.html",
+ title="Is GTA 6 OK for Kids? Age Rating and Parental Controls",
+ h1="Is GTA 6 OK for kids? Age rating and parental controls",
+ desc="GTA 6 is rated M (17+) by the ESRB and PEGI 18 in Europe. What's in it, and how to limit age, play time, spending and chat on PS5 and Xbox.",
+ chip=OK,
+ answer="No. GTA 6 is rated M for Mature 17+ by the ESRB and PEGI 18 (adults only) in Europe, for graphic violence, sexual content and drug use. If a younger player is going to play it anyway, PS5 and Xbox let you limit game ratings, play time, spending and chat.",
+ body="""<h2>What the ratings say</h2>
+<ul>
+<li><strong>ESRB (US and Canada): M for Mature 17+</strong>, with seven content descriptors: Blood and Gore, Intense Violence, Mature Humor, Nudity, Strong Language, Strong Sexual Content, and Use of Drugs and Alcohol. It also flags In-Game Purchases.</li>
+<li><strong>PEGI (Europe): 18.</strong> PEGI says it restricts the game to adults because of "strong graphic violence, strong sexual themes and use of illegal drugs."</li>
+</ul>
+<h2>What's in the game</h2>
+<p>A summary of what the ESRB and PEGI listings describe:</p>
+<ul>
+<li><strong>Violence:</strong> you play as two criminals, Jason and Lucia, and missions involve stealing cars, heists and dealing drugs. You can attack anyone, including civilians and police; violence is bloody and realistic, with decapitation and dismemberment, and there are scenes with torture victims.</li>
+<li><strong>Sex and nudity:</strong> sex scenes, nudity, and private dances in clubs where the player can touch the dancers.</li>
+<li><strong>Drugs and alcohol:</strong> the player character can use cocaine, marijuana and other drugs at any time, and cutscenes show drug use.</li>
+<li><strong>Language:</strong> frequent strong profanity; the ESRB also notes a racial slur, and PEGI mentions discriminatory language on the in-game TV and radio.</li>
+</ul>
+<h2>Online and purchases</h2>
+<p>GTA 6 is single-player: there's no online mode for now (see <a href="../pc-online/gta-6-online.html">does GTA 6 have online?</a>). Both ratings flag in-game purchases; PEGI notes the game can be played without them. There's also <a href="../pc-online/gta-plus.html">GTA+</a>, a paid monthly membership. A spending limit on the console avoids surprises.</p>
+<h2>Parental controls on PS5</h2>
+<ol>
+<li>Set up a family on the console under <em>Settings &gt; Family and Parental Controls &gt; Family Management</em>. You can also do it from your PlayStation account on the web or with the PlayStation Family app.</li>
+<li>Pick the child and set the age level for games and apps: they can only start games rated at or below that age.</li>
+<li>Use the play time settings to limit how long they play each day.</li>
+<li>The monthly spending limit is set to 0 by default, according to Sony; purchases come out of the family manager's wallet.</li>
+<li>Under <em>Communication and User-Generated Content</em>, choosing <em>Restrict</em> turns off text messages and voice chat with other players.</li>
+</ol>
+<h2>Parental controls on Xbox Series X|S</h2>
+<ol>
+<li>Create a family group with your Microsoft account and install the Xbox Family Settings app (iOS and Android).</li>
+<li>Filter games and apps by age rating.</li>
+<li>Set daily screen time limits, overall or for a single game.</li>
+<li>Turn on <em>Ask to buy</em> to get an email when your child wants to buy something.</li>
+<li>Allow or block online multiplayer and chat.</li>
+</ol>
+<h2>Buying it as a gift?</h2>
+<p>First check the console is a PS5 or an Xbox Series: <a href="../issues/ps4-xbox-one.html">it doesn't run on PS4</a>. Editions, prices and other gift ideas are in our <a href="gta-6-gift-guide.html">GTA 6 gift guide</a>.</p>""",
+ sources=[("https://www.esrb.org/ratings/41627/grand-theft-auto-vi/", "ESRB: Grand Theft Auto VI rating (M, Mature 17+)"),
+          ("https://pegi.info/search-pegi?q=grand+theft+auto+VI", "PEGI: Grand Theft Auto VI (PEGI 18)"),
+          ("https://www.playstation.com/en-us/support/account/ps5-parental-controls-spending-limits/", "PlayStation: PS5 parental controls and spending limits"),
+          ("https://www.xbox.com/en-US/family-hub", "Xbox: Family Hub"),
+          ("https://www.xbox.com/es-ES/apps/family-settings-app", "Xbox: Xbox Family Settings app")],
+ related=["questions/gta-6-gift-guide.html", "pc-online/price-editions.html", "pc-online/gta-plus.html"], **_REYES))
+
+ARTICULOS.append(dict(es="preguntas/regalos-gta-6.html", en="questions/gta-6-gift-guide.html",
+ title="GTA 6 Gift Guide: What to Buy and What to Check First",
+ h1="What to get a GTA 6 fan: a holiday gift guide",
+ desc="Before you gift GTA 6, check the console, the region and free space. Editions and prices, the disc-less box, and ideas if they already own it.",
+ chip=OK,
+ answer="If they don't have it yet, gift the game: the Standard Edition is $79.99 (boxed or digital) and the Ultimate Edition is $99.99 (digital only). First check three things: they have a PS5 or Xbox Series, a PlayStation box matches their account's region, and they have up to 212 GB free. If they already own it, see the ideas below.",
+ body="""<h2>Three things to check before you buy</h2>
+<ol>
+<li><strong>The console.</strong> GTA 6 is only out on PS5 and Xbox Series X|S. It doesn't run on PS4, and on Xbox One it's cloud-only (<a href="../issues/ps4-xbox-one.html">GTA 6 on PS4 and Xbox One</a>).</li>
+<li><strong>The region.</strong> The boxed edition has no disc, just a download code. Rockstar says PlayStation codes are locked to the account's region; Xbox codes aren't. If the person's account is from another country, check first (<a href="../issues/physical-edition-no-disc.html">the physical edition has no disc</a>).</li>
+<li><strong>Free space.</strong> Rockstar asks for up to 212 GB free depending on the console (<a href="../issues/download-size.html">GTA 6 download size</a>).</li>
+</ol>
+<h2>If they don't have the game yet</h2>
+<ul>
+<li><strong>Standard Edition, $79.99:</strong> boxed (with a code) or digital. The box is the one you can wrap.</li>
+<li><strong>Ultimate Edition, $99.99:</strong> digital only, with extra vehicles, weapons, businesses and more (<a href="../pc-online/price-editions.html">what Ultimate adds</a>).</li>
+</ul>
+<p>These are the US launch prices announced by Take-Two. Prices change with sales, so check on the day you buy.</p>
+<h2>If they already own it</h2>
+<ul>
+<li><strong>The Ultimate Edition Upgrade:</strong> Standard owners can buy it separately.</li>
+<li><strong>Store credit for their console</strong> (a PlayStation Store or Xbox gift card), for example to pay for <a href="../pc-online/gta-plus.html">GTA+</a>. Buy a card for the store of the country their account is in.</li>
+<li><strong>More PS5 storage:</strong> according to Sony, the PS5 supports a compatible M.2 SSD of up to 8 TB, and games play straight from it. Check Sony's requirements first: not every M.2 SSD works. A USB external drive can store PS5 games, but they have to be moved back to the internal SSD to play.</li>
+</ul>
+<h2>No console, or only a PS4?</h2>
+<p>They'll need a PS5 or an Xbox Series. The differences between models are in <a href="../issues/ps5-pro-vs-ps5-vs-xbox.html">GTA 6 on PS5 Pro vs PS5 vs Xbox Series</a>.</p>
+<h2>Watch out for</h2>
+<ul>
+<li><strong>PC versions:</strong> GTA 6 isn't out on PC. Any site selling or giving away a PC download is fake (<a href="../pc-online/gta-6-pc.html">GTA 6 on PC</a>).</li>
+<li><strong>Gifting it to a minor:</strong> it's rated M (17+) and PEGI 18. What's in it and how to set limits on the console: <a href="gta-6-for-parents.html">is GTA 6 OK for kids?</a></li>
+</ul>""",
+ sources=[(RS_ED, "Rockstar Support: GTA VI platforms, editions and versions"),
+          (RS_INST, "Rockstar Support: GTA VI installation requirements"),
+          ("https://ir.take2games.com/node/32311", "Take-Two: Grand Theft Auto VI pre-orders announcement (June 24, 2026)"),
+          ("https://www.playstation.com/en-us/accessories/storage-solutions/", "PlayStation: extra storage for PS5 (M.2 SSD and USB)")],
+ related=["questions/gta-6-for-parents.html", "issues/physical-edition-no-disc.html", "issues/ps5-pro-vs-ps5-vs-xbox.html"], **_REYES))
 
 # Páginas que no son artículos: equivalencias para hreflang y el selector.
 OTRAS = {
