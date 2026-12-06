@@ -736,8 +736,18 @@ dict(es="novedades/precio-ediciones.html", en="pc-online/price-editions.html",
  h1="How much is GTA 6? Standard vs Ultimate Edition",
  desc="GTA 6 costs $79.99 for the Standard Edition and $99.99 for the Ultimate Edition. What Ultimate adds, the physical copy and pre-order bonuses.",
  chip=OK,
- answer="In the US, the Standard Edition is $79.99 and the Ultimate Edition is $99.99, according to Take-Two's pre-order announcement.",
- body="""<h2>Editions</h2>
+ reviewed=("2026-12-06", "Reviewed December 6, 2026"),
+ answer="How much is GTA 6? In the US the Standard Edition costs $79.99 and the Ultimate Edition $99.99, according to Take-Two's pre-order announcement. In Spain the stores list €79.99 and €99.99.",
+ body="""<h2>GTA 6 price at a glance</h2>
+<table>
+<thead><tr><th>Edition</th><th>US price</th><th>Spain (stores)</th><th>Format</th></tr></thead>
+<tbody>
+<tr><td>Standard</td><td>$79.99</td><td>€79.99</td><td>Digital, or a physical box with a download code</td></tr>
+<tr><td>Ultimate</td><td>$99.99</td><td>€99.99</td><td>Digital only</td></tr>
+</tbody>
+</table>
+<p>GTA 6 is sold for PS5 and Xbox Series X|S only. There is no PC edition, so no PC price: see <a href="gta-6-pc.html">is GTA 6 on PC?</a> We haven't verified prices for other countries, so check your local store.</p>
+<h2>Editions</h2>
 <ul>
 <li><strong>Standard ($79.99):</strong> the game. Sold digitally and as a physical box with a download code (no disc).</li>
 <li><strong>Ultimate ($99.99):</strong> digital only. Standard owners can buy the Ultimate Edition Upgrade separately at any time.</li>
@@ -749,6 +759,7 @@ dict(es="novedades/precio-ediciones.html", en="pc-online/price-editions.html",
 <h2>Rating</h2>
 <p>Rockstar's posts list these content descriptors: Blood and Gore, Intense Violence, Mature Humor, Nudity, Strong Language, Strong Sexual Content, Use of Drugs and Alcohol, plus In-Game Purchases. In Europe it's rated PEGI 18. What that means and how to set limits on the console: <a href="../questions/gta-6-for-parents.html">is GTA 6 OK for kids?</a></p>
 <p>Buying it as a gift? See our <a href="../questions/gta-6-gift-guide.html">GTA 6 gift guide</a> first.</p>
+<p>Playing without a connection? See <a href="../questions/play-offline.html">can you play GTA 6 offline?</a> Want to know how much the extras are worth? See <a href="gta-plus.html">what GTA+ includes</a>.</p>
 <p>Prices can change with sales. Always check the current price in the store.</p>""",
  sources=[("https://ir.take2games.com/node/32311", "Take-Two: Grand Theft Auto VI pre-orders announcement (June 24, 2026)"),
           (RS_ED, "Rockstar Support: GTA VI platforms, editions and versions"),
