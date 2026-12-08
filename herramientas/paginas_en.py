@@ -768,11 +768,11 @@ dict(es="novedades/precio-ediciones.html", en="pc-online/price-editions.html",
  related=["pc-online/gta-plus.html", "issues/physical-edition-no-disc.html", "money/fastest-car.html"]),
 
 dict(es="novedades/gta-plus.html", en="pc-online/gta-plus.html",
- title="GTA+ in GTA 6: What the Membership Includes",
+ title="GTA Plus in GTA 6: What It Includes and the Free Month",
  h1="What does GTA+ include in GTA 6?",
- desc="What the GTA+ membership gives you in GTA 6: an exclusive Elegy, a Crosstown garage, Scooter Bros Premium, free transit and discounts.",
- chip=OK,
- answer="Rockstar confirmed GTA+ now includes GTA 6 bonuses. According to Vandal's launch coverage, they include an exclusive Elegy, a Crosstown garage with an armory, Scooter Bros Premium, free public transit and 10% off vehicle sales.",
+ desc="GTA Plus in GTA 6: what the membership includes (exclusive Elegy, Crosstown garage, free transit), how the free month works and if it is worth it.",
+ chip=OK, reviewed=("2026-12-08", "Reviewed December 8, 2026"),
+ answer="GTA Plus (GTA+) is Rockstar's monthly membership, and Rockstar confirmed it now includes GTA 6 bonuses. According to Vandal's launch coverage, they include an exclusive Elegy, a Crosstown garage with an armory, Scooter Bros Premium, free public transit and 10% off vehicle sales. Digital purchases before November 20, 2026 included a free month.",
  body="""<h2>Member benefits, per Vandal</h2>
 <ul>
 <li>An exclusive '90 Annis Elegy with custom bodywork.</li>
@@ -785,7 +785,17 @@ dict(es="novedades/gta-plus.html", en="pc-online/gta-plus.html",
 <h2>The free month with purchase</h2>
 <p>According to Rockstar, digital purchases before November 20, 2026 included one month of GTA+. On Xbox, the store listing we checked gives 180 days from the pre-order to redeem it. After that it renews as a paid membership, so check auto-renewal in your account if you don't want to keep it.</p>
 <h2>Is it worth it?</h2>
-<p>You don't need it for the story. It saves time with the garage and getting around. If you're unsure, start without it and see <a href="../money/make-money.html">how to make money early</a>.</p>""",
+<p>You don't need it for the story. It saves time with the garage and getting around. If you're unsure, start without it and see <a href="../money/make-money.html">how to make money early</a>.</p>
+<h2>What we know and what we don't</h2>
+<p><span class="chip warn">Unconfirmed</span> Rockstar said on November 19 that GTA+ now includes GTA 6 bonuses but did not list them, so the list above relies on Vandal. We have not verified the monthly price in Spain: check your console store before paying.</p>
+<h2>How to avoid paying by accident</h2>
+<p>If you used the included month, turn off auto-renewal in your PlayStation or Xbox subscription settings before it ends. See also <a href="price-editions.html">GTA 6 price and editions</a>.</p>
+<h2>You might also like</h2>
+<ul>
+<li><a href="../money/keep-cars-garages.html">How to keep a stolen car</a>, to compare with the GTA+ garage.</li>
+<li><a href="../questions/buy-houses.html">Buying houses and businesses</a>.</li>
+<li><a href="gta-6-online.html">Does GTA 6 have online?</a> GTA+ is not an online mode.</li>
+</ul>""",
  sources=[(NW_LAUNCH, "Rockstar Newswire: Grand Theft Auto VI Now Available (Nov 19, 2026)"),
           (RS_ED, "Rockstar Support: GTA VI platforms, editions and versions"),
           (VANDAL_LIVE, "Vandal (Spanish): GTA 6 launch live coverage, GTA+ details"),

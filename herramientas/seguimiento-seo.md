@@ -13,9 +13,9 @@ Datos de Search Console: últimos 7 días salvo que se diga otra cosa. Posición
 | 2026-12-05 | preguntas/idioma-espanol.html (+ en/questions/languages.html) | gta 6 está en español | — | — | — | Respuesta con la consulta exacta, apartado qué está en español y qué no, nota sobre voces no oficiales (según Vandal), enlaces internos, título, h1 y descripción nuevos | |
 | 2026-12-05 | preguntas/comprar-casas.html (+ en/questions/buy-houses.html) | se pueden comprar casas en gta 6 | — | — | — | Respuesta con la consulta exacta, apartado «En resumen» (casas, garajes, negocios sin confirmar, GTA+), enlaces internos a GTA+ y banco, título y descripción nuevos. No se pudieron leer páginas de la competencia (sin WebFetch en la nube): sin hechos nuevos | |
 | 2026-12-06 | en/pc-online/price-editions.html (+ novedades/precio-ediciones.html sin cambios) | how much is gta 6 | — | — | — | Respuesta con la consulta exacta en la primera frase (EE. UU. y España), tabla de precios por edición, aviso de que no hay edición PC y de que no se verificaron otros países, enlaces internos (PC, offline, GTA+), fecha de revisión 06/12. Sin WebFetch en la nube: sin hechos nuevos | |
+| 2026-12-08 | novedades/gta-plus.html (+ en/pc-online/gta-plus.html) | gta plus gta 6 | — | — | — | Consulta exacta en la primera frase, apartado «qué sabemos y qué no» (precio sin verificar, lista según Vandal), cómo evitar la renovación, enlaces internos, título y descripción nuevos. Sin WebFetch en la nube (subagente denegado): sin hechos nuevos | |
 
 ## Cola (de más a menos impresiones con CTR bajo, a 04/12/2026)
-3. gta plus / gta 6 plus → novedades/gta-plus.html
 4. gta 6 2 jugadores / cooperativo → preguntas/cooperativo.html
 5. do you lose buckme money when you die → en/money/buckme-bank.html
 6. cómo bajar el perfil criminal → preguntas/perder-a-la-policia.html
