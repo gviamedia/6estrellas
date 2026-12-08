@@ -398,20 +398,23 @@ dict(es="preguntas/armas.html", en="questions/weapons.html",
  related=["questions/lose-wanted-level.html", "questions/cheats.html", "money/make-money.html"]),
 
 dict(es="preguntas/cooperativo.html", en="questions/co-op.html",
- title="Does GTA 6 Have Co-op? Multiplayer Status Explained",
+ title="GTA 6 Co-op for 2 Players: What Is Confirmed",
  h1="Does GTA 6 have co-op?",
- desc="There's no confirmed co-op for GTA 6's story. What Rockstar has said, what's rumor, and where online multiplayer stands.",
+ desc="Can you play GTA 6 co-op with 2 players? Rockstar hasn't confirmed co-op or split screen. What's rumor and where online stands.",
  chip=PART,
- answer="No co-op has been confirmed. Rockstar hasn't announced a co-op mode for the story, and the game launched as a single-player experience with no online mode.",
- body="""<h2>The closest thing to co-op</h2>
+ answer="GTA 6 co-op for 2 players: nothing is confirmed. Rockstar hasn't announced co-op for the story or split screen, and the game launched as a single-player experience with no online mode.",
+ body="""<h2>Co-op, split screen and online: three different things</h2>
+<ul><li><strong>Story co-op (2 players):</strong> not confirmed.</li><li><strong>Split screen on the same couch:</strong> we haven't found confirmation from Rockstar.</li><li><strong>Online with other players:</strong> no online mode announced; without it there are no networked sessions.</li></ul>
+<h2>The closest thing to co-op</h2>
 <p>The closest thing shown officially is switching between the two protagonists, Jason and Lucia, as the story progresses. Details in <a href="switch-characters.html">how to switch characters</a>.</p>
 <h2>Rumors</h2>
-<p>Some leakers have talked about a two-player campaign. Rockstar hasn't confirmed it, so we treat it as a rumor.</p>
+<p>Some leakers have talked about a two-player campaign. Rockstar hasn't confirmed it, so we treat it as a rumor. In October, <a href="https://www.que.es/2026/10/18/gta-6-cooperativo-campana/" rel="noopener" target="_blank">que.es</a> (Spanish) headlined that the campaign 'will be for two'; we couldn't check it against a Rockstar announcement, so <span class="chip warn">Unconfirmed</span>. GTABase also has an article on <a href="https://www.gtabase.com/gta-6/articles/can-you-play-gta-6-in-co-op-or-split-screen" rel="noopener" target="_blank">co-op and split screen</a>, which we haven't read in full.</p>
 <h2>And online?</h2>
 <p>GTA 6 launched as a single-player experience and Rockstar hasn't announced an online mode or a date. See the <a href="../pc-online/gta-6-online.html">current status of GTA 6 Online</a>.</p>""",
- sources=[("https://www.svg.com/2245882/gta-6-online-multiplayer-rockstar-updates/", "SVG: What Rockstar has (and hasn't) said about GTA 6 multiplayer"),
+ sources=[("https://www.que.es/2026/10/18/gta-6-cooperativo-campana/", "que.es: headline about a two-player campaign (Oct 18, 2026; unconfirmed)"),
+          ("https://www.svg.com/2245882/gta-6-online-multiplayer-rockstar-updates/", "SVG: What Rockstar has (and hasn't) said about GTA 6 multiplayer"),
           ("https://beebom.com/gta-6-single-player-game/", "Beebom: Is GTA 6 single-player only at launch?")],
- related=["pc-online/gta-6-online.html", "questions/switch-characters.html", "questions/play-offline.html"]),
+ related=["pc-online/gta-6-online.html", "questions/switch-characters.html", "questions/play-offline.html", "pc-online/gta-plus.html"]),
 
 dict(es="preguntas/misiones-capitulo-1.html", en="questions/chapter-1-missions.html",
  title="GTA 6 Chapter 1 Missions List (No Spoilers) and Missables",

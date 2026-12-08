@@ -97,10 +97,10 @@ PAGINAS = [
 
     dict(dir="preguntas", slug="cooperativo",
          h1="¿GTA 6 tiene cooperativo? Qué hay de multijugador",
-         desc="No hay modo cooperativo confirmado para la historia de GTA 6. Qué ha dicho Rockstar, qué son rumores y qué pasa con el online.",
+         desc="¿Se puede jugar a GTA 6 con 2 jugadores en cooperativo? Rockstar no ha confirmado cooperativo ni pantalla dividida. Qué es rumor y qué pasa con el online.",
          card="No hay cooperativo confirmado para la historia. Lo único parecido es alternar entre Jason y Lucia.",
          chip=("warn", "Parcialmente confirmado"),
-         answer="No hay cooperativo confirmado. Rockstar no ha anunciado un modo cooperativo para la historia y el juego salió como experiencia para un jugador, sin modo online.",
+         answer="GTA 6 a 2 jugadores en cooperativo: no hay nada confirmado. Rockstar no ha anunciado cooperativo para la historia ni pantalla dividida, y el juego salió como experiencia para un jugador, sin modo online.",
          body="""<h2>Lo único parecido al cooperativo</h2>
 <p>Lo más cercano que se ha mostrado en la presentación oficial es alternar entre los dos protagonistas, Jason y Lucia, a medida que avanza la historia. Los detalles están en <a href="cambiar-jason-lucia.html">cambiar entre Jason y Lucia</a>.</p>
 <h2>Rumores</h2>
