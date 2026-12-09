@@ -471,22 +471,38 @@ dict(es="dinero/ganar-dinero.html", en="money/make-money.html",
  related=["money/buckme-bank.html", "money/keep-cars-garages.html", "questions/lose-wanted-level.html"]),
 
 dict(es="dinero/banco-y-ahorros.html", en="money/buckme-bank.html",
- reviewed=DEC04,
- title="GTA 6 BuckMe Bank: Do You Lose Money When You Die?",
+ reviewed=("2026-12-09", "Reviewed December 9, 2026"),
+ title="Do You Lose BuckMe Money When You Die in GTA 6?",
  h1="Do you lose money when you die in GTA 6?",
- desc="In GTA 6 you lose pocket cash when Wasted or Busted, but not what's in BuckMe. How the account works, interest, and why Family Savings is a one-way trip.",
+ desc="You lose pocket cash when you die or get busted in GTA 6, but not what's in BuckMe checking or Family Savings. How to keep your money safe.",
  chip=ONE,
- answer="Yes: all the cash you're carrying is lost if you're Wasted or Busted. Move it into your BuckMe checking account. And be careful: money put into Family Savings can never come back out.",
+ answer="No, you don't lose BuckMe money when you die in GTA 6. You lose the cash in your pockets if you're Wasted or Busted, but not what's in BuckMe checking or Family Savings. Be careful: money put into Family Savings can never come back out.",
  body="""<h2>Pocket cash</h2>
 <p>Jason and Lucia can each carry up to $20,000 in cash. Most businesses take it for purchases up to $1,000. If you're Wasted or Busted, you lose all of it.</p>
 <h2>BuckMe checking account</h2>
 <p>It unlocks during Chapter 1 and handles every purchase over $1,000. Open the BuckMe app from your phone (d-pad up). Each character has their own account, and balance limits rise as the story goes on, with upgrades flagged in Chapters 2, 3 and 4. If you hit the limit, incoming payments sit as pending until there's room.</p>
 <h2>Family Savings: one-way only</h2>
 <p>Family Savings is shared between Jason and Lucia and has five savings goals. Once money goes in, it can never be transferred out, though bigger balances earn more interest when the limit rises. Think before you transfer.</p>
+<h2>What you lose and what you keep</h2>
+<ul>
+<li><strong>Pocket cash:</strong> all lost when Wasted or Busted.</li>
+<li><strong>BuckMe checking:</strong> safe.</li>
+<li><strong>Family Savings:</strong> safe, but it can't be withdrawn.</li>
+</ul>
+<h2>How to keep your money safe</h2>
+<ul>
+<li>Deposit cash at an ATM after every job, before you drive off; your phone's ATM Finder shows the nearest one.</li>
+<li>Keep your pockets light before robberies, raids or long getaways.</li>
+<li>Stash bags in your trunk can still be lost if you don't shake the cops, so get them to a fence quickly.</li>
+<li>Move money into Family Savings before your checking balance nears its limit, so payments keep arriving.</li>
+</ul>
+<p>According to GTABase (a single source, <span class="chip warn">Unconfirmed</span>), savings goals raise your checking limit: $5,000 saved gives $15,000, $10,000 gives $100,000 and $100,000 gives $500,000. It also advises having $5,000 in Family Savings before Chapter 1 ends, because pocket cash and checking are lost when Tourist Trap begins. Checked December 9, 2026.</p>
+<p>Related: <a href="make-money.html">how to make money early on</a> and <a href="../questions/lose-wanted-level.html">how to lose a wanted level</a>.</p>
 <h2>BuckMe interest: fixed on November 30</h2>
 <p>Rockstar's official notes for the November 30 update fix an issue that blocked interest payments on BuckMe balances. If you weren't getting interest, install the update. More in <a href="../pc-online/patch-notes-updates.html">GTA 6 patch notes</a>.</p>
-<p>Everything above that section comes from GamesRadar's guide.</p>""",
+<p>The account basics come from GamesRadar's guide; the safety tips and limits come from GTABase.</p>""",
  sources=[("https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/", "GamesRadar: How to manage money in GTA 6 and use BuckMe bank"),
+          ("https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6", "GTABase: How to keep your money safe in GTA 6"),
           ("https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", "Rockstar Support: Title Update 930.087.001 notes (BuckMe interest)")],
  related=["money/make-money.html", "money/keep-cars-garages.html", "questions/how-to-save.html"]),
 
