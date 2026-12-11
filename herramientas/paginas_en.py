@@ -332,12 +332,12 @@ dict(es="preguntas/notas-analisis.html", en="questions/review-scores.html",
  related=["questions/how-long-to-beat.html", "questions/endings-choices.html", "issues/ps5-pro-vs-ps5-vs-xbox.html"]),
 
 dict(es="preguntas/perder-a-la-policia.html", en="questions/lose-wanted-level.html",
- reviewed=DEC04,
- title="How to Lose the Cops in GTA 6: Wanted Level and Criminal Profile",
+ reviewed=("2026-12-11", "Reviewed December 11, 2026"),
+ title="How to Lower Your Criminal Profile in GTA 6 and Lose the Cops",
  h1="How do you lose the cops in GTA 6?",
- desc="GTA 6 police remember what you look like and track a criminal profile. Changing clothes and your getaway car helps you slip away.",
+ desc="How to lower your criminal profile in GTA 6: stay stealthy, shoot arms and legs, avoid kills and be kind to animals. Plus how to shake the police.",
  chip=OK,
- answer="Police remember what you look like: they share your description over the radio and the game keeps a criminal profile of how you behave. Changing your clothes and your getaway car helps you slip past them.",
+ answer="To lower your criminal profile in GTA 6, play stealthily and kill as few people as possible: per GTABase, crouch, knock enemies out instead of killing them, and avoid explosives and headshots. To lose the cops, change your clothes and your getaway car.",
  body="""<h2>What's new compared with GTA V</h2>
 <ul>
 <li><strong>Criminal profile:</strong> the game tracks how you behave, and that changes how police and the wider world treat you (Push Square, Kotaku).</li>
@@ -345,11 +345,25 @@ dict(es="preguntas/perder-a-la-policia.html", en="questions/lose-wanted-level.ht
 <li><strong>Clothes:</strong> Kotaku says you can change clothes if you have heat, and Push Square says a change of clothes and getaway car can let you slip past the police undetected.</li>
 <li><strong>Non-lethal shots:</strong> you can target non-vital areas to incapacitate people without killing them (Push Square). Kotaku notes that a violent streak can get you labeled a psycho by the criminal profile system.</li>
 </ul>
+<h2>How to lower your criminal profile</h2>
+<p>The criminal profile tracks how you play, not just how wanted you are. According to the community-written <a href="https://www.gtabase.com/gta-6/articles/how-to-lower-criminal-profile-in-gta-6" rel="noopener" target="_blank">GTABase guide</a>, these habits lower it or keep it from rising:</p>
+<ul>
+<li><strong>Stealth:</strong> crouch whenever you aren't in a hurry. Loud guns and explosives forfeit the stealth bonus.</li>
+<li><strong>Distraction:</strong> throw bottles or cans, or use the whistle to lure an enemy away without being detected.</li>
+<li><strong>Knock-outs:</strong> sneak up on an enemy who hasn't spotted you and use the grab prompt.</li>
+<li><strong>Avoid kills:</strong> no headshots (they're lethal); with Focus, aim at arms or legs. Skip explosives too, including propane tanks.</li>
+<li><strong>Retry from the checkpoint</strong> if you're detected, and consider a separate save slot in case you can't recover.</li>
+<li><strong>Animals:</strong> killing them counts as psychotic (except bears or crocodiles in self-defense); feeding Jason's snake Dolores or petting cats and dogs helps.</li>
+</ul>
+<p>Jason and Lucia have separate profiles. Per GTABase you check yours with D-pad right, and the top level, “Irredeemable”, can't be lowered without glitches; we couldn't confirm that in a second source.</p>
+<p><span class="chip warn">Unconfirmed</span> Level names differ between sources: GTABase lists Professional, Hardened, Violent, Psycho and Irredeemable, while <a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6s-criminal-profile-system-sounds-pretty-interesting-isnt-a-direct-copy-of-red-deads-honor-system/" rel="noopener" target="_blank">PC Gamer</a>, relaying another outlet's preview, lists Professional, Aggressive, Violent, Psycho and a “shattered” state that can't change. Rockstar hasn't published the list, so treat the names as indicative (reviewed December 11, 2026).</p>
 <h2>What follows from that</h2>
 <p>Getting out of sight and changing your look works better than fleeing at full speed in the same car and outfit. This page summarizes what reviews describe; we'll expand it as reliable guides cover the wanted system in more detail.</p>
 <h2>If your Wanted Level won't drop</h2>
 <p>That was a bug. Per Rockstar's official notes, the November 23 update fixes not being able to lose your Wanted Level, and the November 30 update fixes Wanted levels rising, falling or applying with no witnesses. Install the latest version (see <a href="../pc-online/patch-notes-updates.html">patch notes</a>).</p>""",
- sources=[(TK, "Kotaku: Grand Theft Auto 6 review"),
+ sources=[("https://www.gtabase.com/gta-6/articles/how-to-lower-criminal-profile-in-gta-6", "GTABase: how to lower your criminal profile"),
+          ("https://www.pcgamer.com/games/grand-theft-auto/gta-6s-criminal-profile-system-sounds-pretty-interesting-isnt-a-direct-copy-of-red-deads-honor-system/", "PC Gamer: GTA 6 criminal profile system"),
+          (TK, "Kotaku: Grand Theft Auto 6 review"),
           (PSQ, "Push Square: Grand Theft Auto 6 review"),
           ("https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s", "Rockstar Support: November 23, 2026 update (Wanted Level)"),
           ("https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", "Rockstar Support: Title Update 930.087.001 (police and Wanted system)")],

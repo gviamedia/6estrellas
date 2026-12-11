@@ -16,9 +16,9 @@ Datos de Search Console: últimos 7 días salvo que se diga otra cosa. Posición
 | 2026-12-08 | novedades/gta-plus.html (+ en/pc-online/gta-plus.html) | gta plus gta 6 | — | — | — | Consulta exacta en la primera frase, apartado «qué sabemos y qué no» (precio sin verificar, lista según Vandal), cómo evitar la renovación, enlaces internos, título y descripción nuevos. Sin WebFetch en la nube (subagente denegado): sin hechos nuevos | |
 | 2026-12-08 | preguntas/cooperativo.html (+ en/questions/co-op.html) | gta 6 2 jugadores cooperativo | — | — | — | Consulta exacta en la primera frase, apartado «cooperativo, pantalla dividida y online» (3 cosas distintas), rumor de que.es (18/10) marcado «Sin confirmar», enlace interno a GTA+, título y descripción nuevos (h1 igual). Sin WebFetch en la nube: solo titulares de búsqueda, sin hechos nuevos | |
 | 2026-12-09 | dinero/banco-y-ahorros.html (+ en/money/buckme-bank.html) | do you lose buckme money when you die | — | — | — | Respuesta con la consulta exacta (BuckMe y ahorros a salvo, efectivo no), resumen qué se pierde/qué no, cómo no perder dinero (cajero, bolsas de botín, límites; GTABase, sin confirmar), enlaces internos; en inglés título y descripción nuevos (h1 igual). Solo un WebFetch (GTABase) | |
+| 2026-12-11 | preguntas/perder-a-la-policia.html (+ en/questions/lose-wanted-level.html) | cómo bajar el perfil criminal | — | — | — | Respuesta con la consulta exacta, apartado «Cómo bajar el perfil criminal» (sigilo, no matar, animales; GTABase), nombres de niveles discrepantes con PC Gamer marcados «Sin confirmar», título y descripción nuevos (h1 igual) | |
 
 ## Cola (de más a menos impresiones con CTR bajo, a 04/12/2026)
-6. cómo bajar el perfil criminal → preguntas/perder-a-la-policia.html
 7. ahorros familiares para qué sirven → dinero/banco-y-ahorros.html
 8. mods gta 6 → novedades/mods.html
 9. cuántos finales tiene gta 6 → preguntas/finales-decisiones.html
