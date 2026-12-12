@@ -900,11 +900,11 @@ dict(es="novedades/actualizaciones-parches.html", en="pc-online/patch-notes-upda
           ("https://www.informador.mx/entretenimiento/gta-6-filtran-la-fecha-de-su-proxima-actualizacion-tras-el-parche-1.003-20261201-0072.html", "El Informador (Spanish): leaked December 7 update (unconfirmed)")],
  related=["issues/not-loading-fixes.html", "money/buckme-bank.html", "pc-online/gta-6-online.html"]),
 dict(es="novedades/mods.html", en="pc-online/mods.html",
- title="Will GTA 6 Have Mods? Rockstar's Mod Rules Explained",
+ title="GTA 6 Mods: What Rockstar Allows and Bans",
  h1="Will GTA 6 have mods? What Rockstar's rules say",
- desc="Rockstar published mod guidelines for all its games. What they allow, what they restrict and why no official GTA 6 mod tools exist.",
+ desc="GTA 6 mods: no official mod tools or PC version yet. What Rockstar's mod guidelines allow and ban, and what's known about console mods.",
  chip=PART,
- answer="Rockstar has published mod guidelines for all of its games, GTA 6 included: they tolerate single-player, offline, non-commercial mods and restrict expanding the story, porting games or mixing titles. There's no PC version or official mod tools announced.",
+ answer="GTA 6 mods: as of December 12, 2026 there are no official mod tools and no PC version. What exists are the mod guidelines Rockstar updated in September for all its games: they tolerate single-player, offline, non-commercial mods and restrict expanding the story, porting games or mixing titles.",
  body="""<h2>What's allowed</h2>
 <p>According to press coverage, the guidelines accept single-player, offline, non-commercial projects that respect third-party intellectual property. Take-Two has said that, in general, it doesn't take legal action against that kind of project in its PC games.</p>
 <h2>What's restricted</h2>
@@ -914,9 +914,25 @@ dict(es="novedades/mods.html", en="pc-online/mods.html",
 <li>Paid and multiplayer mods, which are steered toward the official creator platform built on FiveM.</li>
 </ul>
 <h2>And GTA 6?</h2>
-<p>The guidelines are company-wide and aren't an announcement of mod tools for GTA 6. The game is only on PS5 and Xbox Series X|S; for PC, see <a href="gta-6-pc.html">when GTA 6 is coming to PC</a>. We haven't found a Rockstar text specific to GTA 6 mods.</p>""",
+<p>The guidelines are company-wide and aren't an announcement of mod tools for GTA 6. The game is only on PS5 and Xbox Series X|S; for PC, see <a href="gta-6-pc.html">when GTA 6 is coming to PC</a>. We haven't found a Rockstar text specific to GTA 6 mods.</p>
+<h2>Other things the guidelines ban</h2>
+<p>According to Power Up Gaming's summary (Sept 28, 2026, which doesn't link Rockstar's original document), the guidelines also rule out:</p>
+<ul>
+<li>Using third-party copyrighted material, real people's likeness or voice, or reusing Rockstar's voice performances.</li>
+<li>Porting the game to consoles or platforms where Rockstar hasn't released it.</li>
+<li>Charging for a mod outside the official creator platform, and adding gambling, loot boxes, crypto or third-party ads.</li>
+<li>Explicit sexual content, violent extremism or threats.</li>
+</ul>
+<p>It isn't a blanket ban on mods nor a modding licence: the Terms of Service and the creator platform licence still apply. How it affects FiveM role-play servers remains unclear.</p>
+<h2>Will GTA 6 be moddable on console?</h2>
+<p><span class="chip warn">Unconfirmed</span> A leak reported by GamingBible (Feb 12, 2026, no original source) suggests GTA 6 could support console mods thanks to a rumoured PC-hybrid Xbox; neither Rockstar nor Microsoft has confirmed it, and the outlet itself calls it "very unlikely" from Rockstar. Today, on PS5 and Xbox Series X|S, there is no official way to install mods.</p>
+<h2>The "GTA 6 mods" you see online</h2>
+<p>The ones on mod sites, such as the "GTA VI" tag on <a href="https://www.gta5-mods.com/all/tags/gta-vi/most-downloaded" rel="noopener" target="_blank">GTA5-Mods</a>, are GTA 5 PC mods with a GTA 6 theme, not mods for the new game. Download only from well-known sites. If you want in-game advantages, see <a href="../questions/cheats.html">GTA 6 cheats</a>.</p>
+<p class="small">Reviewed on December 12, 2026.</p>""",
  sources=[("https://www.invenglobal.com/articles/26384/no-exception-for-gta-6-rockstar-releases-mod-guidelines-across-all-titles", "Inven Global: No exception for GTA 6, Rockstar releases mod guidelines across all titles"),
           ("https://games.gg/news/rockstar-tightens-mod-rules-gta-6/", "games.gg: Rockstar tightens mod rules"),
+          ("https://powerupgaming.co.uk/2026/09/28/rockstar-announces-major-modding-restrictions-ahead-of-gta-6-heres-what-we-know/", "Power Up Gaming: Rockstar announces major modding restrictions (Sept 28, 2026)"),
+          ("https://www.gamingbible.com/news/gta-6-mods-console-real-new-leak-122220-20260212", "GamingBible: GTA 6 console mods leak (unconfirmed)"),
           ("https://www.pcgamer.com/au/rockstar-is-talking-with-openiv-developer-issues-new-statement-on-mods", "PC Gamer: Rockstar talks with the OpenIV developer, issues new statement on mods")],
  related=["pc-online/gta-6-pc.html", "questions/cheats.html", "pc-online/gta-6-online.html"]),
 

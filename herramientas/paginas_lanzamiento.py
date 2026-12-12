@@ -76,7 +76,7 @@ PAGINAS = [
 
     dict(dir="novedades", slug="mods",
          h1="¿Habrá mods en GTA 6? Lo que dicen las normas de Rockstar",
-         desc="Rockstar ha publicado normas de mods para todos sus juegos. Qué toleran, qué restringen y por qué no hay mods oficiales anunciados para GTA 6.",
+         desc="Mods de GTA 6: no hay herramientas oficiales ni versión de PC. Qué permiten y qué prohíben las normas de Rockstar y qué se sabe de mods en consola.",
          card="Rockstar ha publicado normas de mods para todos sus juegos. Qué toleran y qué restringen.",
          chip=("warn", "Parcialmente confirmado"),
          answer="Rockstar ha publicado normas de mods para todos sus juegos, GTA 6 incluido: toleran los mods de un jugador, sin conexión y sin ánimo de lucro, y restringen ampliar la historia, portar juegos o mezclar títulos. No hay versión de PC anunciada ni herramientas oficiales de mods.",
