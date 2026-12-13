@@ -223,20 +223,28 @@ dict(es="preguntas/primera-persona.html", en="questions/first-person-mode.html",
  related=["issues/ps5-pro-vs-ps5-vs-xbox.html", "questions/switch-characters.html", "pc-online/gta-6-pc.html"]),
 
 dict(es="preguntas/finales-decisiones.html", en="questions/endings-choices.html",
- title="How Many Endings Does GTA 6 Have? Choices and Missable Content",
+ reviewed=("2026-12-13", "Reviewed December 13, 2026"),
+ title="How Many Endings Does GTA 6 Have? What We Know (Dec 2026)",
  h1="How many endings does GTA 6 have?",
- desc="GTA 6 has multiple endings and your choices matter. What reviewers say about Jason and Lucia's relationship and missable content.",
+ desc="How many endings does GTA 6 have? Kotaku saw two; Vida Extra counts about eight, unconfirmed. What shapes the ending and what's missable.",
  chip=PART,
- answer="More than one, and your choices matter. Kotaku saw two endings; the total hasn't been confirmed.",
- body="""<h2>What's confirmed</h2>
-<p>There is more than one ending: Kotaku saw two in its review. Jason and Lucia's relationship can be platonic or romantic depending on your choices, also per Kotaku. Push Square cautions that some decisions feel more like an illusion than something truly meaningful.</p>
+ answer="How many endings does GTA 6 have? More than one, and your choices matter, but the exact number isn't confirmed: Kotaku saw two in its review, while Spanish outlet Vida Extra counts about eight (up to fourteen with branches), a single-source figure we mark as unconfirmed.",
+ body="""<h2>How many endings: what each source says</h2>
+<ul>
+<li><strong>Kotaku</strong> (review, Nov 18, 2026): saw two endings. It gives no total.</li>
+<li><strong>Vida Extra</strong> (Dec 10, 2026): counts around eight endings, up to fourteen with branches. <span class="chip warn">Unconfirmed</span> It is a single source, it doesn't match what Kotaku saw, and Rockstar hasn't given a number.</li>
+</ul>
+<h2>What decides the ending</h2>
+<p>According to Vida Extra, four things matter: your wanted-level record, the state of the relationship with your partner, the money you've saved and your choices in the last two missions. Kotaku confirms the relationship part: Jason and Lucia's bond can be platonic or romantic depending on your choices. The money and wanted-level factors remain unconfirmed. We don't describe each ending, to avoid spoilers.</p>
+<p>Push Square cautions that some decisions feel more like an illusion than something truly meaningful.</p>
 <h2>An early example</h2>
 <p>Early on you can decorate the beach house. It's optional, and according to Push Square, finishing it in time brings the couple closer, while skipping it means Lucia notices you didn't go the extra mile. It isn't clear whether it can be missed for good.</p>
 <h2>How to protect your run</h2>
 <p>Because <a href="replay-missions.html">missions can't be replayed</a>, save to a new slot before any mission with a choice. It's the only safe way to try the other option.</p>
-<p class="note">Still unconfirmed: the exact number of endings and whether you can redo an ending from the same save.</p>""",
+<p class="note">Still unconfirmed: the exact number of endings, whether money and wanted level count, and whether you can redo an ending from the same save. To see how long it takes to reach the end, check <a href="how-long-to-beat.html">how long GTA 6 takes to beat</a>.</p>""",
  sources=[(TK, "Kotaku: Grand Theft Auto 6 review (Nov 18, 2026)"),
-          (PSQ, "Push Square: Grand Theft Auto 6 review")],
+          (PSQ, "Push Square: Grand Theft Auto 6 review"),
+          ("https://www.vidaextra.com/accion/gta-6-todos-finales-disponibles-juego-rockstar-como-conseguirlos", "Vida Extra: all GTA 6 endings and how to get them (Dec 10, 2026, in Spanish)")],
  related=["questions/how-to-save.html", "questions/how-long-to-beat.html", "leonida/characters.html"]),
 
 dict(es="preguntas/idioma-espanol.html", en="questions/languages.html",
