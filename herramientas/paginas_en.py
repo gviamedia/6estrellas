@@ -223,20 +223,41 @@ dict(es="preguntas/primera-persona.html", en="questions/first-person-mode.html",
  related=["issues/ps5-pro-vs-ps5-vs-xbox.html", "questions/switch-characters.html", "pc-online/gta-6-pc.html"]),
 
 dict(es="preguntas/finales-decisiones.html", en="questions/endings-choices.html",
- title="How Many Endings Does GTA 6 Have? Choices and Missable Content",
+ reviewed=("2026-12-14", "Reviewed December 14, 2026"),
+ title="How Many Endings Does GTA 6 Have? What's Confirmed",
  h1="How many endings does GTA 6 have?",
- desc="GTA 6 has multiple endings and your choices matter. What reviewers say about Jason and Lucia's relationship and missable content.",
+ desc="How many endings does GTA 6 have? More than one and your choices matter, but the number isn't confirmed: Kotaku saw two, other sites say six or more.",
  chip=PART,
- answer="More than one, and your choices matter. Kotaku saw two endings; the total hasn't been confirmed.",
+ answer="More than one, and your choices matter, but the exact number of GTA 6 endings isn't confirmed. Kotaku saw two; other sites report six or more (as of Dec 14, 2026).",
  body="""<h2>What's confirmed</h2>
 <p>There is more than one ending: Kotaku saw two in its review. Jason and Lucia's relationship can be platonic or romantic depending on your choices, also per Kotaku. Push Square cautions that some decisions feel more like an illusion than something truly meaningful.</p>
+<h2>So how many are there? Sites disagree</h2>
+<p>Rockstar hasn't published a number. The sources don't match:</p>
+<ul>
+<li><strong>Two:</strong> what Kotaku saw in its review (Nov 18, 2026).</li>
+<li><strong>Six or more:</strong> per SVG (Nov 26, 2026), players have already found at least six and there may be more.</li>
+<li><strong>About eight, up to fourteen counting branches:</strong> per Vida Extra (Dec 10, 2026).</li>
+</ul>
+<p><span class="chip warn">Unconfirmed</span> The SVG and Vida Extra figures each come from a single source and we couldn't check them against Rockstar. Until Rockstar says otherwise, stick with &ldquo;more than one&rdquo;.</p>
+<h2>What decides the ending, according to those sites</h2>
+<p>SVG and Vida Extra agree it depends on several things at once, not one single choice. None of this is confirmed by Rockstar, so treat it as a guide:</p>
+<ul>
+<li>The decisions you make through the story and in the final missions.</li>
+<li>Jason and Lucia's relationship.</li>
+<li>The money in your BuckMe savings, which would affect the final scene (<a href="../money/buckme-bank.html">how the savings work</a>).</li>
+<li>Your wanted level, per Vida Extra (<a href="lose-wanted-level.html">how to lower your wanted level</a>).</li>
+</ul>
 <h2>An early example</h2>
 <p>Early on you can decorate the beach house. It's optional, and according to Push Square, finishing it in time brings the couple closer, while skipping it means Lucia notices you didn't go the extra mile. It isn't clear whether it can be missed for good.</p>
+<h2>Can you redo an ending?</h2>
+<p>No source explains it. What we do know is that <a href="replay-missions.html">missions can't be replayed</a>.</p>
 <h2>How to protect your run</h2>
-<p>Because <a href="replay-missions.html">missions can't be replayed</a>, save to a new slot before any mission with a choice. It's the only safe way to try the other option.</p>
+<p>Save to a new slot before any mission with a choice, and especially before the final missions. SVG suggests keeping several saves to try different endings. It's the only safe way to try the other option (<a href="how-to-save.html">how saving works</a>).</p>
 <p class="note">Still unconfirmed: the exact number of endings and whether you can redo an ending from the same save.</p>""",
  sources=[(TK, "Kotaku: Grand Theft Auto 6 review (Nov 18, 2026)"),
-          (PSQ, "Push Square: Grand Theft Auto 6 review")],
+          (PSQ, "Push Square: Grand Theft Auto 6 review"),
+          ("https://www.svg.com/2325206/gta-6-how-many-endings/", "SVG: How many endings does GTA 6 have? (Nov 26, 2026)"),
+          ("https://www.vidaextra.com/accion/gta-6-todos-finales-disponibles-juego-rockstar-como-conseguirlos", "Vida Extra: GTA 6 endings (Dec 10, 2026)")],
  related=["questions/how-to-save.html", "questions/how-long-to-beat.html", "leonida/characters.html"]),
 
 dict(es="preguntas/idioma-espanol.html", en="questions/languages.html",
