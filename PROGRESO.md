@@ -102,6 +102,7 @@ Fuentes abiertas y leídas (GamesRadar y PC Gamer, que no se leen sin JavaScript
 3. Cuando se toque una página en español, actualizar también su equivalente en `herramientas/paginas_en.py` (y al revés).
 
 ## Cómo mantenerlo
+- **Datos de Search Console (desde el 16/12/2026, por API):** el flujo `.github/workflows/search-console.yml` descarga cada día a las 05:15 UTC los datos de `sc-domain:6estrellas.org` con una cuenta de servicio (secreto `GSC_CREDENCIALES`, permiso «Restringido») y los guarda como artefacto privado de 30 días, no en el repo (GitHub Pages lo publicaría). Para leerlos: `bash herramientas/leer_search_console.sh` → `/tmp/datos-sc/` con `resumen.json` (7 días frente a 7 anteriores y 28 días), `consultas-7d.csv`, `consultas-28d.csv` y `paginas-28d.csv`. Las fechas acaban 3 días antes de hoy. Úsalo en la tarea diaria (posición antes/después) y en la semanal (cola). Si no hay artefacto, el navegador integrado sigue siendo la alternativa.
 - Tras publicar páginas nuevas o cambios importantes: `python herramientas/indexnow.py` (con el archivo de clave ya en vivo).
 - Cambio de contenido en español: editar el HTML, commit, `python herramientas/mantenimiento.py todo`, commit «Fechas: …», push.
 - Cambio de contenido en inglés: editar `herramientas/paginas_en.py`, `python herramientas/generar_en.py`, commit, `mantenimiento.py todo`, commit «Fechas: …», push.
