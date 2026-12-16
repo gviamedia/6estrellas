@@ -20,5 +20,23 @@ Datos de Search Console: últimos 7 días salvo que se diga otra cosa. Posición
 | 2026-12-12 | novedades/mods.html (+ en/pc-online/mods.html) | mods gta 6 | — | — | — | Consulta exacta en la primera frase con fecha (sin herramientas oficiales ni PC), apartados nuevos: otras prohibiciones (Power Up Gaming, 28/09), mods en consola (filtración GamingBible marcada «Sin confirmar»), aclaración de que los «mods de GTA 6» online son mods de GTA 5; título y descripción nuevos (h1 igual); 2 WebFetch | |
 | 2026-12-14 | preguntas/finales-decisiones.html (+ en/questions/endings-choices.html) | cuántos finales tiene gta 6 | — | — | — | Respuesta con la consulta exacta y fecha, apartado «¿Cuántos hay?» con cifras discrepantes (Kotaku 2; SVG 6+; Vida Extra ~8-14, marcadas «Sin confirmar»), qué decide el final (según SVG y Vida Extra), enlaces internos a ahorros, perfil criminal, repetir misiones y guardar; h1, título y descripción nuevos (índices actualizados); 2 WebFetch | |
 
-## Cola (de más a menos impresiones con CTR bajo, a 04/12/2026)
-7. ahorros familiares para qué sirven → dinero/banco-y-ahorros.html
+## Cola (PROVISIONAL a 16/12/2026, sin datos de Search Console)
+
+La revisión del 16/12 no pudo leer Search Console (el navegador integrado no estuvo disponible). Esta cola sale de las consultas con más impresiones del 04/12 y de las páginas con más búsquedas previsibles que la tarea diaria aún no ha tocado. La próxima revisión con Search Console la rehace con datos. Respeta la regla de 14 días: las marcadas «desde el …» no se tocan antes de esa fecha.
+
+1. cuánto ocupa gta 6 → problemas/tamano-descarga.html
+2. mapa gta 6 → lugares/mapa-leonida.html
+3. cómo ganar dinero rápido en gta 6 → dinero/ganar-dinero.html
+4. precio gta 6 → novedades/precio-ediciones.html
+5. gta 6 pc → novedades/gta-6-pc.html
+6. coche más rápido gta 6 → dinero/coche-mas-rapido.html
+7. misiones gta 6 → preguntas/misiones-capitulo-1.html
+8. emisoras de radio gta 6 → lugares/emisoras-radio.html
+9. armas gta 6 → preguntas/armas.html
+10. gta 6 no carga → problemas/no-carga-errores.html
+11. se puede jugar gta 6 sin internet → preguntas/jugar-sin-internet.html (desde el 18/12)
+12. como quedarte un coche robado gta 6 → dinero/coches-garajes.html (desde el 18/12)
+13. el gta 6 se puede jugar en play 4 → problemas/xbox-one-ps4.html (desde el 18/12)
+
+### Candidatas a página nueva
+- cuántas copias ha vendido gta 6 → creada el 16/12: novedades/ventas-gta-6.html (medir en la próxima revisión).

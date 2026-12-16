@@ -3,6 +3,7 @@
 Fuentes (20/11/2026): PowerPyx (18/11), Red Bull (18/11) y Vandal (20/11, 13:49). Las tres coinciden en el
 número de trucos, en los requisitos y en 17 códigos. «Subir nivel de búsqueda» lo publican Red Bull y Vandal;
 «Borrachera», solo Vandal. Si un código no está en ninguna, se deja como «sin descubrir».
+16/12/2026: 7 códigos más que solo publica PC Gamer (lista actualizada el 30/11), con 1 fuente.
 Lo usan herramientas/actualizar_trucos.py (página en español) y herramientas/paginas_en.py (inglés).
 """
 U, D, L, R = "↑", "↓", "←", "→"
@@ -27,11 +28,11 @@ TRUCOS = [
     ("cb", "Munición al máximo", "Max Ammo", c("DURDLLUUDL"), "Gana 25 medallas de bronce o mejores en campos de tiro", "Win 25 bronze medals or better at shooting ranges", 3),
     ("cb", "Munición infinita", "Infinite Ammo", c("DURDLLUDDD"), "Gana 25 medallas de plata o mejores en campos de tiro", "Win 25 silver medals or better at shooting ranges", 3),
     ("cb", "Sin recargar", "No Reload", c("DURDLLUDDU"), "Gana 25 medallas de oro en campos de tiro", "Win 25 gold medals at shooting ranges", 3),
-    ("cb", "Todas las armas explosivas", "All Explosive Weapons", None, "Lanza 100 granadas", "Throw 100 grenades", 0),
+    ("cb", "Todas las armas explosivas", "All Explosive Weapons", c("RULURULUL"), "Lanza 100 granadas", "Throw 100 grenades", 1),
     ("cb", "Munición incendiaria", "Incendiary Ammo", None, "Quema a 100 enemigos", "Burn 100 enemies with fire damage", 0),
-    ("cb", "Botellas explosivas", "Exploding Bottles", None, "Lanza 100 cócteles molotov", "Throw 100 Molotovs", 0),
-    ("cb", "Escopeta explosiva (Mason & Keen Shortstraw)", "Explosive Shotgun (Mason & Keen Shortstraw)", None, "Alcanza a 100 enemigos con daño explosivo", "Hit 100 enemies with explosive damage", 0),
-    ("cb", "Lanzacohetes Hauners H-AT", "Hauners H-AT", None, "Haz explotar 100 vehículos", "Blow up 100 vehicles", 0),
+    ("cb", "Botellas explosivas", "Exploding Bottles", c("DULLRDDUL"), "Lanza 100 cócteles molotov", "Throw 100 Molotovs", 1),
+    ("cb", "Escopeta explosiva (Mason & Keen Shortstraw)", "Explosive Shotgun (Mason & Keen Shortstraw)", c("DURDLDURDL"), "Alcanza a 100 enemigos con daño explosivo", "Hit 100 enemies with explosive damage", 1),
+    ("cb", "Lanzacohetes Hauners H-AT", "Hauners H-AT", c("RULURULUU"), "Haz explotar 100 vehículos", "Blow up 100 vehicles", 1),
     ("cb", "Fuerza de ataque (golpes y disparos lanzan por los aires)", "Attack Force (hits launch targets)", c("DULLRDDUD"), "Termina la historia", "Finish the story", 3),
     ("cb", "Pelotas explosivas", "Exploding Balls", c("DULLRDDUR"), "Alcanza a 20 enemigos con daño explosivo", "Hit 20 enemies with explosive damage", 3),
     ("cb", "Choques que lanzan por los aires", "Vehicle Force (collisions launch targets)", c("DULLRDLUD"), "Mata a 25 enemigos con un vehículo", "Kill 25 enemies with a vehicle", 3),
@@ -61,12 +62,12 @@ TRUCOS = [
     ("en", "Cambiar el clima", "Cycle Weather", c("DRUDRUR"), "Termina la historia", "Finish the story", 3),
     ("fi", "Hora dorada", "Golden Hour", None, "Pasa 4 horas cogidos de la mano", "Spend 4 hours holding hands", 0),
     ("fi", "Azúcar en polvo", "Powdered Sugar", None, "Escanea con WAiNK todos los restos espaciales", "Scan all space debris with WAiNK", 0),
-    ("fi", "Estenopeica", "Pinhole", None, "Desmantela 25 operaciones de bandas con tu pareja", "Clear 25 gang operations with your partner", 0),
+    ("fi", "Estenopeica", "Pinhole", c("DDURRULLUD"), "Desmantela 25 operaciones de bandas con tu pareja", "Clear 25 gang operations with your partner", 1),
     ("fi", "Jungla de neón", "Neon Jungle", None, "Descubre los 16 vehículos Girlypop", "Discover all 16 Girlypop vehicles", 0),
     ("fi", "Antaño (tele CRT en blanco y negro)", "Yesteryear (black-and-white CRT)", None, "Descubre el Ridgeway", "Discover the Ridgeway", 0),
     ("fi", "Cataclismo (humo denso)", "Cataclysm (murky smoke)", c("DDURRULLRR"), "Descubre el Vamos de Martha", "Discover Martha's Vamos", 3),
-    ("fi", "Cinta de vídeo", "Videotape", None, "Completa 50 actividades con tu pareja", "Complete 50 activities with your partner", 0),
-    ("fi", "Espejo oscuro", "Dark Mirror", None, "Gana 500.000 $ vendiendo vehículos", "Make $500,000 selling vehicles", 0),
+    ("fi", "Cinta de vídeo", "Videotape", c("DDURRULLRD"), "Completa 50 actividades con tu pareja", "Complete 50 activities with your partner", 1),
+    ("fi", "Espejo oscuro", "Dark Mirror", c("DDURRULLRL"), "Gana 500.000 $ vendiendo vehículos", "Make $500,000 selling vehicles", 1),
     ("fi", "Migraña", "Migraine", None, "Aguanta 6 minutos con 6 estrellas de búsqueda", "Survive 6 minutes with a 6-star wanted level", 0),
     ("fi", "Casa de muñecas", "Dollhouse", c("DDURRULLDR"), "Pasa 8 horas con tu pareja", "Spend 8 hours with your partner", 3),
     ("fi", "Chicle", "Bubblegum", None, "Encuentra los 24 cromos de los Vice City Flamingos", "Find all 24 Vice City Flamingos cards", 0),

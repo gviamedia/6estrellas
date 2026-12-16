@@ -36,6 +36,7 @@ SECCIONES_EN = {
 }
 
 DEC04 = ("2026-12-04", "Reviewed December 4, 2026")
+DEC16 = ("2026-12-16", "Reviewed December 16, 2026")
 OK = ("ok", "Per cited sources")
 PART = ("warn", "Partly confirmed")
 ONE = ("warn", "Single source")
@@ -443,7 +444,7 @@ dict(es="preguntas/cooperativo.html", en="questions/co-op.html",
 <h2>The closest thing to co-op</h2>
 <p>The closest thing shown officially is switching between the two protagonists, Jason and Lucia, as the story progresses. Details in <a href="switch-characters.html">how to switch characters</a>.</p>
 <h2>Rumors</h2>
-<p>Some leakers have talked about a two-player campaign. Rockstar hasn't confirmed it, so we treat it as a rumor. In October, <a href="https://www.que.es/2026/10/18/gta-6-cooperativo-campana/" rel="noopener" target="_blank">que.es</a> (Spanish) headlined that the campaign 'will be for two'; we couldn't check it against a Rockstar announcement, so <span class="chip warn">Unconfirmed</span>. GTABase also has an article on <a href="https://www.gtabase.com/gta-6/articles/can-you-play-gta-6-in-co-op-or-split-screen" rel="noopener" target="_blank">co-op and split screen</a>, which we haven't read in full.</p>
+<p>Some leakers have talked about a two-player campaign, but Rockstar hasn't confirmed it. In October, <a href="https://www.que.es/2026/10/18/gta-6-cooperativo-campana/" rel="noopener" target="_blank">que.es</a> (Spanish) headlined that the campaign 'will be for two'; we couldn't check it against a Rockstar announcement, so <span class="chip warn">Unconfirmed</span>. GTABase also has an article on <a href="https://www.gtabase.com/gta-6/articles/can-you-play-gta-6-in-co-op-or-split-screen" rel="noopener" target="_blank">co-op and split screen</a>, which reaches the same conclusion: GTA 6 is single-player and the PlayStation and Xbox stores list it that way.</p>
 <h2>And online?</h2>
 <p>GTA 6 launched as a single-player experience and Rockstar hasn't announced an online mode or a date. See the <a href="../pc-online/gta-6-online.html">current status of GTA 6 Online</a>.</p>""",
  sources=[("https://www.que.es/2026/10/18/gta-6-cooperativo-campana/", "que.es: headline about a two-player campaign (Oct 18, 2026; unconfirmed)"),
@@ -727,24 +728,25 @@ dict(es="problemas/psn-caido-inicio-sesion.html", en="issues/psn-down.html",
 
 # ---------------------------------------------------------------- PC & ONLINE
 dict(es="novedades/gta-6-online.html", en="pc-online/gta-6-online.html",
- reviewed=DEC04,
+ reviewed=DEC16,
  title="Does GTA 6 Have Online? No, and Still No Date (December 2026)",
  h1="Does GTA 6 have online? Status as of December 2026",
- desc="GTA 6 still has no online mode as of December 3, 2026. What Rockstar and Take-Two have said, where the 2027 rumor comes from and what happens to GTA Online.",
+ desc="GTA 6 still has no online mode as of December 16, 2026. What Rockstar and Take-Two have said, what Kotaku reports about 2027 and what happens to GTA Online.",
  chip=OK,
- answer="No. GTA 6 launched as a single-player experience and, as of December 3, 2026, Rockstar hasn't announced an online mode, a date or a name.",
+ answer="No. GTA 6 launched as a single-player experience and, as of December 16, 2026, Rockstar hasn't announced an online mode, a date or a name. Kotaku's sources say it won't arrive before summer 2027 (unconfirmed).",
  body="""<h2>What's confirmed</h2>
 <ul>
 <li>Take-Two's official pre-order announcement (June 24, 2026) says: “Grand Theft Auto VI features a single-player experience.”</li>
 <li>The PlayStation Store describes GTA 6 as a single-player experience.</li>
-<li>As of December 3, 2026, two weeks after launch, Rockstar hasn't announced an online mode, a date or a name, per Saffarazzi, Techloy and GTABase. Both post-launch updates only fix bugs (see <a href="patch-notes-updates.html">patch notes</a>).</li>
+<li>As of December 3, 2026, two weeks after launch, Rockstar hasn't announced an online mode, a date or a name, per Saffarazzi, Techloy and GTABase. Nothing has changed as of December 16, and all three post-launch updates only fix bugs (see <a href="patch-notes-updates.html">patch notes</a>).</li>
 <li>GTA Online (the GTA V one) carries on: Take-Two CEO Strauss Zelnick said in May 2026 that it will remain on sale.</li>
 </ul>
 <h2>What's rumor</h2>
-<p>The most specific claim is unofficial: in September 2026, Twitch CEO Dan Clancy told Bloomberg that multiplayer would launch “next year,” meaning 2027, as reported by VGC. According to Techloy (December 2), Clancy later clarified that he doesn't know the date. Rockstar hasn't confirmed anything.</p>
+<p><span class="chip warn">Unconfirmed</span> The latest is a December 9, 2026 Kotaku report based on several anonymous sources: Rockstar reportedly aimed to launch online about six months after the game, possibly as a beta, but significant work remained and it could slip past summer 2027. Rockstar hasn't commented.</p>
+<p>Before that, the most specific claim was unofficial: in September 2026, Twitch CEO Dan Clancy told Bloomberg that multiplayer would launch “next year,” meaning 2027, as reported by VGC. According to Techloy (December 2), Clancy later clarified that he doesn't know the date. Rockstar hasn't confirmed anything.</p>
 <p>Specific dates you may see (December 2026, a spring beta) come from leakers or press estimates, not Rockstar.</p>
 <h2>Change log</h2>
-<p>Dec 4, 2026: still no announcement as of December 3; Clancy's clarification. Nov 20, 2026: added Take-Two's official single-player statement. Nov 19, 2026: the game launches without online.</p>
+<p>Dec 16, 2026: still no announcement; Kotaku's December 9 report on summer 2027. Dec 4, 2026: still no announcement as of December 3; Clancy's clarification. Nov 20, 2026: added Take-Two's official single-player statement. Nov 19, 2026: the game launches without online.</p>
 <p>We'll update this page when there's an official announcement.</p>""",
  sources=[("https://ir.take2games.com/node/32311", "Take-Two: Rockstar Games announces Grand Theft Auto VI pre-orders (June 24, 2026)"),
           ("https://www.videogameschronicle.com/news/twitch-ceo-says-grand-theft-auto-6s-multiplayer-mode-will-launch-next-year/", "VGC: Twitch CEO says GTA 6 multiplayer will launch next year"),
@@ -753,7 +755,8 @@ dict(es="novedades/gta-6-online.html", en="pc-online/gta-6-online.html",
           ("https://store.playstation.com/es-es/product/EP1004-PPSA01547_00-GTAVISTANDARD001/", "PlayStation Store listing for GTA VI (Spain)"),
           ("https://www.saffarazzi.com/games/gta-6-online-release-date/", "Saffarazzi: GTA 6 Online release date, what we know on December 3, 2026"),
           ("https://www.techloy.com/gta-6-online-release-date/", "Techloy: what Rockstar and Take-Two have said (Dec 2, 2026)"),
-          ("https://www.gtabase.com/articles/gta-6/when-is-gta-6-online-coming-out", "GTABase: When is GTA 6 Online coming out?")],
+          ("https://www.gtabase.com/articles/gta-6/when-is-gta-6-online-coming-out", "GTABase: When is GTA 6 Online coming out?"),
+          ("https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683", "Kotaku: GTA 6 Online might not arrive until summer 2027 (Dec 9, 2026; anonymous sources)")],
  related=["questions/co-op.html", "pc-online/gta-6-pc.html", "pc-online/gta-plus.html"]),
 
 dict(es="novedades/gta-6-pc.html", en="pc-online/gta-6-pc.html",
@@ -857,18 +860,19 @@ dict(es="novedades/gta-plus.html", en="pc-online/gta-plus.html",
  related=["pc-online/price-editions.html", "questions/buy-houses.html", "money/make-money.html"]),
 
 dict(es="novedades/actualizaciones-parches.html", en="pc-online/patch-notes-updates.html",
- reviewed=DEC04,
- title="GTA 6 Patch Notes: Update 1.003 (November 30) and Every Fix",
+ reviewed=DEC16,
+ title="GTA 6 Patch Notes: Update 1.003.001 (December 8) and Every Fix",
  h1="GTA 6 patch notes: what each update fixes",
- desc="Official GTA 6 patch notes: update 01.003.000 from November 30 with 100+ fixes, and 01.002.002 from November 23. What changed and what didn't.",
+ desc="Official GTA 6 patch notes: update 01.003.001 from December 8, which unblocks three missions, and 01.003.000 from November 30 with 100+ fixes.",
  chip=OK,
- answer="The latest is 01.003.000 (Title Update 930.087.001), released November 30, 2026. Per Rockstar's official notes, it fixes story progress blockers, crashes, black screens, weather, GPS, the Wanted system and BuckMe interest, with no new content. Before it came 01.002.002 on November 23, with seven fixes.",
+ answer="The latest is 01.003.001, released December 8, 2026. Per Rockstar's official notes, it unblocks three story missions (Fully Catered, Power Play and The Cartel Heist) and fixes autosaves, Wanted levels and several graphics bugs, with no new content. The one before, 01.003.000 on November 30, brought 100+ fixes.",
  body="""<h2>Every update so far</h2>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Table (scroll for more)">
 <table>
 <thead><tr><th>Version</th><th>Date</th><th>What it does</th></tr></thead>
 <tbody>
-<tr><td>01.003.000 (1.0.3.0 on Xbox; Rockstar calls it Title Update 930.087.001)</td><td>Nov 30, 2026</td><td>100+ fixes, no new content. Latest as of December 4.</td></tr>
+<tr><td>01.003.001 (1.0.3.1 on Xbox)</td><td>Dec 8, 2026</td><td>Three missions unblocked and 10 general fixes, no new content. Latest as of December 16.</td></tr>
+<tr><td>01.003.000 (1.0.3.0 on Xbox; Rockstar calls it Title Update 930.087.001)</td><td>Nov 30, 2026</td><td>100+ fixes, no new content.</td></tr>
 <tr><td>01.002.002 (1.0.2.2 on Xbox)</td><td>Nov 23, 2026</td><td>First post-launch update: seven fixes.</td></tr>
 <tr><td>01.002.001</td><td>Nov 16, 2026</td><td>Pre-launch, no notes.</td></tr>
 <tr><td>01.002.000</td><td>Nov 13, 2026</td><td>Pre-launch, mandatory on PS5, no notes.</td></tr>
@@ -876,9 +880,18 @@ dict(es="novedades/actualizaciones-parches.html", en="pc-online/patch-notes-upda
 </table>
 </div>
 <p>The official notes are on Rockstar Support (links under Sources). Outlets count between 100 and 120 fixes in the November 30 notes depending on how they group lines; TalkEsport counts 117.</p>
+<h2>What 01.003.001 fixes (December 8)</h2>
+<p>Rockstar added it to the same notes page as the November 30 update. The headline fixes are three story missions that could block progress:</p>
+<ul>
+<li><strong>Fully Catered:</strong> a duplicate entry in the mission list and a crash on completion.</li>
+<li><strong>Power Play:</strong> not being able to photograph the objective items or flip the whiteboard.</li>
+<li><strong>The Cartel Heist:</strong> explosive bags missing from the van after dying during the mission.</li>
+</ul>
+<p>It also fixes autosaves not working as expected (see <a href="../questions/how-to-save.html">how to save</a>), Wanted levels not being applied correctly, invisible or merged player models, getting stuck in Joey's Mod Shop, clipping through the map when using the phone, the heat haze effect, LOD pop-in, wrong Store Page links and in-game text issues across languages.</p>
+<p><strong>Size:</strong> about 612 MB on PS5 and 1.77 GB on Xbox Series, according to Insider Gaming (Rockstar doesn't publish sizes).</p>
 <h2>What 01.003.000 fixes (November 30)</h2>
 <ul>
-<li><strong>Story:</strong> progress blockers in every chapter, story missions not appearing and optional missions getting stuck. Time of day now advances in Chapter 2. If the Catering Truck mission showed up twice and couldn't be completed, Rockstar says restarting the game after the patch fixes it.</li>
+<li><strong>Story:</strong> progress blockers in every chapter, story missions not appearing and optional missions getting stuck. Time of day now advances in Chapter 2. If the Fully Catered mission showed up twice and couldn't be completed, Rockstar says restarting the game after the patch fixes it.</li>
 <li><strong>Stability:</strong> a large number of crashes, black-screen lockups and audio problems.</li>
 <li><strong>Weather:</strong> weather getting stuck or changing too fast.</li>
 <li><strong>Police:</strong> Wanted levels rising, falling or applying with no witnesses. More in <a href="../questions/lose-wanted-level.html">how to lose the cops</a>.</li>
@@ -903,13 +916,13 @@ dict(es="novedades/actualizaciones-parches.html", en="pc-online/patch-notes-upda
 </ul>
 <p>It was about 604 MB on PS5 and 1.6 GB on Xbox, according to Exputer (Rockstar doesn't publish sizes).</p>
 <h2>What's not in the notes</h2>
-<p>Neither update mentions infinite-money glitches or new content. According to Cut.Pro, as of November 30 nobody had confirmed whether the circulating money glitch still works after 01.003.000.</p>
+<p>None of the notes mention infinite-money glitches or new content. According to Cut.Pro, as of November 30 nobody had confirmed whether the circulating money glitch still works after 01.003.000.</p>
 <h2>Is another update coming?</h2>
-<p><span class="chip warn">Unconfirmed</span> Mexican outlet El Informador reported on December 1, based on a leak, that another update would arrive on December 7. Rockstar hasn't announced anything. We'll update this page if it lands.</p>
+<p>Rockstar doesn't announce updates in advance. The leak reported by El Informador on December 1 pointed to December 7, and the update arrived on December 8. As of December 16 there's no date for the next one; we'll add it here when it lands.</p>
 <h2>What to do</h2>
 <p>Install pending updates before you play. If the game won't start, see <a href="../issues/not-loading-fixes.html">GTA 6 won't load</a>, and for space, <a href="../issues/download-size.html">GTA 6 download size</a>.</p>
 <h2>Change log</h2>
-<p>Dec 4, 2026: official notes for 01.002.002 and 01.003.000. Nov 20, 2026: page created with the pre-launch updates.</p>""",
+<p>Dec 16, 2026: official notes for 01.003.001 (December 8). Dec 4, 2026: official notes for 01.002.002 and 01.003.000. Nov 20, 2026: page created with the pre-launch updates.</p>""",
  sources=[("https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", "Rockstar Support: GTAVI Title Update 930.087.001 notes (Nov 30, 2026)"),
           ("https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s", "Rockstar Support: Grand Theft Auto VI launch updates (Nov 23, 2026)"),
           ("https://videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-around-120-bugs-and-other-issues", "VGC: GTA 6 has a new update which fixes around 120 bugs"),
@@ -918,7 +931,8 @@ dict(es="novedades/actualizaciones-parches.html", en="pc-online/patch-notes-upda
           ("https://cut.pro/es/blog/gta-6-actualizacion-01-003-000-notas-parche-2026", "Cut.Pro (Spanish): 01.003.000 notes, sizes and what it doesn't fix"),
           ("https://exputer.com/?p=446495", "Exputer: GTA 6's first post-launch update (Nov 23, 2026)"),
           ("https://www.gtaboom.com/gta-6-update-1-002-002-autosave-story-call-fixes-1b03", "GTA Boom: pre-launch versions 1.002.000 and 1.002.001"),
-          ("https://www.informador.mx/entretenimiento/gta-6-filtran-la-fecha-de-su-proxima-actualizacion-tras-el-parche-1.003-20261201-0072.html", "El Informador (Spanish): leaked December 7 update (unconfirmed)")],
+          ("https://www.informador.mx/entretenimiento/gta-6-filtran-la-fecha-de-su-proxima-actualizacion-tras-el-parche-1.003-20261201-0072.html", "El Informador (Spanish): leaked December 7 update (unconfirmed)"),
+          ("https://insider-gaming.com/gta-6-december-8-update-full-patch-notes-download-size/", "Insider Gaming: December 8 update notes and download size")],
  related=["issues/not-loading-fixes.html", "money/buckme-bank.html", "pc-online/gta-6-online.html"]),
 dict(es="novedades/mods.html", en="pc-online/mods.html",
  title="GTA 6 Mods: What Rockstar Allows and Bans",
@@ -1056,7 +1070,8 @@ _A["questions/cheats.html"].update(
  h1="Does GTA 6 have cheats? All codes and how to unlock them",
  desc=f"All 61 GTA 6 cheats with their unlock requirements, plus the {_T.CONOCIDOS} codes found so far for PS5 and Xbox: money, infinite ammo, body armor and more.",
  chip=PART,
- answer=f"Yes, 61 of them, with the same codes on PS5 and Xbox. They only work after you beat the story and meet each cheat's own requirement. As of November 20, {_T.CONOCIDOS} codes are known; all 61 cheats and their requirements are below.",
+ answer=f"Yes, 61 of them, with the same codes on PS5 and Xbox. They only work after you beat the story and meet each cheat's own requirement. As of December 16, {_T.CONOCIDOS} codes are known (7 of them published only by PC Gamer); all 61 cheats and their requirements are below.",
+ reviewed=DEC16,
  body=f"""<p>This is the big change from earlier GTA games: cheats aren't available from the start. PowerPyx, Red Bull and Vandal agree that they unlock after you complete the main story and that each one also has its own requirement, listed under Progress &gt; Cheats. Enter a code before that and nothing happens.</p>
 <p>According to Red Bull, the game counts what you've already done during the story, so some cheats may be ready the moment the credits roll. It pays to work on the requirements as you play.</p>
 <h2>How to enter a cheat</h2>
@@ -1072,7 +1087,7 @@ _A["questions/cheats.html"].update(
 <li>Saving is disabled until you quit and reload (see <a href="how-to-save.html">how to save</a>). Save before you use them.</li>
 </ul>
 <h2>All 61 cheats and how to unlock each one</h2>
-<p>There are 10 player cheats, 11 combat cheats, 21 vehicle spawns, 3 environment cheats and 16 screen filters. All three guides agree on the requirements; as of November 20, {_T.CONOCIDOS} codes are known. Unless noted, a code appears in all three. “Not found yet” means the requirement is official but nobody has published the sequence.</p>
+<p>There are 10 player cheats, 11 combat cheats, 21 vehicle spawns, 3 environment cheats and 16 screen filters. All three guides agree on the requirements; as of December 16, {_T.CONOCIDOS} codes are known. The first 19 appeared between November 18 and 20; the other 7 are only published by PC Gamer (list updated November 30) and we haven't seen them elsewhere, so they're marked as single source. Unless noted, a code appears in all three original guides. “Not found yet” means the requirement is official but nobody has published the sequence.</p>
 {_T.tablas("en")}
 <h2>Watch out for fake lists</h2>
 <ul>
@@ -1083,7 +1098,8 @@ _A["questions/cheats.html"].update(
  sources=[("https://www.powerpyx.com/gta-6-all-cheats/", "PowerPyx: All GTA 6 cheats (Nov 18, 2026)"),
           ("https://www.redbull.com/int-en/gta-6-cheat-codes", "Red Bull: GTA 6 cheats, all the codes and how to unlock them (Nov 18, 2026)"),
           ("https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/trucos", "Vandal (Spanish): GTA 6 cheats (Nov 20, 2026)"),
-          ("https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/", "GameSpot: GTA 6 safe codes and robberies guide (Nov 18, 2026)")])
+          ("https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/", "GameSpot: GTA 6 safe codes and robberies guide (Nov 18, 2026)"),
+          ("https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/", "PC Gamer: All GTA 6 cheats (updated Nov 30, 2026)")])
 
 _RADIO = [
  ("Flash FM", "Pop", "Robyn and Alex Consani", True), ("Emotion 98.3", "Soft rock (back from 2002's Vice City)", "—", False),
@@ -1401,6 +1417,33 @@ ARTICULOS.append(dict(es="preguntas/regalos-gta-6.html", en="questions/gta-6-gif
           ("https://ir.take2games.com/node/32311", "Take-Two: Grand Theft Auto VI pre-orders announcement (June 24, 2026)"),
           ("https://www.playstation.com/en-us/accessories/storage-solutions/", "PlayStation: extra storage for PS5 (M.2 SSD and USB)")],
  related=["questions/gta-6-for-parents.html", "issues/physical-edition-no-disc.html", "issues/ps5-pro-vs-ps5-vs-xbox.html"], **_REYES))
+
+# ---------------------------------------------------------------- actualización semanal 16/12/2026
+ARTICULOS.append(dict(es="novedades/ventas-gta-6.html", en="pc-online/gta-6-sales.html",
+ pub="2026-12-16T12:00:00+01:00", reviewed=DEC16, review=("2026-12-16", "Reviewed December 16, 2026", "December 16, 2026"),
+ title="How Many Copies Has GTA 6 Sold? Official Sales and Estimates",
+ h1="How many copies has GTA 6 sold?",
+ desc="GTA 6 sold 32.5 million copies before launch and $3.79 billion on day one, according to Take-Two. What's official and what later estimates say.",
+ chip=PART,
+ answer="Take-Two hasn't given a total yet. Officially, GTA 6 sold 32.5 million copies before launch and made $3.79 billion in retail sales on day one (November 19, 2026), a record for entertainment. Analyst firm GameDiscoverCo estimates about 58.5 million copies through November 30, but that isn't an official figure.",
+ body="""<h2>What's official (Take-Two, November 20, 2026)</h2>
+<ul>
+<li><strong>32.5 million copies</strong> sold before launch, across all platforms.</li>
+<li><strong>$3.79 billion</strong> in day-one retail sales worldwide, based on company estimates through the end of November 19. Take-Two calls it a record for entertainment in any medium.</li>
+<li>The Grand Theft Auto series has sold nearly 480 million units, and GTA V nearly 235 million.</li>
+</ul>
+<p>Take-Two hasn't broken the figures down by console or between boxed and digital copies.</p>
+<h2>What's estimated</h2>
+<p><span class="chip warn">Unconfirmed</span> According to TweakTown (December 8, 2026), analyst firm GameDiscoverCo estimates about <strong>58.5 million copies</strong> and roughly $5 billion through November 30, with about 77% of sales on PS5. That's an outside estimate, not a Take-Two figure, and the article's platform splits don't fully add up.</p>
+<h2>When will there be a new official figure?</h2>
+<p>Take-Two usually updates sales in its next quarterly earnings report. We'll add it here when it's out.</p>
+<h2>Related</h2>
+<p>Don't have it yet? See <a href="price-editions.html">how much GTA 6 costs</a>. Wondering about a computer version? See <a href="gta-6-pc.html">when GTA 6 is coming to PC</a>.</p>
+<h2>Change log</h2>
+<p>Dec 16, 2026: page created with Take-Two's official November 20 figures and GameDiscoverCo's estimate.</p>""",
+ sources=[("https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records", "Take-Two: Grand Theft Auto VI shatters entertainment box office records with $3.79 billion in day one retail sales (Nov 20, 2026)"),
+          ("https://www.tweaktown.com/news/115150/gta-6-is-approaching-60-million-sales-and-5-billion-in-revenue-with-ps5-driving-77-of-sales/index.html", "TweakTown: GameDiscoverCo estimate, nearly 60 million sales (Dec 8, 2026)")],
+ related=["pc-online/price-editions.html", "pc-online/gta-6-online.html", "pc-online/patch-notes-updates.html"]))
 
 # Páginas que no son artículos: equivalencias para hreflang y el selector.
 OTRAS = {
