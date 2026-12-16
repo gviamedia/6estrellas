@@ -721,21 +721,35 @@ dict(es="problemas/tamano-descarga.html", en="issues/download-size.html",
 dict(es="problemas/edicion-fisica-sin-disco.html", en="issues/physical-edition-no-disc.html",
  title="Does GTA 6 Physical Edition Have a Disc? No, Just a Code",
  h1="Does the GTA 6 physical edition come with a disc?",
- desc="The GTA 6 physical edition has no disc, only a download code. What that means, region locks, and what's in the box.",
+ desc="The GTA 6 physical edition has no disc, only a download code. What's in the box, PS5 region locks, Japan code expiry and what to do if it's missing.",
  chip=OK,
- answer="No. The physical edition is a box with a download code. You still have to download the whole game.",
+ answer="No: the GTA 6 physical edition comes without a disc. It's a box with a download code, and you still have to download the whole game (up to 212 GB). Checked December 16, 2026.",
  body="""<p>Rockstar's support site says the physical version contains a download code and that no disc is included. It was expected in stores for shipping and pickup from November 12, and codes could be redeemed right away to preload.</p>
 <h2>What that means</h2>
 <ul>
-<li>You need internet and up to 212 GB free.</li>
+<li>You need internet and up to 212 GB free: see <a href="../issues/download-size.html">how big GTA 6 is with patches</a>.</li>
 <li>Only the Standard Edition is sold physically; the Ultimate Edition is digital only, though Standard owners can buy the Ultimate upgrade.</li>
 <li>Physical pre-orders included the Vintage Vice City Pack.</li>
 <li>PlayStation codes are region-locked to your account's region; Xbox codes aren't.</li>
+<li>With no disc to insert, you can't lend or resell it like a disc game: the code is redeemed once, on one account.</li>
 </ul>
+<h2>What's actually in the box</h2>
+<p>The code is printed on the back of the cover, according to unboxings reported by LevelUp (Nov 14, 2026). There's nothing to insert in the console.</p>
+<h2>Code expiry in Japan</h2>
+<p>On copies sold in Japan, the PS5 code expires 170 days after launch, so it must be redeemed before roughly May 8, 2027, according to Digital Trends (Jul 28, 2026), which cites Rockstar's support page and says Rockstar blames "regional regulations". It doesn't apply to Xbox codes. <span class="chip warn">Unconfirmed</span> elsewhere: we haven't seen an expiry date for other markets.</p>
+<h2>If your box has no code</h2>
+<p>Some PS5 and Xbox Series X|S buyers reported copies with a white-and-grey strip where the code should be, according to LevelUp (Nov 14, 2026). Per that report, stores refused replacements and Rockstar hadn't commented. There's no official fix published, so the sensible steps are:</p>
+<ol>
+<li>Don't buy a code from a third party.</li>
+<li>Keep the receipt and photograph the back of the box.</li>
+<li>Go back to the store and contact Rockstar Support.</li>
+</ol>
 <h2>Buying it as a gift?</h2>
-<p>If it's for someone whose PlayStation account is registered in another country, check the code's region first. Xbox doesn't have that problem. More checks and ideas in our <a href="../questions/gta-6-gift-guide.html">GTA 6 gift guide</a>.</p>""",
+<p>If it's for someone whose PlayStation account is registered in another country, check the code's region first. Xbox doesn't have that problem. More checks and ideas in our <a href="../questions/gta-6-gift-guide.html">GTA 6 gift guide</a>. Still deciding? See <a href="../pc-online/price-editions.html">each edition's price</a> and whether <a href="../questions/play-offline.html">you can play offline</a> once it's downloaded.</p>""",
  sources=[(RS_ED, "Rockstar Support: GTA VI platforms, editions and versions (updated Nov 18, 2026)"),
-          (RS_INST, "Rockstar Support: GTA VI installation requirements")],
+          (RS_INST, "Rockstar Support: GTA VI installation requirements"),
+          ("https://es.digitaltrends.com/videojuego/tu-copia-fisica-de-gta-6-podria-caducar-antes-incluso-de-que-lo-juegues/", "Digital Trends: Japan code expiry (Jul 28, 2026)"),
+          ("https://www.levelup.com/noticias/copias-de-gta-6-sin-codigo-de-descarga-jugadores-reportan-un-preocupante-defecto-en-su-edicion-fisica-del-titulo/", "LevelUp: copies without a download code (Nov 14, 2026)")],
  related=["issues/download-size.html", "pc-online/price-editions.html", "questions/play-offline.html"]),
 
 dict(es="problemas/ps5-pro-ps5-xbox.html", en="issues/ps5-pro-vs-ps5-vs-xbox.html",

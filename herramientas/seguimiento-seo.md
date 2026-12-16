@@ -23,12 +23,13 @@ Datos de Search Console: últimos 7 días salvo que se diga otra cosa. Posición
 | 2026-12-16 | preguntas/primera-persona.html (+ en/questions/first-person-mode.html) | gta 6 primera persona | — | — | — | Respuesta con fecha, truco del teléfono y parche del 30/11, método posterior «Sin confirmar» | |
 | 2026-12-16 | dinero/coches-garajes.html (+ en/money/keep-cars-garages.html) | como quedarte un coche robado gta 6 | — | — | — | Tablas de garajes gratis y en venta (precios, plazas), KeenGamer + Beebom | |
 | 2026-12-16 | problemas/tamano-descarga.html (+ en/issues/download-size.html) | cuánto ocupa gta 6 | — | — | — | Tabla de tamaños de parches, qué hacer si no cabe (PS5 M.2, Xbox tarjeta) | |
+| 2026-12-16 | problemas/edicion-fisica-sin-disco.html (+ en/issues/physical-edition-no-disc.html) | edición física gta 6 sin disco | — | — | — | Ampliada para AdSense (de ~110 a ~400 palabras): respuesta con la consulta exacta, qué hay en la caja, caducidad del código en Japón (Digital Trends, sin confirmar fuera de Japón), copias sin código y pasos (LevelUp), enlaces internos; título y descripción nuevos (h1 igual). 2 WebFetch | |
 
 ## Cola (PROVISIONAL a 16/12/2026, sin datos de Search Console)
 
 La revisión del 16/12 no pudo leer Search Console (el navegador integrado no estuvo disponible). Esta cola sale de las consultas con más impresiones del 04/12 y de las páginas con más búsquedas previsibles que la tarea diaria aún no ha tocado. La próxima revisión con Search Console la rehace con datos. Respeta la regla de 14 días: las marcadas «desde el …» no se tocan antes de esa fecha.
 
-**Prioridad hasta la nueva revisión de AdSense (rechazo por «contenido de poco valor», 13/12):** antes que la lista de abajo, ampliar con fuentes nuevas y útiles las páginas de menos de 250 palabras dentro del `<article>` (sin contar fuentes ni relacionados), en es y en: `problemas/edicion-fisica-sin-disco`, `preguntas/repetir-misiones`, `preguntas/trofeos-logros`, `preguntas/armas`, `dinero/codigos-cajas-fuertes`, `preguntas/cambiar-jason-lucia`. Objetivo: más de 400 palabras con datos (tablas, pasos, fechas), sin relleno.
+**Prioridad hasta la nueva revisión de AdSense (rechazo por «contenido de poco valor», 13/12):** antes que la lista de abajo, ampliar con fuentes nuevas y útiles las páginas de menos de 250 palabras dentro del `<article>` (sin contar fuentes ni relacionados), en es y en: `preguntas/repetir-misiones`, `preguntas/trofeos-logros`, `preguntas/armas`, `dinero/codigos-cajas-fuertes`, `preguntas/cambiar-jason-lucia`. Objetivo: más de 400 palabras con datos (tablas, pasos, fechas), sin relleno.
 
 2. mapa gta 6 → lugares/mapa-leonida.html
 3. cómo ganar dinero rápido en gta 6 → dinero/ganar-dinero.html
