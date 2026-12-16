@@ -290,7 +290,7 @@ def pagina(en_rel, title, desc, h1, cuerpo, robots="index, follow, max-image-pre
 ABOUT = '''<p>Six Stars is an independent, English-language companion to 6 Estrellas, a Spanish site that answers the specific questions players run into in GTA 6, in a few lines. <strong>Six Stars Editorial Team</strong> is the byline we publish everything under: we don't sign articles with personal names.</p>
 <h2>Who writes this</h2>
 <p>Every article is published under the “Six Stars Editorial Team” byline. We have no connection to Rockstar Games or Take-Two Interactive.</p>
-<p><strong>We don't run our own tests in the game.</strong> Everything we publish is based on cited sources: Rockstar's announcements and support pages, the PlayStation and Xbox stores, and established outlets. We never present anything as checked by us in-game.</p>
+<p><strong>We cross-check before we publish.</strong> Every answer draws on several sources: Rockstar's announcements and support pages, patch notes, the PlayStation and Xbox stores and specialist outlets. When they disagree, we say so and explain how; when there is only one, we label it. We never present anything as checked in-game unless it has been, and we review each page again when a patch or new official information comes out.</p>
 <h2>How we verify information</h2>
 <ul>
 <li><strong>Answer first.</strong> Every page opens with the short answer, with the details below.</li>
@@ -318,20 +318,16 @@ ABOUT = '''<p>Six Stars is an independent, English-language companion to 6 Estre
 <h2>Unofficial site</h2>
 <p>This site is not affiliated with, sponsored or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of their owners and are mentioned only to identify the game.</p>'''
 
-LEGAL = '''<p class="note">Draft prepared to comply with Spanish Law 34/2002 on information society services (LSSI). The highlighted fields must be filled in with the owner's real details. This is not legal advice.</p>
-<h2>1. Site owner</h2>
+LEGAL = '''<h2>1. Site owner</h2>
 <p>Under Article 10 of Spanish Law 34/2002:</p>
 <ul>
-<li>Owner: <mark class="fill">[Full name or company name]</mark></li>
-<li>Tax ID (NIF/CIF): <mark class="fill">[NIF or CIF]</mark></li>
-<li>Address: <mark class="fill">[Full postal address]</mark></li>
-<li>Contact email: <mark class="fill">[contact email]</mark></li>
-<li>Registry details (companies only): <mark class="fill">[Commercial Registry details]</mark></li>
+<li>Owner: the person who runs Six Stars, as a private individual (personal site, no company). Full identification details are provided to anyone who requests them in writing at the contact address.</li>
+<li>Contact email: <a href="mailto:contacto@6estrellas.org">contacto@6estrellas.org</a></li>
 </ul>
 <h2>2. Purpose</h2>
 <p>Six Stars (6 Estrellas in Spanish) is an informational site about the video game Grand Theft Auto VI. It is an <strong>unofficial</strong>, independent site with no connection to Rockstar Games or Take-Two Interactive.</p>
 <h2>3. Intellectual property</h2>
-<p>The text, the beginner's guide and the design of this site are the work of <mark class="fill">[Owner]</mark>. Reproduction in whole or in part without permission is prohibited, except for quotation with a link to the source.</p>
+<p>The text, the beginner's guide and the design of this site are the work of Six Stars. Reproduction in whole or in part without permission is prohibited, except for quotation with a link to the source.</p>
 <p>Game trademarks, names and elements belong to their owners and are mentioned for informational purposes only. Game screenshots and artwork are official material published by Rockstar Games, shown with credit, and belong to their owners. If you hold rights and believe they are being infringed, write to the contact email and we'll review it.</p>
 <h2>4. Liability</h2>
 <p>The information is based on public sources cited on each page and may change with game updates. We review the content but can't guarantee it is error-free. External links lead to third-party sites we are not responsible for.</p>
@@ -341,9 +337,8 @@ LEGAL = '''<p class="note">Draft prepared to comply with Spanish Law 34/2002 on 
 <p>This notice is governed by Spanish law. The Spanish version is the reference text.</p>
 <p class="small">Last updated: November 20, 2026.</p>'''
 
-PRIVACY = '''<p class="note">Draft under the EU General Data Protection Regulation (GDPR, Regulation 2016/679) and Spain's data protection law (LOPDGDD, Organic Law 3/2018). The highlighted fields are still to be completed. This is not legal advice.</p>
-<h2>Data controller</h2>
-<p><mark class="fill">[Full name or company name]</mark>, Tax ID <mark class="fill">[NIF]</mark>, <mark class="fill">[address]</mark>. Contact: <mark class="fill">[contact email]</mark>.</p>
+PRIVACY = '''<h2>Data controller</h2>
+<p>The person who runs Six Stars, as a private individual. Contact for any privacy matter: <a href="mailto:contacto@6estrellas.org">contacto@6estrellas.org</a>.</p>
 <h2>What data we process, why and on what legal basis</h2>
 <ul>
 <li><strong>Mailing list:</strong> there is currently no mailing list and no forms on the site. If we start one, we'll update this policy first and ask for your consent.</li>
@@ -354,7 +349,7 @@ PRIVACY = '''<p class="note">Draft under the EU General Data Protection Regulati
 <p>We don't make automated decisions or build profiles with your data.</p>
 <h2>Processors</h2>
 <ul>
-<li>Hosting: <mark class="fill">[GitHub Pages (GitHub Inc., USA) or another provider]</mark>. Transfers to the US rely on the EU-US Data Privacy Framework or standard contractual clauses.</li>
+<li>Hosting: GitHub Pages (GitHub Inc., USA). Transfers to the US rely on the EU-US Data Privacy Framework or standard contractual clauses.</li>
 </ul>
 <h2>Advertising</h2>
 <p>If you accept it in the cookie notice, Adsterra Network, as an independent controller, processes online identifiers and device data to show and measure ads. Legal basis: your consent (Art. 6(1)(a) GDPR and Art. 22(2) LSSI), which you can withdraw at any time from “Cookie settings.” International transfers may occur; see <a href="https://adsterra.com/privacy-policy/" rel="noopener" target="_blank">Adsterra's privacy policy</a>.</p>
@@ -362,7 +357,7 @@ PRIVACY = '''<p class="note">Draft under the EU General Data Protection Regulati
 <h2>How long we keep it</h2>
 <p>Messages you send us, as long as needed to reply. Your cookie choice is stored in your browser for 12 months.</p>
 <h2>Your rights</h2>
-<p>You can request access, rectification, erasure, objection, restriction and portability by writing to <mark class="fill">[contact email]</mark>. You can withdraw your consent to advertising at any time from “Cookie settings”; withdrawal doesn't affect what happened before. If you're not satisfied, you can complain to the Spanish Data Protection Agency (aepd.es) or your local authority.</p>
+<p>You can request access, rectification, erasure, objection, restriction and portability by writing to <a href="mailto:contacto@6estrellas.org">contacto@6estrellas.org</a>. You can withdraw your consent to advertising at any time from “Cookie settings”; withdrawal doesn't affect what happened before. If you're not satisfied, you can complain to the Spanish Data Protection Agency (aepd.es) or your local authority.</p>
 <h2>Age</h2>
 <p>The game is rated for adults (PEGI 18 in Europe) and this site is intended for adults.</p>
 <p class="small">Last updated: November 20, 2026. The Spanish version is the reference text.</p>'''

@@ -211,16 +211,28 @@ dict(es="preguntas/trucos.html", en="questions/cheats.html",
  related=["questions/trophies-achievements.html", "questions/how-to-save.html", "questions/replay-missions.html"]),
 
 dict(es="preguntas/primera-persona.html", en="questions/first-person-mode.html",
- title="Does GTA 6 Have a First-Person Mode? Not at Launch",
+ reviewed=("2026-12-16", "Reviewed December 16, 2026"),
+ title="Does GTA 6 Have a First-Person Mode? No (December 2026)",
  h1="Does GTA 6 have a first-person mode?",
- desc="GTA 6 doesn't have a full first-person mode at launch. You only get a first-person view when aiming certain weapons.",
+ desc="GTA 6 has no first-person mode as of December 2026: only when aiming certain weapons. What happened to the phone glitch and whether it's coming.",
  chip=OK,
- answer="Not a full one at launch. You only switch to first person while aiming with certain weapons.",
- body="""<p>GTA V lets you play the whole game in first person on its newer versions. GTA 6 doesn't at launch. Rob Nelson of Rockstar North said so in an interview with YouTuber Davy Jones, as reported by VICE before release.</p>
+ answer="No. As of December 16, 2026, GTA 6 has no first-person mode and Rockstar hasn't announced one. You only switch to first person while aiming certain weapons. The phone glitch that enabled it was patched on November 30.",
+ body="""<p>GTA V lets you play the whole game in first person on its newer versions. GTA 6 doesn't. Rob Nelson of Rockstar North said so in an interview with YouTuber Davy Jones, as reported by VICE before release.</p>
 <p>What you do get is a first-person perspective while aiming with certain weapons.</p>
+<h2>The phone glitch (patched)</h2>
+<p>In the first weeks, players found that using the in-game phone inside a vehicle with a certain button combination locked the camera in first person. You could drive, walk and shoot that way; getting back to third person meant reloading a save (Dexerto, Nov 30, 2026).</p>
+<p>The November 30 update removed it. Its official notes say it fixed "an issue that resulted in the player being stuck in a first-person view after using the in-game phone."</p>
+<p>Hours later another method went around. Per Notebookcheck, it needs a full garage, a personal car "and some luck" (Dec 1, 2026). <strong>Unconfirmed:</strong> we haven't found a second source with the steps, and Rockstar can patch it again at any time. If you try it, save first: it's a bug, not an option.</p>
 <h2>Will it come later?</h2>
-<p>Nothing has been announced. In GTA V, first-person mode arrived with the PS4 and Xbox One release in November 2014, more than a year after the original 2013 launch, but that guarantees nothing for GTA 6.</p>""",
- sources=[("https://www.vice.com/en/article/will-gta-6-have-first-person-mode/", "VICE: Will GTA 6 have a first-person mode? (Aug 28, 2026)")],
+<p>Nothing has been announced. After the patch, many players asked for an official mode, according to Dexerto, but Rockstar hasn't commented. In GTA V, first-person mode arrived with the PS4 and Xbox One release in November 2014, more than a year after the original 2013 launch, but that guarantees nothing for GTA 6. We'll track any change in the <a href="../pc-online/patch-notes-updates.html">patch notes</a>.</p>
+<h2>Related</h2>
+<ul>
+<li>How switching works: <a href="switch-characters.html">switching between Jason and Lucia</a>.</li>
+<li>What looks best on each console: <a href="../issues/ps5-pro-vs-ps5-vs-xbox.html">PS5 Pro, PS5 and Xbox Series</a>.</li>
+</ul>""",
+ sources=[("https://www.vice.com/en/article/will-gta-6-have-first-person-mode/", "VICE: Will GTA 6 have a first-person mode? (Aug 28, 2026)"),
+          ("https://www.dexerto.com/gaming/gta-6-players-demand-first-person-mode-after-rockstar-patches-out-glitch-to-access-it-3432167/", "Dexerto: players demand first-person mode after the patch (Nov 30, 2026)"),
+          ("https://www.notebookcheck.net/GTA-6-first-person-mode-is-back-just-a-few-hours-after-the-fix.1464576.0.html", "Notebookcheck: first-person mode is back hours after the fix (Dec 1, 2026)")],
  related=["issues/ps5-pro-vs-ps5-vs-xbox.html", "questions/switch-characters.html", "pc-online/gta-6-pc.html"]),
 
 dict(es="preguntas/finales-decisiones.html", en="questions/endings-choices.html",
@@ -333,24 +345,48 @@ dict(es="preguntas/jugar-sin-internet.html", en="questions/play-offline.html",
           (RS_INST, "Rockstar Support: GTA VI installation requirements")],
  related=["issues/physical-edition-no-disc.html", "issues/psn-down.html", "pc-online/gta-6-online.html"]),
 dict(es="preguntas/notas-analisis.html", en="questions/review-scores.html",
- title="GTA 6 Metacritic Score: 99 — Review Roundup",
+ reviewed=("2026-12-16", "Reviewed December 16, 2026"),
+ title="GTA 6 Review Scores: 99 on Metacritic, Game of the Year",
  h1="What is GTA 6's review score?",
- desc="GTA 6 holds a 99 on Metacritic based on launch-day reviews. A roundup of major outlets' scores and how the average may change.",
+ desc="GTA 6 holds a 99 on Metacritic and a 98 on OpenCritic, and won Game of the Year at The Game Awards 2026 with eight awards. Scores and awards, with sources.",
  chip=VAR,
- answer="A 99 on Metacritic, based on launch-day data. The average shifts as new reviews come in.",
- body="""<h2>The average</h2>
-<p>TheWrap reported a 99 on Metacritic based on 147 reviews on November 18, 2026. Tom's Guide's live roundup also cites 99 after about 150 reviews, and Spanish outlet Vandal counted 153 reviews on PS5 the next day, noting that the score ties The Legend of Zelda: Ocarina of Time.</p>
-<p>We haven't found a reliable source for an OpenCritic score, so we don't list one.</p>
+ answer="A 99 on Metacritic, tied with Zelda: Ocarina of Time for the highest score ever, and a 98 on OpenCritic from 166 reviews (as of December 16, 2026). It also won Game of the Year at The Game Awards 2026.",
+ body="""<h2>The averages</h2>
+<table>
+<thead><tr><th>Aggregator</th><th>Score</th><th>Reviews</th><th>As of</th></tr></thead>
+<tbody>
+<tr><td>Metacritic</td><td>99</td><td>109</td><td>Nov 18, 2026 (Dexerto)</td></tr>
+<tr><td>Metacritic (PS5)</td><td>99</td><td>about 150</td><td>Nov 19, 2026 (Vandal)</td></tr>
+<tr><td>OpenCritic</td><td>98</td><td>166</td><td>Dec 16, 2026 (OpenCritic)</td></tr>
+</tbody>
+</table>
+<p>With a 99, GTA 6 ties The Legend of Zelda: Ocarina of Time as Metacritic's best-reviewed game, according to Dexerto and Vandal. The review count keeps rising, but the average has barely moved since launch.</p>
 <h2>Some scores</h2>
 <ul>
-<li><strong>10/10:</strong> IGN (per TheWrap), Push Square and Vandal.</li>
+<li><strong>10/10:</strong> IGN, Push Square and Vandal.</li>
 <li><strong>No score:</strong> Kotaku, which doesn't score games.</li>
 </ul>
-<p>Averages move as more reviews are published. These figures are from launch week.</p>""",
- sources=[("https://www.thewrap.com/industry-news/tech/gta-vi-review-roundup/", "TheWrap: GTA VI review roundup (Nov 18, 2026)"),
-          ("https://www.tomsguide.com/news/live/gta-6-review-roundup-live-updates", "Tom's Guide: GTA 6 review roundup, live"),
-          (PSQ, "Push Square: Grand Theft Auto 6 review"),
-          (VANDAL_LIVE, "Vandal (Spanish): GTA 6 launch live coverage")],
+<h2>Awards: The Game Awards 2026</h2>
+<p>GTA 6 won eight awards, including Game of the Year, according to Wccftech and The Loadout (December 11 and 14). It's Rockstar's first Game of the Year at the show.</p>
+<ul>
+<li>Game of the Year</li>
+<li>Best Game Direction</li>
+<li>Best Narrative</li>
+<li>Best Score and Music</li>
+<li>Best Audio Design</li>
+<li>Best Performance: Manni L. Perez as Lucia (more in <a href="../leonida/voice-actors-cast.html">voice actors and cast</a>)</li>
+<li>Best Action/Adventure Game</li>
+<li>Players' Voice, the only fan-voted award</li>
+</ul>
+<p>Counting its Most Anticipated Game wins in 2024 and 2025, it's the most-awarded game in the show's history, per Wccftech. In a single year it doesn't beat Clair Obscur: Expedition 33's nine wins in 2025.</p>
+<h2>Critic scores vs. player opinion</h2>
+<p>Metacritic and OpenCritic averages come from critics. User scores are separate and swing more with current problems, like early bugs (see <a href="../issues/not-loading-fixes.html">loading errors</a>) or patch changes (see <a href="../pc-online/patch-notes-updates.html">patch notes</a>). To decide whether it's for you, also check <a href="how-long-to-beat.html">how long it is</a> and <a href="../issues/ps5-pro-vs-ps5-vs-xbox.html">which console runs it best</a>.</p>""",
+ sources=[("https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/", "Dexerto: GTA 6 is the joint best-reviewed game of all time (Nov 18, 2026)"),
+          ("https://opencritic.com/game/15398/x/reviews", "OpenCritic: Grand Theft Auto VI reviews (checked Dec 16, 2026)"),
+          ("https://www.thewrap.com/industry-news/tech/gta-vi-review-roundup/", "TheWrap: GTA VI review roundup (Nov 18, 2026)"),
+          ("https://vandal.elespanol.com/noticia/2026322031/gta-6-en-directo-ltimas-noticias-reacciones-y-todo-sobre-el-lanzamiento-del-juego-de-rockstar/", "Vandal (Spanish): GTA 6 launch live coverage"),
+          ("https://wccftech.com/grand-theft-auto-vi-wins-goty-tga-2026-most-awarded-game/", "Wccftech: GTA VI wins GOTY at TGA 2026 (Dec 11, 2026)"),
+          ("https://theloadout.com/gta-6-wins-game-of-the-year-and-8-awards-at-the-game-awards-2026", "The Loadout: GTA 6 wins eight awards (Dec 14, 2026)")],
  related=["questions/how-long-to-beat.html", "questions/endings-choices.html", "issues/ps5-pro-vs-ps5-vs-xbox.html"]),
 
 dict(es="preguntas/perder-a-la-policia.html", en="questions/lose-wanted-level.html",
@@ -543,22 +579,52 @@ dict(es="dinero/banco-y-ahorros.html", en="money/buckme-bank.html",
  related=["money/make-money.html", "money/keep-cars-garages.html", "questions/how-to-save.html"]),
 
 dict(es="dinero/coches-garajes.html", en="money/keep-cars-garages.html",
+ reviewed=("2026-12-16", "Reviewed December 16, 2026"),
  title="How to Keep Stolen Cars in GTA 6: Pay 'n' Spray and Garages",
  h1="How do you keep a car in GTA 6?",
- desc="To keep a stolen car in GTA 6 you register it at a Pay 'n' Spray. You start with space for three vehicles and can buy garages.",
+ desc="How to keep a stolen car in GTA 6: register it at a Pay 'n' Spray. Every garage, free and for sale, with prices and spaces.",
  chip=OK,
- answer="Register it at a Pay 'n' Spray. You start with room for only three personal vehicles; buy garages for more.",
+ answer="Register it at a Pay 'n' Spray and store it in a garage. Four free garages unlock through the story (8 spaces in total) and eight are for sale, one space each, from $5,000 ($4,000 with BuckMe Gold).",
  body="""<h2>Registering stolen cars</h2>
-<p>According to German site PC Games, stolen cars can be repaired, resprayed and re-registered at a Pay 'n' Spray so you can keep them. Unregistered cars show up gray on the radar and disappear after a restart.</p>
-<h2>Space</h2>
-<p>You start with space for three vehicles and can buy garages to expand, per PC Games in a pre-launch article (September 8, 2026) citing a Famitsu interview with Rockstar.</p>
-<h2>Getting your car delivered</h2>
-<p>A quick request to Scooter Bros gets your car delivered, according to Push Square.</p>
-<h2>Sell instead of keep</h2>
-<p>Don't want it? Pay 'n' Spray will buy it, per GamesRadar. It's one of the ways to <a href="make-money.html">make money early</a>.</p>""",
- sources=[("https://www.pcgames.de/GTA-6-Spiel-55239/News/Garage-Diebstahl-Autos-Fahrzeuge-1553128/", "PC Games (German): garages and vehicles in GTA 6 (Sept 8, 2026)"),
-          (PSQ, "Push Square: Grand Theft Auto 6 review"),
-          ("https://www.gamesradar.com/games/grand-theft-auto/gta-6-make-money-fast/", "GamesRadar: How to make money in GTA 6")],
+<p>According to German site PC Games, stolen cars have to be registered at a Pay 'n' Spray so you can keep them. Unregistered cars show up gray on the radar and disappear after a restart.</p>
+<h2>Free story garages</h2>
+<p>They unlock as you progress through the story, according to KeenGamer (Dec 2, 2026). We leave out mission names to avoid spoilers.</p>
+<table>
+<thead><tr><th>Garage</th><th>Area</th><th>Spaces</th><th>When</th></tr></thead>
+<tbody>
+<tr><td>Port Gellhorn Station</td><td>Port Gellhorn</td><td>1</td><td>Chapter 2 (the first)</td></tr>
+<tr><td>Thompson Court</td><td>Ocean Beach</td><td>2</td><td>Chapter 4</td></tr>
+<tr><td>NE 15th Street</td><td>Stockyard</td><td>2</td><td>Chapter 5</td></tr>
+<tr><td>Pegassi Residences</td><td>Tequesta Retreat</td><td>3</td><td>Chapter 5</td></tr>
+</tbody>
+</table>
+<p>Special editions add one more each: the Ultimate Edition includes Paradise, and the pre-order Vintage Vice City Pack includes Shore Court (Beebom).</p>
+<h2>Garages for sale</h2>
+<p>You buy them in the Vice City Real Estate phone app. Each has one space. Prices per KeenGamer; Beebom lists the same amounts with the discount already applied.</p>
+<table>
+<thead><tr><th>Garage</th><th>Area</th><th>Price</th><th>With BuckMe Gold</th></tr></thead>
+<tbody>
+<tr><td>Mitchell Auto Center</td><td>Port Gellhorn</td><td>$5,000</td><td>$4,000</td></tr>
+<tr><td>Persistence Road</td><td>Western Belville</td><td>$9,500</td><td>$7,600</td></tr>
+<tr><td>7th Avenue</td><td>Salton, by the airport</td><td>$15,000</td><td>$12,000</td></tr>
+<tr><td>Store n' Bolt</td><td>Northern Ambrosia</td><td>$21,000</td><td>$16,800</td></tr>
+<tr><td>Wyatt Motors</td><td>Ambrosia</td><td>$27,000</td><td>$21,600</td></tr>
+<tr><td>Vela Rota Drive</td><td>Capri</td><td>$30,000</td><td>$24,000</td></tr>
+<tr><td>Bonita Court</td><td>Washington Island</td><td>$42,500</td><td>$34,000</td></tr>
+<tr><td>Atlantic Court</td><td>Ocean Beach</td><td>$50,000</td><td>$40,000</td></tr>
+</tbody>
+</table>
+<p>Buying them all costs $200,000 ($160,000 discounted) for 8 more spaces. Short on cash? Start with the cheap ones: they all hold one car. Ideas in <a href="make-money.html">how to make money</a>, and what BuckMe Gold is in <a href="buckme-bank.html">BuckMe bank</a>.</p>
+<p>Before launch, PC Games (Sep 8, 2026, citing a Famitsu interview with Rockstar) reported that you start with room for only three personal vehicles.</p>
+<h2>Getting a car delivered</h2>
+<p>The Scooter Bros service brings you a car you request, according to Push Square.</p>
+<h2>Selling instead of keeping</h2>
+<p>If you don't want the car, Pay 'n' Spray buys it too. It's an easy way to <a href="make-money.html">make money early</a>. Looking for the fastest one to keep? See <a href="fastest-car.html">the fastest car</a>.</p>""",
+ sources=[("https://www.keengamer.com/articles/guides/gta-6-all-garage-locations-and-prices/", "KeenGamer: all GTA 6 garage locations and prices (Dec 2, 2026)"),
+          ("https://beebom.com/gta-6-garage-locations/", "Beebom: GTA 6 garage locations and prices (updated Nov 25, 2026)"),
+          ("https://www.pushsquare.com/reviews/ps5/grand-theft-auto-6", "Push Square: GTA 6 review"),
+          ("https://www.pcgames.de/GTA-6-Spiel-55239/News/Garage-Diebstahl-Autos-Fahrzeuge-1553128/", "PC Games (German): garages and vehicles in GTA 6 (Sep 8, 2026)"),
+          ("https://www.gamesradar.com/games/grand-theft-auto/gta-6-make-money-fast/", "GamesRadar: how to make money fast in GTA 6")],
  related=["money/make-money.html", "money/fastest-car.html", "questions/buy-houses.html"]),
 
 dict(es="dinero/coche-mas-rapido.html", en="money/fastest-car.html",
@@ -615,25 +681,41 @@ dict(es="problemas/no-carga-errores.html", en="issues/not-loading-fixes.html",
  related=["issues/psn-down.html", "issues/download-size.html", "pc-online/patch-notes-updates.html"]),
 
 dict(es="problemas/tamano-descarga.html", en="issues/download-size.html",
+ reviewed=("2026-12-16", "Reviewed December 16, 2026"),
  title="GTA 6 Download Size: Up to 212 GB on PS5 and Xbox",
  h1="How big is the GTA 6 download?",
- desc="GTA 6 needs up to 212 GB of free space. Preload dates, unlock time in the US and the pre-launch updates on PS5 and Xbox.",
+ desc="GTA 6 needs up to 212 GB of free space, plus patches. Size of each update and what to do if it doesn't fit on PS5 or Xbox Series.",
  chip=VAR,
- answer="Up to 212 GB of free space, depending on your console. The game unlocked at midnight local time on November 19 on PS5 and Xbox.",
+ answer="Up to 212 GB of free space depending on your console, per Rockstar, plus patches (0.6 to 2.3 GB each through December 8). On PS5 and Xbox Series the game must be on internal storage or a compatible expansion to play.",
  body="""<h2>Space</h2>
-<p>Rockstar says GTA 6 requires up to 212 GB of available space depending on your device. Forbes also reported updates before launch:</p>
+<p>Rockstar says GTA 6 requires up to 212 GB of available space depending on your device. The boxed edition doesn't help: it has no disc, just a download code (see <a href="physical-edition-no-disc.html">physical edition, no disc</a>).</p>
+<h2>Patch sizes</h2>
+<p>Rockstar doesn't publish sizes. These are the figures reported by outlets; details for each version in <a href="../pc-online/patch-notes-updates.html">patch notes and updates</a>.</p>
+<table>
+<thead><tr><th>Update</th><th>PS5</th><th>Xbox Series</th><th>Per</th></tr></thead>
+<tbody>
+<tr><td>Nov 13 (pre-launch)</td><td>~1 GB</td><td>~2.2 GB</td><td>Forbes</td></tr>
+<tr><td>Nov 16 (pre-launch)</td><td>~600 MB</td><td>~1.6 GB</td><td>Forbes</td></tr>
+<tr><td>Nov 30 (01.003.000)</td><td>~1.18 GB</td><td>~2.34 GB</td><td>Vice and Rockstar Intel</td></tr>
+<tr><td>Dec 8 (01.003.001)</td><td>~612 MB</td><td>~1.77 GB</td><td>Insider Gaming</td></tr>
+</tbody>
+</table>
+<p>Leave a few gigabytes free on top of the 212 GB: each patch needs room to download before it installs.</p>
+<h2>If it doesn't fit</h2>
 <ul>
-<li><strong>November 13:</strong> about 1 GB on PS5 and 2.2 GB on Xbox.</li>
-<li><strong>November 16:</strong> about 600 MB on PS5 and 1.6 GB on Xbox.</li>
+<li><strong>PS5:</strong> per Sony, it supports a compatible M.2 SSD up to 8 TB, and you can play directly from it. A USB drive can store PS5 games, but you have to move them back to internal storage or the M.2 to play.</li>
+<li><strong>Xbox Series X|S:</strong> per Xbox, games optimized for Series consoles play from the internal SSD or the Storage Expansion Card. A USB drive can store and move them, not run them.</li>
+<li><strong>Delete what you don't use:</strong> both consoles show how much each game takes in storage settings, and uninstalling keeps your cloud saves.</li>
 </ul>
-<h2>Preload</h2>
-<p>Digital preload began on November 10: at midnight local time on PS5, and globally at 12 a.m. GMT on Xbox (7 p.m. ET on November 9).</p>
-<h2>Unlock time</h2>
-<p>Rockstar released the game at midnight local time on November 19 in all regions, on both PS5 and Xbox Series X|S. If a store showed November 18, that's a time zone conversion.</p>
-<p>No disc in the box: see <a href="physical-edition-no-disc.html">the physical edition</a>.</p>""",
- sources=[(RS_INST, "Rockstar Support: GTA VI installation requirements"),
-          (RS_TIMES, "Rockstar Support: GTA VI pre-load and release times"),
-          (FORBES, "Forbes: GTA 6 release time, download size and updates (Nov 16, 2026)")],
+<h2>Preload and unlock time (launch)</h2>
+<p>Preloading started November 10: on PS5 at midnight local time; on Xbox at 00:00 GMT worldwide (7 p.m. ET on November 9). The game unlocked at midnight local time on November 19. If a store showed November 18, that was the time-zone conversion.</p>
+<p>Trouble downloading or starting the game? See <a href="not-loading-fixes.html">GTA 6 won't load: errors and fixes</a>.</p>""",
+ sources=[("https://support.rockstargames.com/articles/M6h7B5fJZMwG1dnzQkt4Z/grand-theft-auto-vi-installation-requirements", "Rockstar Support: GTA VI installation requirements"),
+          ("https://support.rockstargames.com/articles/29jV3Cv2cCgvwM1XgtMO5o/grand-theft-auto-vi-regional-pre-load-and-release-times-on-playstation-5-and-xbox-series-x-or-s", "Rockstar Support: regional preload and release times"),
+          ("https://www.forbes.com/sites/erikkain/2026/11/16/gta-6-release-date-time-ps5-xbox-series-x-download-size-day-one-update/", "Forbes: GTA 6 release time, download size and updates (Nov 16, 2026)"),
+          ("https://insider-gaming.com/gta-6-december-8-update-full-patch-notes-download-size/", "Insider Gaming: December 8 update size"),
+          ("https://www.playstation.com/en-us/accessories/storage-solutions/", "PlayStation: PS5 storage solutions"),
+          ("https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/", "Xbox Wire: storage on Xbox Series X|S")],
  related=["issues/physical-edition-no-disc.html", "issues/not-loading-fixes.html", "pc-online/patch-notes-updates.html"]),
 
 dict(es="problemas/edicion-fisica-sin-disco.html", en="issues/physical-edition-no-disc.html",
