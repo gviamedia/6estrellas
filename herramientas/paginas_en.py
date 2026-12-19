@@ -55,20 +55,40 @@ FORBES = "https://www.forbes.com/sites/erikkain/2026/11/16/gta-6-release-date-ti
 ARTICULOS = [
 # ---------------------------------------------------------------- QUESTIONS
 dict(es="preguntas/repetir-misiones.html", en="questions/replay-missions.html",
- title="Can You Replay Missions in GTA 6? No — Here's the Workaround",
+ title="Can You Replay Missions in GTA 6? No, but There's a Fix",
  h1="Can you replay missions in GTA 6?",
- desc="GTA 6 has no mission replay. The only workaround is keeping an older save in a separate slot before each mission. Here's how.",
+ desc="You can't replay story missions in GTA 6. What you can redo (heists, races) and how to go back using a manual save made beforehand.",
  chip=OK,
- answer="No. Unlike GTA V, GTA 6 has no option to replay a mission once you've finished it. The only way back is to load an older save.",
- body="""<p>This is one of the biggest surprises for GTA V players, who could replay any mission from the pause menu to chase better scores. GamesRadar, Vandal (citing Eurogamer) and GTABase all report that GTA 6 has no mission replay, and GamesRadar thinks it is unlikely to be added later.</p>
+ answer="No, you can't replay missions in GTA 6: once a story mission is complete, no menu lets you start it again (as of December 19, 2026). The only way back is to load a manual save made before it.",
+ body="""<p>This is one of the biggest surprises for GTA V players, who could replay any mission from the pause menu to chase better scores. GamesRadar, Vandal (citing Eurogamer) and Video Games Chronicle all report that GTA 6 has no mission replay, and Rockstar hasn't said anything official about adding it.</p>
+<h2>What you can and can't repeat</h2>
+<table>
+<thead><tr><th>Activity</th><th>Repeatable?</th><th>According to</th></tr></thead>
+<tbody>
+<tr><td>Completed story missions</td><td>No: no replay option and no mission select after the ending</td><td>GamesRadar, PlayNews</td></tr>
+<tr><td>Races, stunts, pool and other activities</td><td>Yes</td><td>Video Games Chronicle</td></tr>
+<tr><td>Shop and bank robberies</td><td>Yes, but the location is greyed out on the map until time passes</td><td>Video Games Chronicle</td></tr>
+<tr><td>A mission in progress that's going badly</td><td>Yes: open the menu and pick Retry or Start Over (your saves are untouched)</td><td>PlayNews</td></tr>
+</tbody>
+</table>
 <h2>What happened to gold medals?</h2>
 <p>GTA 6 drops per-mission Gold Medal objectives, according to GTABase. GamesRadar says the old skill challenges now live in their own section of the Progress menu, are much broader, and are mainly used to unlock <a href="cheats.html">cheats</a> after you finish the story.</p>
-<h2>The workaround: multiple save slots</h2>
-<p>GTA 6 gives you 15 manual save slots. If you want to revisit a specific moment, save to a fresh slot before the mission starts and don't overwrite it. Always do this before missions with choices.</p>
-<p>See <a href="how-to-save.html">how saving and autosave work</a>. If Rockstar ever adds mission replay in an update, we'll update this page.</p>""",
+<h2>How to go back to a mission, step by step</h2>
+<ol>
+<li>Before a big mission, or one with choices, save manually to a fresh slot. GTA 6 has 15 manual slots, according to GamesRadar and Vandal.</li>
+<li>Don't overwrite it. Autosave overwrites the previous one, so it won't get you back, according to PlayNews.</li>
+<li>When you want to relive that moment, load the slot from the menu. You'll lose what you did since in that save, so keep another slot with your current progress.</li>
+</ol>
+<p>More detail in <a href="how-to-save.html">how saving and autosave work</a>.</p>
+<h2>Why it works this way</h2>
+<p>Rockstar hasn't explained it. Video Games Chronicle suggests it's so story choices, like who lives or dies, carry weight (the outlet's opinion, not an official statement). If you want to see other paths, check <a href="endings-choices.html">how many endings GTA 6 has</a> and the <a href="chapter-1-missions.html">missions by chapter</a>, including the four optional ones you can miss.</p>
+<p class="note">If Rockstar adds mission replay in an update, we'll update this page. Last checked: December 19, 2026.</p>""",
  sources=[("https://www.gamesradar.com/games/grand-theft-auto/gta-6-replay-missions-how-to/", "GamesRadar: Can you replay missions in GTA 6?"),
+          ("https://www.videogameschronicle.com/guide/can-you-replay-missions-in-gta-6/", "Video Games Chronicle: Can you replay missions in GTA 6? (Nov 18, 2026)"),
+          ("https://www.playnews.gg/en/guides/replaying-a-mission-in-gta-6-is-it-possible-and-how-do-you-do-it", "PlayNews: Replaying a mission in GTA 6"),
           ("https://www.gtabase.com/gta-6/missions/", "GTABase: GTA 6 story missions list"),
           ("https://vandal.elespanol.com/noticia/2026322036/gta-6-cambia-un-aspecto-clave-respecto-a-gta-5-la-nueva-entrega-de-la-saga-no-permite-rejugar-misiones/", "Vandal (Spanish): GTA 6 doesn't let you replay missions, citing Eurogamer")],
+ reviewed=("2026-12-19", "Reviewed December 19, 2026"),
  related=["questions/how-to-save.html", "questions/endings-choices.html", "questions/chapter-1-missions.html"]),
 
 dict(es="preguntas/cambiar-jason-lucia.html", en="questions/switch-characters.html",
