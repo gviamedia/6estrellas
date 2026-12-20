@@ -450,23 +450,71 @@ dict(es="preguntas/perder-a-la-policia.html", en="questions/lose-wanted-level.ht
 dict(es="preguntas/trofeos-logros.html", en="questions/trophies-achievements.html",
  title="GTA 6 Trophies and Achievements: How Many and the Platinum",
  h1="How many trophies and achievements does GTA 6 have?",
- desc="Sources point to 55 trophies and achievements, with a Platinum on PS5. What's known and what Rockstar hasn't confirmed.",
+ desc="GTA 6 has 55 trophies and achievements, with a PS5 Platinum that needs 100%. List by category, hidden ones and what's unconfirmed.",
  chip=PART,
- answer="According to GTABase, 55 trophies on PS5 and 55 achievements on Xbox, with a Platinum called “Vice Got a Price!” Several outlets trace the count to a data leak, and we haven't found a list published by Rockstar.",
- body="""<h2>What the sources say</h2>
+ answer="GTA 6 has 55 trophies and achievements: on PS5, 1 Platinum, 2 Gold, 6 Silver and 46 Bronze; on Xbox, 55 achievements worth 1,000 Gamerscore. The Platinum, “Vice Got a Price!”, needs 100% completion. Data as of December 20, 2026 from GTABase and PC Gamer; we haven't seen a list published by Rockstar.",
+ body="""<h2>How many there are and what kind</h2>
 <ul>
 <li><strong>PS5:</strong> 55 trophies: 1 Platinum, 2 Gold, 6 Silver and 46 Bronze.</li>
 <li><strong>Xbox Series X|S:</strong> 55 achievements worth 1,000 Gamerscore. The PlayStation Platinum maps to a “Mythic” achievement that awards no points.</li>
-<li><strong>Platinum:</strong> “Vice Got a Price!”, unlocked by earning everything else.</li>
+<li><strong>Platinum:</strong> “Vice Got a Price!”. You need to complete 100% of the game; the Gold trophy “A Long Road” also asks for 100% progress.</li>
+<li><strong>Online:</strong> according to GTABase, no trophy requires playing online and there are no DLC trophies.</li>
 </ul>
-<p>These details come from GTABase's guide, last updated November 18, 2026. According to that guide, 28 of them are hidden.</p>
+<h2>List by category (no story spoilers)</h2>
+<p>This is the part of the list the sources describe with a name and a condition. We leave out the story trophies, except the Gold one, to avoid spoilers.</p>
+<table>
+<thead><tr><th>Category</th><th>Trophy</th><th>What to do</th></tr></thead>
+<tbody>
+<tr><td>Story</td><td>A Long Road (Gold)</td><td>Reach 100% progress</td></tr>
+<tr><td>Combat and crime</td><td>Strangers &amp; Freaks</td><td>Complete 8 stranger mission chains</td></tr>
+<tr><td>Combat and crime</td><td>Hot Together</td><td>Escape the police with your partner from 4 stars</td></tr>
+<tr><td>Combat and crime</td><td>Retail Therapy</td><td>Rob 3 stores in a row without losing your wanted level</td></tr>
+<tr><td>Combat and crime</td><td>Gunslinger</td><td>Take down 5 enemies with a single use of Combat Focus</td></tr>
+<tr><td>Combat and crime</td><td>Sneakthief</td><td>Rob a jewelry store without being detected</td></tr>
+<tr><td>Combat and crime</td><td>Maximum Withdrawal</td><td>Steal 5 bank safes and get away</td></tr>
+<tr><td>Combat and crime</td><td>A Classic Blitz Play</td><td>Rob an armored vehicle and escape</td></tr>
+<tr><td>Combat and crime</td><td>Pest Control</td><td>Rob one illegal operation from each gang</td></tr>
+<tr><td>Activities</td><td>Master of None</td><td>Try each activity type once (9 types)</td></tr>
+<tr><td>Activities</td><td>Stick Fiddler</td><td>Complete an arcade game</td></tr>
+<tr><td>Activities</td><td>Earn Cash, Not Kudos</td><td>Win 20 different races</td></tr>
+<tr><td>Activities</td><td>Baited My Tackle</td><td>Beat Cal in a fishing challenge</td></tr>
+<tr><td>Activities</td><td>Cunning Stunts</td><td>Complete 250 stunts</td></tr>
+<tr><td>Activities</td><td>The Shootist</td><td>Gold medal in every shooting range challenge</td></tr>
+<tr><td>Activities</td><td>Top Fun</td><td>Win a Top Fun drone race at every location</td></tr>
+<tr><td>Activities</td><td>Don't Touch My Deck</td><td>Complete 3 card collections</td></tr>
+<tr><td>Activities</td><td>You WAiNker!</td><td>Use WAiNK It at 100 locations</td></tr>
+<tr><td>Activities</td><td>One Last Thing</td><td>Complete 50 challenges</td></tr>
+<tr><td>Vehicles and money</td><td>On the Spot</td><td>Register 10 vehicles in the Scooter Bros. app</td></tr>
+<tr><td>Vehicles and money</td><td>Whip It Good</td><td>Discover 100 vehicles</td></tr>
+<tr><td>Vehicles and money</td><td>Little Boxes</td><td>Buy every property with a garage</td></tr>
+<tr><td>Vehicles and money</td><td>Treat Yo Self</td><td>Spend $100,000 in stores</td></tr>
+<tr><td>Vehicles and money</td><td>Dime on the Dollar</td><td>Earn $250,000 laundering Marked Bills</td></tr>
+<tr><td>Exploration</td><td>The Goodtime State</td><td>Explore the whole state</td></tr>
+<tr><td>Exploration</td><td>Positive Mental Attitude</td><td>Meditate (see “Missable” below)</td></tr>
+</tbody></table>
+<p>Source of the conditions: NoPing's list from November 18, 2026, which cites PC Gamer. Story trophies unlock by finishing specific chapters and missions, and hidden ones show no requirements until you earn them.</p>
+<h2>Hidden and missable trophies</h2>
+<ul>
+<li><strong>Hidden:</strong> sources disagree. GTABase reported 28 hidden (checked November 20); NoPing counts 15 with the name hidden in its list. <span class="chip warn">Unconfirmed</span> exact number.</li>
+<li><strong>Missable:</strong> GGRecon flags one possibly missable trophy, “Positive Mental Attitude”, tied to a meditation session with Lucia in Chapter 1, although GTABase isn't sure it's required and recommends doing it. NoPing describes it as meditating at every spot in Leonida. Until that's clear, do the Chapter 1 session and keep a separate save slot before it (<a href="how-to-save.html">how saving works</a>).</li>
+</ul>
+<h2>Getting the Platinum without the pain</h2>
+<ol>
+<li>Move through the story: those are the easiest trophies and they add to 100% progress.</li>
+<li>Mix in activities (races, stunts, shooting, cards): most go at your own pace and add up on their own.</li>
+<li>Keep a separate save slot before a major decision: <a href="endings-choices.html">endings and choices</a> and <a href="replay-missions.html">replaying missions</a>.</li>
+<li>For the money trophies, see <a href="../money/make-money.html">how to make money fast</a>.</li>
+</ol>
 <h2>What isn't confirmed</h2>
-<p>Notebookcheck and Insider Gaming reported the 55 figure as a data leak, and GTABase itself marks the exact steps for several achievements as unconfirmed. We haven't found an official list from Rockstar, so the total and names could change.</p>
+<p>Notebookcheck and Insider Gaming reported the 55 figure as a data leak before launch, and after release (November 19) GGRecon places the list in the game's trophy screens, citing Push Square and GTABase. Even so, we haven't found a list published by Rockstar: the exact steps for some trophies could change with patches.</p>
 <h2>Cheats and trophies</h2>
 <p>Using cheats disables trophies and achievements. See <a href="cheats.html">how GTA 6 cheats unlock</a>.</p>""",
- sources=[("https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series", "GTABase: GTA 6 trophies and achievements guide (updated Nov 18, 2026)"),
+ sources=[("https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series", "GTABase: GTA 6 trophies and achievements guide"),
+          ("https://www.ggrecon.com/articles/gta-6-trophies-achievements-list-platinum/", "GGRecon: trophy list and Platinum requirements (Nov 19, 2026)"),
+          ("https://noping.com/es/blog/logros-gta-6", "NoPing: achievements list with conditions (Nov 18, 2026)"),
           ("https://notebookcheck.net/GTA-6-leak-reveals-more-PS5-trophies-and-Xbox-achievements-on-release-date-than-GTA-5.1445073.0.html", "Notebookcheck: the trophy and achievement leak"),
           ("https://insider-gaming.com/app/post/gta-6-55-trophies-achievements-mythic-platinum", "Insider Gaming: 55 trophies and achievements")],
+ reviewed=("2026-12-20", "Reviewed December 20, 2026"),
  related=["questions/cheats.html", "questions/how-long-to-beat.html", "questions/endings-choices.html"]),
 
 dict(es="preguntas/armas.html", en="questions/weapons.html",

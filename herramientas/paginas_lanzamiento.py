@@ -11,7 +11,7 @@ HUB = {"preguntas": "Preguntas", "novedades": "PC y Online", "dinero": "Dinero y
 PAGINAS = [
     dict(dir="preguntas", slug="trofeos-logros",
          h1="¿Cuántos trofeos y logros tiene GTA 6? Lista y Platino",
-         desc="Las fuentes hablan de 55 trofeos y logros, con un Platino en PS5. Lo que se sabe y lo que Rockstar no ha confirmado.",
+         desc="GTA 6 tiene 55 trofeos y logros y un Platino en PS5 que pide el 100 %. Lista por categorías, ocultos y qué no está confirmado.",
          card="Las fuentes hablan de 55 trofeos y logros, con un Platino en PS5. Rockstar no ha publicado la lista.",
          chip=("warn", "Parcialmente confirmado"),
          answer="Según GTABase, hay 55 trofeos en PS5 y 55 logros en Xbox, con un Platino llamado «Vice Got a Price!». Varias webs atribuyen esa cifra a una filtración de datos y no hemos encontrado una lista publicada por Rockstar.",
