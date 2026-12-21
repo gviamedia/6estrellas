@@ -448,11 +448,11 @@ dict(es="preguntas/perder-a-la-policia.html", en="questions/lose-wanted-level.ht
  related=["questions/weapons.html", "money/make-money.html", "questions/cheats.html"]),
 
 dict(es="preguntas/trofeos-logros.html", en="questions/trophies-achievements.html",
- title="GTA 6 Trophies and Achievements: How Many and the Platinum",
+ title="GTA 6 Trophies and Achievements: List and Platinum Guide",
  h1="How many trophies and achievements does GTA 6 have?",
- desc="Sources point to 55 trophies and achievements, with a Platinum on PS5. What's known and what Rockstar hasn't confirmed.",
+ desc="GTA 6 trophies and achievements: 55 in total and the “Vice Got a Price!” Platinum. Activity and robbery list and hidden ones. No official list.",
  chip=PART,
- answer="According to GTABase, 55 trophies on PS5 and 55 achievements on Xbox, with a Platinum called “Vice Got a Price!” Several outlets trace the count to a data leak, and we haven't found a list published by Rockstar.",
+ answer="GTA 6 has 55 trophies and achievements according to GTABase: on PS5, 1 Platinum, 2 Gold, 6 Silver and 46 Bronze; on Xbox, 55 achievements worth 1,000 Gamerscore. The Platinum is “Vice Got a Price!” Several outlets trace the count to a data leak, and Rockstar hasn't published the list.",
  body="""<h2>What the sources say</h2>
 <ul>
 <li><strong>PS5:</strong> 55 trophies: 1 Platinum, 2 Gold, 6 Silver and 46 Bronze.</li>
@@ -460,13 +460,56 @@ dict(es="preguntas/trofeos-logros.html", en="questions/trophies-achievements.htm
 <li><strong>Platinum:</strong> “Vice Got a Price!”, unlocked by earning everything else.</li>
 </ul>
 <p>These details come from GTABase's guide, last updated November 18, 2026. According to that guide, 28 of them are hidden.</p>
+<h2>Trophy and achievement list (according to NoPing)</h2>
+<p>On November 18, 2026, NoPing published a list with the names and the requirement for most of them. Here we list the activity, robbery, vehicle and exploration ones; the story trophies unlock by completing chapters and specific missions, and we don't detail them to avoid spoilers. Rockstar hasn't published this list, so treat it as <span class="chip warn">Unconfirmed</span>.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Tabla (desliza para ver más)">
+<table>
+<thead><tr><th>Trophy / achievement</th><th>What it asks</th></tr></thead>
+<tbody>
+<tr><td>Strangers &amp; Freaks</td><td>Complete 8 stranger mission chains</td></tr>
+<tr><td>Hot Together</td><td>Escape the police with your partner from 4 stars</td></tr>
+<tr><td>Retail Therapy</td><td>Rob 3 stores in a row with your partner without losing the wanted level</td></tr>
+<tr><td>Gunslinger</td><td>Kill 5 enemies with a single use of Combat Focus</td></tr>
+<tr><td>Sneakthief</td><td>Rob a jewelry store undetected</td></tr>
+<tr><td>Maximum Withdrawal</td><td>Rob 5 bank safes and get away</td></tr>
+<tr><td>A Classic Blitz Play</td><td>Rob an armored truck and escape</td></tr>
+<tr><td>Pest Control</td><td>Rob one illegal operation from each gang</td></tr>
+<tr><td>Master of None</td><td>Try every activity type at least once</td></tr>
+<tr><td>Stick Fiddler</td><td>Complete an arcade game</td></tr>
+<tr><td>Earn Cash, Not Kudos</td><td>Win 20 different races</td></tr>
+<tr><td>Baited My Tackle</td><td>Beat Cal in a fishing challenge</td></tr>
+<tr><td>Cunning Stunts</td><td>Complete 250 stunts</td></tr>
+<tr><td>The Shootist</td><td>Gold medal in every shooting range challenge</td></tr>
+<tr><td>Top Fun</td><td>Win a Top Fun drone race at every location</td></tr>
+<tr><td>Don't Touch My Deck</td><td>Complete 3 card collections</td></tr>
+<tr><td>You WAiNker!</td><td>Use WAiNK It at 100 locations</td></tr>
+<tr><td>One Last Thing</td><td>Complete 50 challenges</td></tr>
+<tr><td>On the Spot</td><td>Register 10 vehicles in the Scooter Bros app</td></tr>
+<tr><td>Whip It Good</td><td>Discover 100 vehicles</td></tr>
+<tr><td>Little Boxes</td><td>Buy every property with a garage</td></tr>
+<tr><td>Treat Yo Self</td><td>Spend $100,000 in stores</td></tr>
+<tr><td>Dime on the Dollar</td><td>Launder $250,000 in Marked Bills through contacts</td></tr>
+<tr><td>Positive Mental Attitude</td><td>Meditate at every spot in Leonida</td></tr>
+<tr><td>The Goodtime State</td><td>Explore all of Leonida</td></tr>
+</tbody>
+</table>
+</div>
+<p>The same source counts 13 story trophies (one of them for reaching 100% progress), one more, “Challenging Tank”, with no requirement given, and 15 hidden ones with no name. Together with the Platinum that makes 55. GTABase (28 hidden) and NoPing (15 hidden and unnamed) don't agree, so we don't know how many are truly secret.</p>
+<h2>How to get the Platinum</h2>
+<ul>
+<li>The Platinum “Vice Got a Price!” pops when you earn the other 54. According to NoPing it asks for nothing more.</li>
+<li>Several requirements are cumulative and long: 250 stunts, 100 vehicles discovered, 100 WAiNK It locations, 50 challenges and 20 different races. Work on them from the start instead of leaving them for the end.</li>
+<li>The robbery ones ask you to escape with a wanted level or stay undetected: <a href="lose-wanted-level.html">how to lower your wanted level</a> helps.</li>
+<li>Keep several save slots: see <a href="how-to-save.html">how to save</a> and <a href="replay-missions.html">whether you can replay missions</a>.</li>
+</ul>
 <h2>What isn't confirmed</h2>
-<p>Notebookcheck and Insider Gaming reported the 55 figure as a data leak, and GTABase itself marks the exact steps for several achievements as unconfirmed. We haven't found an official list from Rockstar, so the total and names could change.</p>
+<p>Notebookcheck and Insider Gaming reported the 55 figure as a data leak, and GTABase itself marks the exact steps for several achievements as unconfirmed. We haven't found an official list from Rockstar, so the total and names could change. Checked on December 21, 2026: still no official list.</p>
 <h2>Cheats and trophies</h2>
 <p>Using cheats disables trophies and achievements. See <a href="cheats.html">how GTA 6 cheats unlock</a>.</p>""",
  sources=[("https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series", "GTABase: GTA 6 trophies and achievements guide (updated Nov 18, 2026)"),
           ("https://notebookcheck.net/GTA-6-leak-reveals-more-PS5-trophies-and-Xbox-achievements-on-release-date-than-GTA-5.1445073.0.html", "Notebookcheck: the trophy and achievement leak"),
-          ("https://insider-gaming.com/app/post/gta-6-55-trophies-achievements-mythic-platinum", "Insider Gaming: 55 trophies and achievements")],
+          ("https://insider-gaming.com/app/post/gta-6-55-trophies-achievements-mythic-platinum", "Insider Gaming: 55 trophies and achievements"),
+          ("https://noping.com/es/blog/logros-gta-6", "NoPing: GTA 6 achievements list (Nov 18, 2026)")],
  related=["questions/cheats.html", "questions/how-long-to-beat.html", "questions/endings-choices.html"]),
 
 dict(es="preguntas/armas.html", en="questions/weapons.html",
