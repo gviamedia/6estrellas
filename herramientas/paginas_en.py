@@ -450,9 +450,9 @@ dict(es="preguntas/perder-a-la-policia.html", en="questions/lose-wanted-level.ht
 dict(es="preguntas/trofeos-logros.html", en="questions/trophies-achievements.html",
  title="GTA 6 Trophies and Achievements: How Many and the Platinum",
  h1="How many trophies and achievements does GTA 6 have?",
- desc="Sources point to 55 trophies and achievements, with a Platinum on PS5. What's known and what Rockstar hasn't confirmed.",
+ desc="GTA 6 has 55 trophies and achievements, sources say: a PS5 Platinum and 1,000 Gamerscore on Xbox. Which can be missed and what's unconfirmed.",
  chip=PART,
- answer="According to GTABase, 55 trophies on PS5 and 55 achievements on Xbox, with a Platinum called “Vice Got a Price!” Several outlets trace the count to a data leak, and we haven't found a list published by Rockstar.",
+ answer="GTA 6 has 55 trophies on PS5 and 55 achievements on Xbox, according to GGRecon and GTABase, with a Platinum called “Vice Got a Price!” Several outlets trace the count to a data leak, and we haven't found a list published by Rockstar (Dec 22, 2026).",
  body="""<h2>What the sources say</h2>
 <ul>
 <li><strong>PS5:</strong> 55 trophies: 1 Platinum, 2 Gold, 6 Silver and 46 Bronze.</li>
@@ -460,11 +460,23 @@ dict(es="preguntas/trofeos-logros.html", en="questions/trophies-achievements.htm
 <li><strong>Platinum:</strong> “Vice Got a Price!”, unlocked by earning everything else.</li>
 </ul>
 <p>These details come from GTABase's guide, last updated November 18, 2026. According to that guide, 28 of them are hidden.</p>
+<h2>How to get the Platinum</h2>
+<p>According to GGRecon (published Nov 19, 2026, modified Nov 30), the Gold trophy “A Long Road” asks you to reach 100% completion, and the Platinum comes from having all the others. GGRecon puts the main story alone at about 80 hours, before side content; see <a href="how-long-to-beat.html">how long GTA 6 takes</a>.</p>
+<h2>Specific trophies GGRecon names</h2>
+<ul>
+<li><strong>Master of None:</strong> try each of the nine activity types once.</li>
+<li><strong>Not Kudos:</strong> win 20 different races.</li>
+<li><strong>Don't Touch My Deck:</strong> complete any three collectible card sets.</li>
+<li><strong>Positive Mental Attitude:</strong> tied to a meditation session with Lucia in Chapter 1. <span class="chip warn">Unconfirmed</span> that the trophy really requires it; GGRecon suggests doing it to be safe.</li>
+</ul>
+<h2>Can you miss any?</h2>
+<p>According to GGRecon, most can be earned after the credits, so you don't need a perfect first run. The only hinted missable is the Chapter 1 meditation, so keep a separate save before it (<a href="how-to-save.html">how to save</a>). GGRecon also says there are no online or DLC trophies. To redo challenges, see <a href="replay-missions.html">how to replay missions</a>.</p>
 <h2>What isn't confirmed</h2>
-<p>Notebookcheck and Insider Gaming reported the 55 figure as a data leak, and GTABase itself marks the exact steps for several achievements as unconfirmed. We haven't found an official list from Rockstar, so the total and names could change.</p>
+<p>Notebookcheck and Insider Gaming reported the 55 figure as a data leak, and GTABase itself marks the exact steps for several achievements as unconfirmed. We haven't found an official list from Rockstar, so the total and names could change. On Dec 22 the copy of GTABase we could read still showed the table as “to be announced,” so we couldn't re-check the figures there; that's why we say “according to” rather than treating them as official. GGRecon itself cites secondary sources (Push Square via Exophase, and GTABase), not Rockstar.</p>
 <h2>Cheats and trophies</h2>
 <p>Using cheats disables trophies and achievements. See <a href="cheats.html">how GTA 6 cheats unlock</a>.</p>""",
- sources=[("https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series", "GTABase: GTA 6 trophies and achievements guide (updated Nov 18, 2026)"),
+ sources=[("https://www.ggrecon.com/articles/gta-6-trophies-achievements-list-platinum/", "GGRecon: trophy list and Platinum (Nov 19, 2026, modified Nov 30)"),
+          ("https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series", "GTABase: GTA 6 trophies and achievements guide (updated Nov 18, 2026)"),
           ("https://notebookcheck.net/GTA-6-leak-reveals-more-PS5-trophies-and-Xbox-achievements-on-release-date-than-GTA-5.1445073.0.html", "Notebookcheck: the trophy and achievement leak"),
           ("https://insider-gaming.com/app/post/gta-6-55-trophies-achievements-mythic-platinum", "Insider Gaming: 55 trophies and achievements")],
  related=["questions/cheats.html", "questions/how-long-to-beat.html", "questions/endings-choices.html"]),
