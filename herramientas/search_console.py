@@ -3,13 +3,10 @@
 
 Lo ejecuta .github/workflows/search-console.yml con el secreto GSC_CREDENCIALES (la clave JSON de la
 cuenta de servicio, con permiso «Restringido» en Search Console). Los datos NO se suben al repositorio
-(la web publica todo el repo): se guardan como artefacto de GitHub Actions, que es privado.
+(la web publica todo el repo): se guardan como artefacto de GitHub Actions, que NO es privado en un repo público: por eso solo se guardan totales, sin consultas ni páginas.
 
 Salida en la carpeta indicada (por defecto datos-sc/):
 - resumen.json      últimos 7 días frente a los 7 anteriores y últimos 28 días (clics, impresiones, CTR, posición)
-- consultas-7d.csv  consulta + página, últimos 7 días (hasta 1000 filas, de más a menos impresiones)
-- consultas-28d.csv lo mismo para 28 días
-- paginas-28d.csv   por página, últimos 28 días
 
 Las fechas acaban 3 días antes de hoy porque Search Console tarda en consolidar los datos.
 Uso local (con la clave en un archivo): GSC_CREDENCIALES="$(cat clave.json)" python herramientas/search_console.py
@@ -73,9 +70,6 @@ def main():
         "ultimos_28": {"desde": ini28.isoformat(), "hasta": fin.isoformat(), **total(consulta(s, ini28, fin))},
     }
     (salida / "resumen.json").write_text(json.dumps(resumen, ensure_ascii=False, indent=2), encoding="utf-8")
-    guardar_csv(salida / "consultas-7d.csv", consulta(s, ini7, fin, ("query", "page")), ("consulta", "pagina"))
-    guardar_csv(salida / "consultas-28d.csv", consulta(s, ini28, fin, ("query", "page")), ("consulta", "pagina"))
-    guardar_csv(salida / "paginas-28d.csv", consulta(s, ini28, fin, ("page",)), ("pagina",))
     print(json.dumps(resumen, ensure_ascii=False, indent=2))
 
 
