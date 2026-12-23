@@ -482,23 +482,50 @@ dict(es="preguntas/trofeos-logros.html", en="questions/trophies-achievements.htm
  related=["questions/cheats.html", "questions/how-long-to-beat.html", "questions/endings-choices.html"]),
 
 dict(es="preguntas/armas.html", en="questions/weapons.html",
- title="GTA 6 Weapons List: Categories and Where Guns Are Stored",
+ title="GTA 6 Weapons List: Categories, Limits and Storage",
  h1="What weapons are in GTA 6?",
- desc="GTABase lists 205 confirmed weapons with more to find. Weapon categories, ammo types and how to get guns back at Ammu-Nation.",
+ desc="GTA 6 weapons list by category: pistols, shotguns, rifles and more. How many there are, how you get them, how many you can carry and where they're kept.",
  chip=ONE,
- answer="GTABase lists 205 confirmed weapons plus 24 equipment items and 5 ammo types, and says more are still to be found. Guns you've bought can be retrieved from Ammu-Nation lockers or your personal vehicle.",
- body="""<h2>Categories</h2>
-<p>GTABase's database groups weapons into assault rifles, pistols, shotguns, SMGs, melee, sniper rifles, tactical rifles, light machine guns, launchers and throwables.</p>
-<p>Ammo types listed: heavy, shotgun, pistol, spear and rockets.</p>
+ answer="GTA 6 weapons list: GTABase counts 205 confirmed weapons plus 24 equipment items and 5 ammo types, with more still to be found (as of December 23, 2026). You buy them in shops, carry two short and two long guns, and bought weapons aren't lost: they're kept in the gunsmith's Arsenal or your personal vehicle's trunk.",
+ body="""<h2>Weapons list by category</h2>
+<p>GTABase groups weapons into assault rifles, pistols, shotguns, SMGs, melee, sniper rifles, tactical rifles, light machine guns, launchers and throwables. Ammo types listed: heavy, shotgun, pistol, spear and rockets.</p>
+<p>Specific names come from Beebom, in a list updated on November 16, <strong>before launch</strong>, where many details are “expected” rather than confirmed. Treat them as a guide, not a closed list:</p>
+<table>
+<thead><tr><th>Category</th><th>Examples (per Beebom)</th></tr></thead>
+<tbody>
+<tr><td>Pistols and revolvers</td><td>Girardi ES9, Klose K17, Mustang .357, Nipper .38, Hawk &amp; Little Morgan</td></tr>
+<tr><td>Shotguns</td><td>Double-barreled, pump action, Moreland 850</td></tr>
+<tr><td>SMGs and machine guns</td><td>Compact SMG, Micro SMG, MP5-style, Combat MG</td></tr>
+<tr><td>Assault rifles</td><td>Assault Rifle (AK-47-style), Carbine Rifle, Service Carbine, Micro Draco</td></tr>
+<tr><td>Sniper rifles</td><td>Bolt Action Sniper, Assault Sniper, Hunter Rifle</td></tr>
+<tr><td>Launchers</td><td>Grenade launcher and RPG</td></tr>
+<tr><td>Throwables</td><td>Grenade, Molotov, flashbang, smoke grenade, speargun</td></tr>
+<tr><td>Melee</td><td>Brass knuckles, baseball bat, crowbar, golf club, hammer, knife, pool cue</td></tr>
+</tbody>
+</table>
+<p>Of the pre-order extras, per Beebom, the customized Girardi ES9, Lucia's Klose K17 variant and the Hawk revolver come with the Ultimate Edition.</p>
+<h2>How you get them and how many you can carry</h2>
+<p>According to Vandal's guide (November 27, 2026):</p>
+<ul>
+<li>Weapons are bought in shops, which offer “Limited”, “Standard”, “Expanded” and “Hunting” selections. The catalog grows as you buy, and some show “Out of stock” until you progress the story.</li>
+<li>Variants, with their own look and upgrades and no further modifications, are found or earned (missions, map locations), and some shops sell them.</li>
+<li>Each weapon has damage, accuracy, handling (mostly recoil) and range, which change with modifications.</li>
+<li>Limit: two short weapons and two long ones, with only one long gun on your back. Weapons taken from enemies or the ground can't be kept.</li>
+<li>Weapons are shared between Jason and Lucia, but modifications aren't: a suppressor bought with Jason is only Jason's.</li>
+</ul>
 <h2>Where your guns are stored</h2>
 <ul>
-<li>According to GTABase, weapons you've bought or own aren't lost for good and can be picked up from any Ammu-Nation locker or your personal vehicle.</li>
-<li>Some Ammu-Nation locations carry unique regional weapons.</li>
+<li>Bought weapons aren't lost when dropped: per Vandal they stay in the gunsmith's Arsenal or your personal vehicle's trunk. GTABase adds they can also be picked up from Ammu-Nation lockers.</li>
+<li>Some Ammu-Nation locations carry unique regional weapons (GTABase).</li>
 </ul>
 <h2>What's the best gun?</h2>
-<p>We haven't found a reliable ranking made with the released game; the ones circulating predate launch. This is a single source, and GTABase itself says its list covers weapons known “so far.”</p>
-<p>For how gunplay affects police attention, see <a href="lose-wanted-level.html">how to lose the cops</a>.</p>""",
- sources=[("https://www.gtabase.com/weapons/gta-6/", "GTABase: GTA 6 weapons database (November 2026)")],
+<p>We haven't found a reliable ranking made with the released game; the ones circulating predate launch. GTABase itself says its list covers weapons known “so far”, and Vandal's short- and long-weapon sections were still empty on November 27.</p>
+<p>For how gunplay affects police attention, see <a href="lose-wanted-level.html">how to lose the cops</a>; to pay for guns, <a href="../money/make-money.html">how to make money early</a>.</p>
+<p class="note">We'll revisit this page once a closed list exists with the game out. Last checked: December 23, 2026.</p>""",
+ sources=[("https://www.gtabase.com/weapons/gta-6/", "GTABase: GTA 6 weapons database (November 2026)"),
+          ("https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/armas", "Vandal (Spanish): GTA 6 weapons (Nov 27, 2026)"),
+          ("https://beebom.com/gta-6-weapons/amp/", "Beebom: GTA 6 weapons list (updated Nov 16, 2026, pre-launch)")],
+ reviewed=("2026-12-23", "Reviewed December 23, 2026"),
  related=["questions/lose-wanted-level.html", "questions/cheats.html", "money/make-money.html"]),
 
 dict(es="preguntas/cooperativo.html", en="questions/co-op.html",

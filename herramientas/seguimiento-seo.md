@@ -26,12 +26,13 @@ Datos de Search Console: últimos 7 días salvo que se diga otra cosa. Posición
 | 2026-12-16 | problemas/edicion-fisica-sin-disco.html (+ en/issues/physical-edition-no-disc.html) | edición física gta 6 sin disco | — | — | — | Ampliada para AdSense (de ~110 a ~400 palabras): respuesta con la consulta exacta, qué hay en la caja, caducidad del código en Japón (Digital Trends, sin confirmar fuera de Japón), copias sin código y pasos (LevelUp), enlaces internos; título y descripción nuevos (h1 igual). 2 WebFetch | |
 | 2026-12-19 | preguntas/repetir-misiones.html (+ en/questions/replay-missions.html) | se pueden repetir misiones gta 6 | — | — | — | Ampliada para AdSense (de ~140 a ~450 palabras): respuesta con la consulta exacta y fecha, tabla qué se repite y qué no (atracos y carreras sí, VGC), «Reintentar» dentro de la misión (PlayNews), pasos con 15 ranuras y aviso de que el autoguardado pisa, por qué no (opinión de VGC), enlaces internos; título y descripción nuevos (h1 igual; índice actualizado). 2 WebFetch | |
 | 2026-12-22 | preguntas/trofeos-logros.html (+ en/questions/trophies-achievements.html) | cuántos trofeos y logros tiene gta 6 | — | — | — | Ampliada para AdSense: respuesta con la consulta exacta y fecha, cómo se consigue el Platino («A Long Road», 100 %), trofeos concretos y perdible (GGRecon, Positive Mental Attitude «Sin confirmar»), sin trofeos online/DLC, aviso de que la copia de GTABase del 22/12 aparecía «TBA»; descripción nueva (h1 igual; índice actualizado). 2 WebFetch, 1 búsqueda | |
+| 2026-12-23 | preguntas/armas.html (+ en/questions/weapons.html) | armas gta 6 | — | — | — | Ampliada para AdSense (de ~190 a ~600 palabras): respuesta con la consulta exacta y fecha, tabla de armas por categoría con nombres (Beebom, pre-lanzamiento, marcado), cómo se compran y límite 2 cortas + 2 largas, mods no compartidos entre Jason y Lucía (Vandal 27/11), dónde se guardan; título y descripción nuevos (h1 igual; índice actualizado). 2 WebFetch, 1 búsqueda | |
 
 ## Cola (PROVISIONAL a 16/12/2026, sin datos de Search Console)
 
 La revisión del 16/12 no pudo leer Search Console (el navegador integrado no estuvo disponible). Esta cola sale de las consultas con más impresiones del 04/12 y de las páginas con más búsquedas previsibles que la tarea diaria aún no ha tocado. La próxima revisión con Search Console la rehace con datos. Respeta la regla de 14 días: las marcadas «desde el …» no se tocan antes de esa fecha.
 
-**Prioridad hasta la nueva revisión de AdSense (rechazo por «contenido de poco valor», 13/12):** antes que la lista de abajo, ampliar con fuentes nuevas y útiles las páginas de menos de 250 palabras dentro del `<article>` (sin contar fuentes ni relacionados), en es y en: `preguntas/armas`, `dinero/codigos-cajas-fuertes`, `preguntas/cambiar-jason-lucia`. Objetivo: más de 400 palabras con datos (tablas, pasos, fechas), sin relleno.
+**Prioridad hasta la nueva revisión de AdSense (rechazo por «contenido de poco valor», 13/12):** antes que la lista de abajo, ampliar con fuentes nuevas y útiles las páginas de menos de 250 palabras dentro del `<article>` (sin contar fuentes ni relacionados), en es y en: `dinero/codigos-cajas-fuertes`, `preguntas/cambiar-jason-lucia`. Objetivo: más de 400 palabras con datos (tablas, pasos, fechas), sin relleno.
 
 2. mapa gta 6 → lugares/mapa-leonida.html
 3. cómo ganar dinero rápido en gta 6 → dinero/ganar-dinero.html
@@ -40,7 +41,6 @@ La revisión del 16/12 no pudo leer Search Console (el navegador integrado no es
 6. coche más rápido gta 6 → dinero/coche-mas-rapido.html
 7. misiones gta 6 → preguntas/misiones-capitulo-1.html
 8. emisoras de radio gta 6 → lugares/emisoras-radio.html
-9. armas gta 6 → preguntas/armas.html
 10. gta 6 no carga → problemas/no-carga-errores.html
 11. se puede jugar gta 6 sin internet → preguntas/jugar-sin-internet.html (desde el 18/12)
 13. el gta 6 se puede jugar en play 4 → problemas/xbox-one-ps4.html (desde el 18/12)
