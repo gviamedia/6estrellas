@@ -1443,23 +1443,53 @@ ARTICULOS.append(dict(es="preguntas/arreglos-casa-jason.html", en="questions/fix
  related=["questions/chapter-1-missions.html", "questions/mandy.html", "questions/endings-choices.html"]))
 
 ARTICULOS.append(dict(es="dinero/codigos-cajas-fuertes.html", en="money/safe-codes.html",
- title="GTA 6 Safe Codes: Why Online Lists Don't Work",
- h1="GTA 6 safe codes: why online lists don't work",
- desc="GTA 6 safe codes are randomized: they change every playthrough and every robbery. How to find yours, including at Brooks Boatworks and Kingpin Bowling.",
- chip=ONE,
- answer="No list will work: according to GameSpot, GTA 6 safe codes are randomized, changing every playthrough and even if you rob the same store twice. The code is on a guard or somewhere nearby, and smaller safes can be picked.",
- body="""<h2>How to find the code</h2>
+ title="GTA 6 Safe Codes: Which Are Fixed and Which Are Random",
+ h1="GTA 6 safe codes: which are fixed and which are random",
+ desc="GTA 6 safe codes in stores are randomized, but some locations (Brooks Boatworks, Kingpin Bowling) have fixed ones. The list and how to find the rest.",
+ chip=("warn", "Unconfirmed"),
+ answer="GTA 6 safe codes in stores, jewelers and banks are randomized and change every robbery, so no list works. Some specific locations do have fixed codes, such as Brooks Boatworks (6823) or Kingpin Bowling (0300), according to Vandal (Dec 18, 2026; not confirmed by another source).",
+ body="""<h2>Random or fixed: the rule</h2>
 <ul>
-<li>Some safes need a code. According to GameSpot, a guard usually carries it or it's written down nearby; Focus mode (click both sticks) helps you spot it.</li>
-<li>If you can't find it, smaller safes can be picked and lockboxes snapped open.</li>
-<li>Most safes can be forced open, but that usually trips the alarm.</li>
+<li><strong>Random:</strong> safes in stores, jewelers, pawn shops and banks. According to GameSpot and PlayNews, the code changes every playthrough and even if you rob the same store twice.</li>
+<li><strong>Fixed:</strong> according to Vandal (guide dated Dec 18, 2026 and still marked "under construction"), safes and keypads at illegal operations and some specific locations always use the same code.</li>
+<li><strong>No code:</strong> small safes can be forced without explosives and usually hold little cash.</li>
 </ul>
-<h2>What about Brooks Boatworks or Kingpin Bowling?</h2>
-<p>They're among the most searched safe codes right now. GameSpot doesn't mention any exceptions to codes being randomized, so a code you find online probably won't match your game: search the location itself.</p>
+<h2>Fixed codes listed by Vandal</h2>
+<p>These come from a single source: try them, and if they don't work in your game use the methods below. We left out story-related codes to avoid spoilers.</p>
+<table><thead><tr><th>Location</th><th>Code</th></tr></thead><tbody>
+<tr><td>Sunrise trailer park</td><td>6769</td></tr>
+<tr><td>Kingpin Bowling</td><td>0300</td></tr>
+<tr><td>La Cáscara motel</td><td>6969</td></tr>
+<tr><td>Brooks Boatworks</td><td>6823</td></tr>
+<tr><td>Farm Fix meth lab</td><td>2121</td></tr>
+<tr><td>Chatfield Storage & Logistics</td><td>5800</td></tr>
+<tr><td>Leonida Carrier warehouse</td><td>9256</td></tr>
+<tr><td>Carter Mining boat shed</td><td>9525</td></tr>
+<tr><td>Nova Auto scrapyard</td><td>7777</td></tr>
+<tr><td>Palmer Fishing warehouse</td><td>1886</td></tr>
+<tr><td>Ambrosia junkies' safe</td><td>4242</td></tr>
+<tr><td>Janjak Workshop safe</td><td>4444</td></tr>
+<tr><td>Saber Shipping depot</td><td>8046</td></tr>
+<tr><td>Saber Shipping facilities</td><td>1122</td></tr>
+</tbody></table>
+<h2>How to find a random code</h2>
+<ul>
+<li>Search neutralized guards and look for sticky notes near the safe or in the office, or office computer screens in back rooms (PlayNews).</li>
+<li>Threaten an employee: according to Vandal, the game offers an option to ask for the code during the robbery.</li>
+<li>According to GameSpot, Focus mode (click both sticks) helps spot what you can interact with. Once you have the code, Vandal says the game remembers it and shows it in the bottom-right corner.</li>
+</ul>
+<h2>If you can't find it</h2>
+<ul>
+<li>Small safes can be picked; lockboxes open with the Snap Gun, which arrives as you progress through the story (PlayNews).</li>
+<li>Almost any safe can be blown open with explosives, but it's loud and usually trips the alarm.</li>
+<li>At banks, neutralize cameras and guards first. The vault only opens briefly when an armored-truck driver gets out (PlayNews).</li>
+</ul>
 <h2>Before you open the safe</h2>
-<p>Handle the crowd, disable the alarm and destroy the camera footage first. Every step is in <a href="make-money.html">how to rob a store without tripping the alarm</a>.</p>
+<p>Handle the crowd, disable the alarm and destroy the camera footage first. Every step is in <a href="make-money.html">how to rob a store without tripping the alarm</a>. To keep what you take, see <a href="buckme-bank.html">how the bank and savings work</a>.</p>
 <p>Safe codes aren't cheats: <a href="../questions/cheats.html">GTA 6 cheats</a> are entered on the phone and only work after the story.</p>""",
- sources=[("https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/", "GameSpot: GTA 6 safe codes and robberies guide (Nov 18, 2026)")],
+ sources=[("https://www.gamespot.com/articles/gta-6-safe-codes-and-robberies-guide/", "GameSpot: GTA 6 safe codes and robberies guide (Nov 18, 2026)"),
+          ("https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/cajas-fuertes-y-codigos", "Vandal: GTA 6 safe codes and keypads (Dec 18, 2026, in Spanish)"),
+          ("https://www.playnews.gg/es/guias/codigos-de-cajas-fuertes-en-gta-6-donde-encontrarlos-y-que-hacer-sin-ellos", "PlayNews: GTA 6 safe codes (Nov 18, 2026, in Spanish)")],
  related=["money/make-money.html", "questions/cheats.html", "money/buckme-bank.html"]))
 
 # Títulos alineados con lo que se busca
