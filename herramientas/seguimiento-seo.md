@@ -6,17 +6,17 @@ Datos de Search Console: últimos 7 días salvo que se diga otra cosa. Posición
 
 | Fecha | Página | Consulta principal | Impr. | Clics | Pos. antes | Qué se hizo | Pos. a los 14 días |
 |---|---|---|---|---|---|---|---|
-| 2026-12-04 | preguntas/jugar-sin-internet.html (+ en/questions/play-offline.html) | se puede jugar gta 6 sin internet | 232 (3 meses) | 1 (3 meses) | 9,0 | Pasos PS5 y Xbox con fuentes oficiales, licencia y comprobación a la hora (sin confirmar), qué no funciona sin conexión, título y descripción nuevos | |
-| 2026-12-04 | novedades/gta-6-online.html | gta 6 tiene online | 85 (3 meses) | 0 | 9,7 | Estado a 3/12 y título con la fecha | |
-| 2026-12-04 | problemas/xbox-one-ps4.html | el gta 6 se puede jugar en play 4 | 46 (3 meses) | 0 | 10,6 | Solo título y h1 | |
-| 2026-12-04 | dinero/coches-garajes.html | como quedarte un coche en gta 6 | 66 (3 meses) | 0 | 8,5 | Solo título y h1 | |
-| 2026-12-05 | preguntas/idioma-espanol.html (+ en/questions/languages.html) | gta 6 está en español | — | — | — | Respuesta con la consulta exacta, apartado qué está en español y qué no, nota sobre voces no oficiales (según Vandal), enlaces internos, título, h1 y descripción nuevos | |
-| 2026-12-05 | preguntas/comprar-casas.html (+ en/questions/buy-houses.html) | se pueden comprar casas en gta 6 | — | — | — | Respuesta con la consulta exacta, apartado «En resumen» (casas, garajes, negocios sin confirmar, GTA+), enlaces internos a GTA+ y banco, título y descripción nuevos. No se pudieron leer páginas de la competencia (sin WebFetch en la nube): sin hechos nuevos | |
-| 2026-12-06 | en/pc-online/price-editions.html (+ novedades/precio-ediciones.html sin cambios) | how much is gta 6 | — | — | — | Respuesta con la consulta exacta en la primera frase (EE. UU. y España), tabla de precios por edición, aviso de que no hay edición PC y de que no se verificaron otros países, enlaces internos (PC, offline, GTA+), fecha de revisión 06/12. Sin WebFetch en la nube: sin hechos nuevos | |
-| 2026-12-08 | novedades/gta-plus.html (+ en/pc-online/gta-plus.html) | gta plus gta 6 | — | — | — | Consulta exacta en la primera frase, apartado «qué sabemos y qué no» (precio sin verificar, lista según Vandal), cómo evitar la renovación, enlaces internos, título y descripción nuevos. Sin WebFetch en la nube (subagente denegado): sin hechos nuevos | |
-| 2026-12-08 | preguntas/cooperativo.html (+ en/questions/co-op.html) | gta 6 2 jugadores cooperativo | — | — | — | Consulta exacta en la primera frase, apartado «cooperativo, pantalla dividida y online» (3 cosas distintas), rumor de que.es (18/10) marcado «Sin confirmar», enlace interno a GTA+, título y descripción nuevos (h1 igual). Sin WebFetch en la nube: solo titulares de búsqueda, sin hechos nuevos | |
-| 2026-12-09 | dinero/banco-y-ahorros.html (+ en/money/buckme-bank.html) | do you lose buckme money when you die | — | — | — | Respuesta con la consulta exacta (BuckMe y ahorros a salvo, efectivo no), resumen qué se pierde/qué no, cómo no perder dinero (cajero, bolsas de botín, límites; GTABase, sin confirmar), enlaces internos; en inglés título y descripción nuevos (h1 igual). Solo un WebFetch (GTABase) | |
-| 2026-12-11 | preguntas/perder-a-la-policia.html (+ en/questions/lose-wanted-level.html) | cómo bajar el perfil criminal | — | — | — | Respuesta con la consulta exacta, apartado «Cómo bajar el perfil criminal» (sigilo, no matar, animales; GTABase), nombres de niveles discrepantes con PC Gamer marcados «Sin confirmar», título y descripción nuevos (h1 igual) | |
+| 2026-12-04 | preguntas/jugar-sin-internet.html (+ en/questions/play-offline.html) | se puede jugar gta 6 sin internet | 232 (3 meses) | 1 (3 meses) | 9,0 | Pasos PS5 y Xbox con fuentes oficiales, licencia y comprobación a la hora (sin confirmar), qué no funciona sin conexión, título y descripción nuevos || sin impresiones (07-20/12) |
+| 2026-12-04 | novedades/gta-6-online.html | gta 6 tiene online | 85 (3 meses) | 0 | 9,7 | Estado a 3/12 y título con la fecha || ~66 (empeora) (07-20/12) |
+| 2026-12-04 | problemas/xbox-one-ps4.html | el gta 6 se puede jugar en play 4 | 46 (3 meses) | 0 | 10,6 | Solo título y h1 || ~11 «play 4», ~60 «ps4» (1-4 impr.) (07-20/12) |
+| 2026-12-04 | dinero/coches-garajes.html | como quedarte un coche en gta 6 | 66 (3 meses) | 0 | 8,5 | Solo título y h1 || 8,5 (igual) (07-20/12) |
+| 2026-12-05 | preguntas/idioma-espanol.html (+ en/questions/languages.html) | gta 6 está en español | — | — | — | Respuesta con la consulta exacta, apartado qué está en español y qué no, nota sobre voces no oficiales (según Vandal), enlaces internos, título, h1 y descripción nuevos || ~10 (igual) (07-20/12) |
+| 2026-12-05 | preguntas/comprar-casas.html (+ en/questions/buy-houses.html) | se pueden comprar casas en gta 6 | — | — | — | Respuesta con la consulta exacta, apartado «En resumen» (casas, garajes, negocios sin confirmar, GTA+), enlaces internos a GTA+ y banco, título y descripción nuevos. No se pudieron leer páginas de la competencia (sin WebFetch en la nube): sin hechos nuevos || ~48 (empeora) (07-20/12) |
+| 2026-12-06 | en/pc-online/price-editions.html (+ novedades/precio-ediciones.html sin cambios) | how much is gta 6 | — | — | — | Respuesta con la consulta exacta en la primera frase (EE. UU. y España), tabla de precios por edición, aviso de que no hay edición PC y de que no se verificaron otros países, enlaces internos (PC, offline, GTA+), fecha de revisión 06/12. Sin WebFetch en la nube: sin hechos nuevos || ~70 (empeora) (07-20/12) |
+| 2026-12-08 | novedades/gta-plus.html (+ en/pc-online/gta-plus.html) | gta plus gta 6 | — | — | — | Consulta exacta en la primera frase, apartado «qué sabemos y qué no» (precio sin verificar, lista según Vandal), cómo evitar la renovación, enlaces internos, título y descripción nuevos. Sin WebFetch en la nube (subagente denegado): sin hechos nuevos || ~47 (empeora) (07-20/12) |
+| 2026-12-08 | preguntas/cooperativo.html (+ en/questions/co-op.html) | gta 6 2 jugadores cooperativo | — | — | — | Consulta exacta en la primera frase, apartado «cooperativo, pantalla dividida y online» (3 cosas distintas), rumor de que.es (18/10) marcado «Sin confirmar», enlace interno a GTA+, título y descripción nuevos (h1 igual). Sin WebFetch en la nube: solo titulares de búsqueda, sin hechos nuevos || sin impresiones (07-20/12) |
+| 2026-12-09 | dinero/banco-y-ahorros.html (+ en/money/buckme-bank.html) | do you lose buckme money when you die | — | — | — | Respuesta con la consulta exacta (BuckMe y ahorros a salvo, efectivo no), resumen qué se pierde/qué no, cómo no perder dinero (cajero, bolsas de botín, límites; GTABase, sin confirmar), enlaces internos; en inglés título y descripción nuevos (h1 igual). Solo un WebFetch (GTABase) || 5,4-9 (900 impr. de la página) (07-20/12) |
+| 2026-12-11 | preguntas/perder-a-la-policia.html (+ en/questions/lose-wanted-level.html) | cómo bajar el perfil criminal | — | — | — | Respuesta con la consulta exacta, apartado «Cómo bajar el perfil criminal» (sigilo, no matar, animales; GTABase), nombres de niveles discrepantes con PC Gamer marcados «Sin confirmar», título y descripción nuevos (h1 igual) || sin datos de la consulta; «appearance known» 8,9 (07-20/12) |
 | 2026-12-12 | novedades/mods.html (+ en/pc-online/mods.html) | mods gta 6 | — | — | — | Consulta exacta en la primera frase con fecha (sin herramientas oficiales ni PC), apartados nuevos: otras prohibiciones (Power Up Gaming, 28/09), mods en consola (filtración GamingBible marcada «Sin confirmar»), aclaración de que los «mods de GTA 6» online son mods de GTA 5; título y descripción nuevos (h1 igual); 2 WebFetch | |
 | 2026-12-14 | preguntas/finales-decisiones.html (+ en/questions/endings-choices.html) | cuántos finales tiene gta 6 | — | — | — | Respuesta con la consulta exacta y fecha, apartado «¿Cuántos hay?» con cifras discrepantes (Kotaku 2; SVG 6+; Vida Extra ~8-14, marcadas «Sin confirmar»), qué decide el final (según SVG y Vida Extra), enlaces internos a ahorros, perfil criminal, repetir misiones y guardar; h1, título y descripción nuevos (índices actualizados); 2 WebFetch | |
 | 2026-12-16 | preguntas/notas-analisis.html (+ en/questions/review-scores.html) | nota gta 6 metacritic | — | — | — | Ampliada para AdSense: tabla Metacritic/OpenCritic, The Game Awards 2026 (8 premios), crítica frente a jugadores | |
@@ -29,22 +29,23 @@ Datos de Search Console: últimos 7 días salvo que se diga otra cosa. Posición
 | 2026-12-23 | preguntas/armas.html (+ en/questions/weapons.html) | armas gta 6 | — | — | — | Ampliada para AdSense (de ~190 a ~600 palabras): respuesta con la consulta exacta y fecha, tabla de armas por categoría con nombres (Beebom, pre-lanzamiento, marcado), cómo se compran y límite 2 cortas + 2 largas, mods no compartidos entre Jason y Lucía (Vandal 27/11), dónde se guardan; título y descripción nuevos (h1 igual; índice actualizado). 2 WebFetch, 1 búsqueda | |
 | 2026-12-25 | dinero/codigos-cajas-fuertes.html (+ en/money/safe-codes.html) | códigos cajas fuertes gta 6 | — | — | — | Ampliada para AdSense: respuesta que distingue aleatorios (tiendas, bancos; GameSpot, PlayNews) y fijos (Vandal 18/12, «Sin confirmar», sin los de historia), tabla de 14 códigos fijos (corrige el «no hay excepciones» anterior sobre Brooks Boatworks y Kingpin), cómo hallar el aleatorio, qué hacer sin él, enlace a banco; h1, título y descripción nuevos (índices actualizados). 2 WebFetch, 1 búsqueda | |
 
-## Cola (PROVISIONAL a 16/12/2026, sin datos de Search Console)
+## Cola (25/12/2026, con la exportación de Search Console del 07/12 al 20/12)
 
-La revisión del 16/12 no pudo leer Search Console (el navegador integrado no estuvo disponible). Esta cola sale de las consultas con más impresiones del 04/12 y de las páginas con más búsquedas previsibles que la tarea diaria aún no ha tocado. La próxima revisión con Search Console la rehace con datos. Respeta la regla de 14 días: las marcadas «desde el …» no se tocan antes de esa fecha.
+Datos: exportación de Martín (14 días hasta el 20/12; solo consultas sin agrupar por página, así que la página es la que responde la consulta) y totales de la API (16-22/12: 10 clics, 555 impresiones, CTR 1,8 %, pos. 13,1; semana anterior: 5 clics, 839 impresiones, pos. 11,2). **Ojo:** las páginas de noticias han caído mucho (online ~66, precio ~70, GTA+ ~47, «sin internet» ya no sale); lo que aguanta son respuestas concretas (BuckMe, coche robado, perfil criminal). Prioriza eso. Regla de 14 días: las marcadas «desde el …» esperan.
 
-**Prioridad hasta la nueva revisión de AdSense (rechazo por «contenido de poco valor», 13/12):** antes que la lista de abajo, ampliar con fuentes nuevas y útiles las páginas de menos de 250 palabras dentro del `<article>` (sin contar fuentes ni relacionados), en es y en: `dinero/codigos-cajas-fuertes`, `preguntas/cambiar-jason-lucia`. Objetivo: más de 400 palabras con datos (tablas, pasos, fechas), sin relleno.
+1. si mueres en gta 6 pierdes el dinero / do i lose buckme money if i die → dinero/banco-y-ahorros.html (pos. 5-9, ~900 impr., CTR 0,4 %: título y descripción con la pregunta exacta en es y en)
+2. how to get rid of appearance known gta 6 → preguntas/perder-a-la-policia.html (pos. 8,9, 19 impr., 0 clics; desde el 30/12 por la corrección del 16/12; explicar «appearance known» en la versión inglesa)
+3. gta 6 en español → preguntas/idioma-espanol.html (pos. ~10)
+4. how many chapters gta 6 → preguntas/misiones-capitulo-1.html (pos. 9 en la consulta, la página inglesa en 31)
+5. coche más rápido gta 6 → dinero/coche-mas-rapido.html (la inglesa en pos. 8)
+6. cuánto dura gta 6 → preguntas/cuanto-dura.html (la inglesa en pos. 15)
+7. cambiar entre jason y lucia → preguntas/cambiar-jason-lucia.html (pos. 8,3; también está en la lista de AdSense)
+8. voice actors gta 6 (jason, kenton, raul bautista) → lugares/personajes-actores.html (consultas en pos. 2-6, página inglesa en 31)
+9. can i play gta 6 while its downloading / sin internet → preguntas/jugar-sin-internet.html (la inglesa en pos. 18,6)
+10. gta plus → novedades/gta-plus.html (cayó a ~47: revisar si la página sigue respondiendo bien)
+11. ya hay mods para gta 6 → novedades/mods.html (pos. 7,5; desde el 26/12)
+12. como quedarme un coche en gta 6 → dinero/coches-garajes.html (pos. 8,5, 22 impr.; desde el 30/12)
 
-2. mapa gta 6 → lugares/mapa-leonida.html
-3. cómo ganar dinero rápido en gta 6 → dinero/ganar-dinero.html
-4. precio gta 6 → novedades/precio-ediciones.html
-5. gta 6 pc → novedades/gta-6-pc.html
-6. coche más rápido gta 6 → dinero/coche-mas-rapido.html
-7. misiones gta 6 → preguntas/misiones-capitulo-1.html
-8. emisoras de radio gta 6 → lugares/emisoras-radio.html
-10. gta 6 no carga → problemas/no-carga-errores.html
-11. se puede jugar gta 6 sin internet → preguntas/jugar-sin-internet.html (desde el 18/12)
-13. el gta 6 se puede jugar en play 4 → problemas/xbox-one-ps4.html (desde el 18/12)
-
-### Candidatas a página nueva
-- cuántas copias ha vendido gta 6 → creada el 16/12: novedades/ventas-gta-6.html (medir en la próxima revisión).
+### Candidatas a página nueva (en pausa hasta que Martín decida si seguimos creando páginas)
+- «appearance known» (cómo quitarse el estado «apariencia conocida»): si la versión inglesa de perder-a-la-policia no lo cubre bien, candidata a página propia.
+- Medir novedades/ventas-gta-6.html (creada el 16/12) en la próxima revisión.

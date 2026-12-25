@@ -55,7 +55,7 @@ FORBES = "https://www.forbes.com/sites/erikkain/2026/11/16/gta-6-release-date-ti
 ARTICULOS = [
 # ---------------------------------------------------------------- QUESTIONS
 dict(es="preguntas/repetir-misiones.html", en="questions/replay-missions.html",
- title="Can You Replay Missions in GTA 6? No, but There's a Fix",
+ title="Can You Replay Missions in GTA 6? No, but You Can Go Back",
  h1="Can you replay missions in GTA 6?",
  desc="You can't replay story missions in GTA 6. What you can redo (heists, races) and how to go back using a manual save made beforehand.",
  chip=OK,
@@ -472,7 +472,7 @@ dict(es="preguntas/trofeos-logros.html", en="questions/trophies-achievements.htm
 <h2>Can you miss any?</h2>
 <p>According to GGRecon, most can be earned after the credits, so you don't need a perfect first run. The only hinted missable is the Chapter 1 meditation, so keep a separate save before it (<a href="how-to-save.html">how to save</a>). GGRecon also says there are no online or DLC trophies. To redo challenges, see <a href="replay-missions.html">how to replay missions</a>.</p>
 <h2>What isn't confirmed</h2>
-<p>Notebookcheck and Insider Gaming reported the 55 figure as a data leak, and GTABase itself marks the exact steps for several achievements as unconfirmed. We haven't found an official list from Rockstar, so the total and names could change. On Dec 22 the copy of GTABase we could read still showed the table as “to be announced,” so we couldn't re-check the figures there; that's why we say “according to” rather than treating them as official. GGRecon itself cites secondary sources (Push Square via Exophase, and GTABase), not Rockstar.</p>
+<p>Notebookcheck and Insider Gaming reported the 55 figure as a data leak, and GTABase itself marks the exact steps for several achievements as unconfirmed. We haven't found an official list from Rockstar, so the total and names could change. That's why we give the figure as “according to” those sites rather than as official. GGRecon itself cites secondary sources (Push Square via Exophase, and GTABase), not Rockstar.</p>
 <h2>Cheats and trophies</h2>
 <p>Using cheats disables trophies and achievements. See <a href="cheats.html">how GTA 6 cheats unlock</a>.</p>""",
  sources=[("https://www.ggrecon.com/articles/gta-6-trophies-achievements-list-platinum/", "GGRecon: trophy list and Platinum (Nov 19, 2026, modified Nov 30)"),
@@ -486,10 +486,10 @@ dict(es="preguntas/armas.html", en="questions/weapons.html",
  h1="What weapons are in GTA 6?",
  desc="GTA 6 weapons list by category: pistols, shotguns, rifles and more. How many there are, how you get them, how many you can carry and where they're kept.",
  chip=ONE,
- answer="GTA 6 weapons list: GTABase counts 205 confirmed weapons plus 24 equipment items and 5 ammo types, with more still to be found (as of December 23, 2026). You buy them in shops, carry two short and two long guns, and bought weapons aren't lost: they're kept in the gunsmith's Arsenal or your personal vehicle's trunk.",
+ answer="According to GTABase, GTA 6 has 205 confirmed weapons plus 24 equipment items and 5 ammo types, with more still to be found (as of December 23, 2026). You buy them in shops, carry two short and two long guns, and bought weapons aren't lost: they're kept in the gunsmith's Arsenal or your personal vehicle's trunk.",
  body="""<h2>Weapons list by category</h2>
 <p>GTABase groups weapons into assault rifles, pistols, shotguns, SMGs, melee, sniper rifles, tactical rifles, light machine guns, launchers and throwables. Ammo types listed: heavy, shotgun, pistol, spear and rockets.</p>
-<p>Specific names come from Beebom, in a list updated on November 16, <strong>before launch</strong>, where many details are “expected” rather than confirmed. Treat them as a guide, not a closed list:</p>
+<p><span class="chip warn">Unconfirmed</span> Specific names come from Beebom, in a list updated on November 16, <strong>before launch</strong>, where many details are “expected” rather than confirmed. Treat them as a guide, not a closed list:</p>
 <table>
 <thead><tr><th>Category</th><th>Examples (per Beebom)</th></tr></thead>
 <tbody>
