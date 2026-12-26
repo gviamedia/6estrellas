@@ -602,12 +602,12 @@ dict(es="dinero/ganar-dinero.html", en="money/make-money.html",
  related=["money/buckme-bank.html", "money/keep-cars-garages.html", "questions/lose-wanted-level.html"]),
 
 dict(es="dinero/banco-y-ahorros.html", en="money/buckme-bank.html",
- reviewed=("2026-12-09", "Reviewed December 9, 2026"),
- title="Do You Lose BuckMe Money When You Die in GTA 6?",
+ reviewed=("2026-12-26", "Reviewed December 26, 2026"),
+ title="Do You Lose Money When You Die in GTA 6? BuckMe Explained",
  h1="Do you lose money when you die in GTA 6?",
- desc="You lose pocket cash when you die or get busted in GTA 6, but not what's in BuckMe checking or Family Savings. How to keep your money safe.",
+ desc="Do you lose money when you die in GTA 6? Pocket cash, yes; BuckMe checking and Family Savings, no. What else you lose and how to protect your money.",
  chip=ONE,
- answer="No, you don't lose BuckMe money when you die in GTA 6. You lose the cash in your pockets if you're Wasted or Busted, but not what's in BuckMe checking or Family Savings. Be careful: money put into Family Savings can never come back out.",
+ answer="Do you lose money when you die in GTA 6? Only what you're carrying: you lose the cash in your pockets if you're Wasted or Busted, but not what's in BuckMe checking or Family Savings. Be careful: money put into Family Savings can never come back out.",
  body="""<h2>Pocket cash</h2>
 <p>Jason and Lucia can each carry up to $20,000 in cash. Most businesses take it for purchases up to $1,000. If you're Wasted or Busted, you lose all of it.</p>
 <h2>BuckMe checking account</h2>
@@ -620,6 +620,9 @@ dict(es="dinero/banco-y-ahorros.html", en="money/buckme-bank.html",
 <li><strong>BuckMe checking:</strong> safe.</li>
 <li><strong>Family Savings:</strong> safe, but it can't be withdrawn.</li>
 </ul>
+<h2>What else you lose when you die</h2>
+<p>According to Dot Esports (checked December 26, 2026), you also lose weapons and vehicles you don't own (ones picked up from enemies or stolen) and stash bags if you die carrying them in a vehicle. You keep owned weapons and vehicles (re-equip from your trunk or an Ammu-Nation locker), money in the bank or a safehouse, your Criminal Profile and your relationship with Lucia. The same guide mentions a possible small BuckMe fee on respawn but gives no amount: <span class="chip warn">Unconfirmed</span>.</p>
+<p>A pre-launch report (Vandal, September 27, 2026, based on a content creator who watched a studio demo) said that getting busted costs only "part" of your money, with no percentage. We keep to GamesRadar and GTABase: all pocket cash is lost. If you've seen different, tell us.</p>
 <h2>How to keep your money safe</h2>
 <ul>
 <li>Deposit cash at an ATM after every job, before you drive off; your phone's ATM Finder shows the nearest one.</li>
@@ -632,7 +635,9 @@ dict(es="dinero/banco-y-ahorros.html", en="money/buckme-bank.html",
 <h2>BuckMe interest: fixed on November 30</h2>
 <p>Rockstar's official notes for the November 30 update fix an issue that blocked interest payments on BuckMe balances. If you weren't getting interest, install the update. More in <a href="../pc-online/patch-notes-updates.html">GTA 6 patch notes</a>.</p>
 <p>The account basics come from GamesRadar's guide; the safety tips and limits come from GTABase.</p>""",
- sources=[("https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/", "GamesRadar: How to manage money in GTA 6 and use BuckMe bank"),
+ sources=[("https://dotesports.com/gta/guides/what-happens-when-you-die-in-gta-6", "Dot Esports: What happens when you die in GTA 6"),
+          ("https://vandal.elespanol.com/noticia/2026270007/asi-te-penalizara-gta-6-si-te-arrestan-o-mueres-en-combate-adios-a-tus-armas-y-a-una-buena-suma-de-dinero/", "Vandal: death and arrest penalties (Sept. 27, 2026, in Spanish)"),
+          ("https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/", "GamesRadar: How to manage money in GTA 6 and use BuckMe bank"),
           ("https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6", "GTABase: How to keep your money safe in GTA 6"),
           ("https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s", "Rockstar Support: Title Update 930.087.001 notes (BuckMe interest)")],
  related=["money/make-money.html", "money/keep-cars-garages.html", "questions/how-to-save.html"]),
