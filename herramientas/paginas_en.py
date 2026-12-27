@@ -294,25 +294,34 @@ dict(es="preguntas/finales-decisiones.html", en="questions/endings-choices.html"
  related=["questions/how-to-save.html", "questions/how-long-to-beat.html", "leonida/characters.html"]),
 
 dict(es="preguntas/idioma-espanol.html", en="questions/languages.html",
- reviewed=("2026-12-05", "Reviewed December 5, 2026"),
+ reviewed=("2026-12-27", "Reviewed December 27, 2026"),
  title="Is GTA 6 in Spanish? Text yes, voices English only",
  h1="Is GTA 6 in Spanish?",
  desc="Is GTA 6 in Spanish? Yes for text and subtitles (Spain and Mexico), but voices are English only, with no dub. What the PlayStation and Xbox listings show.",
  chip=OK,
  answer="Yes for text and subtitles (Spanish for Spain and for Mexico), but not for voices: there is no Spanish dub and the characters speak English.",
- body="""<p>GTA 6 sticks with series tradition: no dubbed versions. The PlayStation Store lists the voice language as English only.</p>
+ body="""<p>If you searched "GTA 6 in Spanish": you can play the whole game reading Spanish (Spain or Mexico), but not hear it in Spanish. GTA 6 sticks with series tradition: no dubbed versions. The PlayStation Store lists the voice language as English only.</p>
 <h2>What is in Spanish and what isn't</h2>
 <ul>
 <li><strong>Text and subtitles:</strong> yes, in Spanish (Spain) and Spanish (Mexico). The PlayStation Store lists 12 screen languages, including both; the Xbox Store says 13 languages are supported, without naming them.</li>
 <li><strong>Character voices:</strong> no, English only. There is no Spanish or Latin American dub.</li>
 </ul>
 <p>Spanish outlet Vandal, reading the store listing back in June, reported the same: English audio only, with Spanish text for Spain and Mexico. Rockstar hasn't announced a dub since; we'll update this page if it does.</p>
+<h2>How to set GTA 6 to Spanish</h2>
+<ol>
+<li>Change the console language (PS5: Settings &gt; System &gt; Language; Xbox: Settings &gt; System &gt; Language &amp; location) to "Español" or "Español (México)".</li>
+<li>Launch the game: menus and subtitles should appear in that language. If not, check the language and subtitle options in the game's settings.</li>
+<li>Turn subtitles on if you don't see them: voices stay in English.</li>
+</ol>
+<h2>Why is there no dub?</h2>
+<p>According to Rockstar audio lead Alastair MacGregor, the lack of a dub comes down to "time and resources": GTA 6 has around 700,000 lines of dialogue, about 500 hours of linear dialogue (reported by Vida Extra on December 9, 2026, citing Jeuxvideo.com; <span class="chip warn">Unconfirmed</span> at the original source). That article mentions no plan for a dub, only better subtitles.</p>
 <h2>What if I want to hear it in Spanish?</h2>
 <p>You can't today. The only thing around is unofficial: according to Vandal, two dubbing actors voiced Jason and Lucia in a fan video, which isn't part of the game.</p>
 <h2>Tip</h2>
 <p>If it's hard to follow dialogue while driving, increase the subtitle size in the game's display or accessibility settings.</p>
 <p>Language is the same on every edition. See <a href="../pc-online/price-editions.html">price and editions</a> and whether <a href="play-offline.html">you can play offline</a>.</p>""",
- sources=[("https://store.playstation.com/es-es/product/EP1004-PPSA01547_00-GTAVISTANDARD001/", "PlayStation Store listing for GTA VI (Spain)"),
+ sources=[("https://www.vidaextra.com/accion/gta-vi-reabre-debate-doblaje-rockstar-tiene-algo-que-decir-no-falta-ganas-cerca-500-horas-dialogos", "Vida Extra (Spanish): Rockstar and the dubbing debate (Dec 9, 2026)"),
+          ("https://store.playstation.com/es-es/product/EP1004-PPSA01547_00-GTAVISTANDARD001/", "PlayStation Store listing for GTA VI (Spain)"),
           ("https://www.xbox.com/es-es/games/store/grand-theft-auto-vi/9p3h4968grsm", "Xbox Store listing for GTA VI (Spain)"),
           ("https://vandal.elespanol.com/noticia/1350791241/sin-doblaje-espanol-gta-6-confirma-que-mantiene-la-tradicion-y-solo-llegara-con-voces-en-ingles/", "Vandal (Spanish): GTA 6 keeps English-only voices (June 29, 2026)"),
           ("https://vandal.elespanol.com/noticia/2026294014/asi-sonaria-gta-6-con-voces-en-espanol-dos-actores-de-doblaje-ponen-voz-a-jason-y-lucia-en-un-video-no-oficial/", "Vandal (Spanish): unofficial Spanish voices video")],
