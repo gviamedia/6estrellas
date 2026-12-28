@@ -557,12 +557,16 @@ dict(es="preguntas/cooperativo.html", en="questions/co-op.html",
  related=["pc-online/gta-6-online.html", "questions/switch-characters.html", "questions/play-offline.html", "pc-online/gta-plus.html"]),
 
 dict(es="preguntas/misiones-capitulo-1.html", en="questions/chapter-1-missions.html",
- title="GTA 6 Chapter 1 Missions List (No Spoilers) and Missables",
- h1="What are the Chapter 1 missions in GTA 6?",
- desc="Every GTA 6 Chapter 1 mission title in order, per GTABase, with the optional missions and the two you can miss. Titles only, no story spoilers.",
+ title="How Many Chapters Does GTA 6 Have? Missions Per Chapter",
+ h1="How many chapters does GTA 6 have?",
+ desc="GTA 6 has a Prologue and five chapters. Chapter names, missions per chapter per GTABase, the full Chapter 1 list and the missions you can miss.",
+ reviewed=("2026-12-28", "Reviewed December 28, 2026"),
  chip=PART,
- answer="GTA 6's story has a Prologue and five chapters. GTABase's launch-week list puts 27 missions in Chapter 1, from “Gone Fishing” to “Discharge Time.” Two optional missions can be missed for good.",
- body="""<h2>Prologue</h2>
+ answer="How many chapters does GTA 6 have? Five, plus a Prologue. GTABase's launch-week list puts 27 missions in Chapter 1, from “Gone Fishing” to “Discharge Time.” Two optional missions can be missed for good.",
+ body="""<h2>How many chapters are there, and what are they called?</h2>
+<p>Five chapters after the Prologue. Per GTABase, the last four are “Paradise Lost” (18 missions), “Tits Ass Drug Money” (31), “Vice City, Baby” (35) and “Top of the World, Ma” (10). Chapter 1 has 27, and GamerBlurb titles it “Just Like Paradise” (one source, unconfirmed).</p>
+<p><span class="chip warn">Unconfirmed</span> Totals depend on who counts: GamerBlurb (Nov 20, 2026) adds up to 91 main missions (22, 11, 26, 25 and 7 per chapter), probably leaving out the optional tasks GTABase numbers. Rockstar has not published an official figure. Chapter 3 is the longest by mission count in both lists. For playtime, see <a href="how-long-to-beat.html">how long GTA 6 takes to beat</a>.</p>
+<h2>Prologue</h2>
 <p>A single mission, also called “Prologue.”</p>
 <h2>Chapter 1 story missions</h2>
 <p>Titles only, in GTABase's order (it skips number 24):</p>
@@ -579,7 +583,8 @@ dict(es="preguntas/misiones-capitulo-1.html", en="questions/chapter-1-missions.h
 <h2>Which ones can you miss?</h2>
 <p>GTABase flags “Get Shirley's Rum” and “Steal the Scooter” as optional and missable. Spanish outlet Vandal's guide, which also lists them, orders the chapter slightly differently, so treat the exact order as provisional. Since <a href="replay-missions.html">missions can't be replayed</a>, save first: see <a href="how-to-save.html">how to save</a>.</p>""",
  sources=[("https://www.gtabase.com/gta-6/missions/", "GTABase: GTA 6 story missions list"),
-          ("https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/historia-y-misiones", "Vandal (Spanish): GTA 6 story and missions guide (Nov 19, 2026)")],
+          ("https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/historia-y-misiones", "Vandal (Spanish): GTA 6 story and missions guide (Nov 19, 2026)"),
+          ("https://gamerblurb.com/articles/how-many-chapters-are-in-gta-6-all-5-explained", "GamerBlurb: How many chapters are in GTA 6 (Nov 20, 2026)")],
  related=["questions/replay-missions.html", "questions/how-to-save.html", "questions/how-long-to-beat.html"]),
 
 # ---------------------------------------------------------------- MONEY
