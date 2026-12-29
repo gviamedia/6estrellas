@@ -706,24 +706,46 @@ dict(es="dinero/coches-garajes.html", en="money/keep-cars-garages.html",
  related=["money/make-money.html", "money/fastest-car.html", "questions/buy-houses.html"]),
 
 dict(es="dinero/coche-mas-rapido.html", en="money/fastest-car.html",
- title="Fastest Car in GTA 6: Provisional Top Speed Ranking",
+ title="Fastest Car in GTA 6: Ranking and Where to Find Them",
  h1="What's the fastest car in GTA 6?",
- desc="GTABase hasn't finished measuring top speeds. Its provisional ranking puts the Infernus '96, Cheetah '95 and Comet '88 on top.",
- chip=ONE,
- answer="It can't be said for sure yet. GTABase, which tests cars in-game, hasn't finished its measurements; its provisional November 19 ranking puts the Pegassi Infernus '96 first, followed by the Grotti Cheetah '95 and the Pfister Comet '88.",
- body="""<h2>Provisional ranking by top speed</h2>
+ desc="The fastest cars in GTA 6 by the game's Speed rating (Thrax 8.7, Emerus 8.3, Vitello 8.2) and how to get them, plus unconfirmed mph estimates.",
+ chip=PART,
+ reviewed=("2026-12-29", "Reviewed December 29, 2026"),
+ answer="The fastest car in GTA 6, going by the game's Speed rating as guides report it (checked December 29, 2026), is the Truffade Thrax at 8.7 out of 10, followed by the Progen Emerus (8.3) and the Pegassi Vitello (8.2). The game shows no mph or km/h, so any speed in mph is an estimate, and guides don't all agree.",
+ body="""<h2>First: the game doesn't show top speed</h2>
+<p>GTA 6 gives each car a Speed rating from 0 to 10, and guides use it to rank cars. Rockstar hasn't published official top speeds. Figures in mph usually come from estimates or from GTA Online.</p>
+<h2>The podium, according to guides</h2>
 <ol>
-<li>Pegassi Infernus '96: 7.1 out of 10</li>
-<li>Grotti Cheetah '95: 6.6 out of 10</li>
-<li>Pfister Comet '88: 6.1 out of 10</li>
+<li><strong>Truffade Thrax: 8.7.</strong> No fixed parking spot published. Beebom and Tech Nerdiness tie it to Randy's stolen-car requests, and there's a spawn cheat whose code isn't known yet.</li>
+<li><strong>Progen Emerus: 8.3.</strong> The easiest of the three: one sits in a container in the Waxman Island heist, no key or tracker needed (Game Rant).</li>
+<li><strong>Pegassi Vitello: 8.2.</strong> Parked outside a pale-green mansion in Capri, but you need a cloned key to take it.</li>
 </ol>
-<p>These are scores out of 10, not mph. GTABase lists 30 cars and warns the order isn't final: it will add positions and figures as it finishes testing each car.</p>
-<h2>Another ranking from the same site</h2>
-<p>In its supercar list, sorted by overall stats, GTABase puts the Pfister Comet '88, the Obey 8F Drafter and the Annis Elegy '90 on top, and says it's testing every vehicle in-game. That list shows no date.</p>
-<h2>How to get them</h2>
-<p>GTABase still marks how to get almost every car as “coming soon,” and we haven't found a second reliable source. To hold on to a car you already have, see <a href="keep-cars-garages.html">garages and Pay 'n' Spray</a>. The Grotti Cheetah '95 is also part of the Ultimate Edition, per Rockstar (see <a href="../pc-online/price-editions.html">editions</a>).</p>""",
- sources=[("https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed", "GTABase: GTA 6 fastest cars ranked by top speed (updated Nov 19, 2026)"),
-          ("https://www.gtabase.com/gta-6/vehicles/best-vehicles/", "GTABase: GTA 6 supercars by stats"),
+<h2>Estimated mph (unconfirmed)</h2>
+<p>As of December 29, ProGameGuides publishes estimated top speeds taken from GTA 6 Bible, not official and not measured by us: Grotti Itali RSX 135 mph, Pegassi Tempesta 128, Pegassi Toros 127, Progen Emerus 126, Pegassi Zorrusso 125, Truffade Thrax 124 and Grotti Furia 122. <span class="chip warn">Unconfirmed</span> The order doesn't match the Speed rating (the Thrax is sixth), and the guide says it will replace estimates with in-game tests. To pick a car, trust the game's rating over these estimates.</p>
+<h2>Why guides disagree</h2>
+<ul>
+<li>Timesaver (Nov 21) and MeowDB (Nov 22) leave out the Thrax. Timesaver puts the Emerus first; MeowDB puts the Infernus '96 with parts first (8.6).</li>
+<li>GTABase's ranking is still a placeholder: on December 29 its page listed no speeds and said none were verified in-game.</li>
+<li>Ratings are for stock cars; garage upgrades can change them.</li>
+</ul>
+<h2>Next best, and where to find them</h2>
+<ul>
+<li>Piccia Furia (7.8): garage of a yellow house on Palladia Lane, Peacock Estates, and outside a Capri mansion (Beebom, GamingBolt).</li>
+<li>Bravado Gauntlet Hellfire (7.8): All Grade Scrapyard, southeast edge of Hamlet (Beebom).</li>
+<li>Pfister Comet S2 (7.7): given to you in a story mission (Beebom).</li>
+<li>Pegassi Tempesta (7.6): often parked outside the Eden Grove Mariana hotels in Vice Beach (GamingBolt, Beebom).</li>
+</ul>
+<h2>How to take them home</h2>
+<p>Most are locked: you need the key cloner, unlocked as you progress in the story (Beebom, Detonated). Some pricey cars carry an advanced tracker. To keep one, register it at Pay 'n' Spray; Game Rant puts the Emerus at $29,000. More in <a href="keep-cars-garages.html">garages and Pay 'n' Spray</a>. The Grotti Cheetah '95 is only in the Ultimate Edition (see <a href="../pc-online/price-editions.html">editions</a>). Also: <a href="../questions/how-long-to-beat.html">how long GTA 6 is</a> and <a href="../questions/switch-characters.html">switching between Jason and Lucia</a>.</p>""",
+ sources=[("https://progameguides.com/gta/fastest-cars-in-gta-6-vehicle-top-speed/", "ProGameGuides: fastest cars in GTA 6, estimated top speeds (Nov 18, 2026, updated Dec 3)"),
+          ("https://www.gtabase.com/vehicles/gta-6/thrax", "GTABase: Truffade Thrax in GTA 6"),
+          ("https://beebom.com/gta-6-fastest-cars/", "Beebom: the 7 fastest cars in GTA 6 (Nov 21, 2026)"),
+          ("https://www.technerdiness.com/gta/fastest-cars-gta-6/", "Tech Nerdiness: 10 fastest cars by Speed rating (Nov 22, 2026)"),
+          ("https://timesaver.gg/tools/gta-6/cars/fastest", "Timesaver: fastest GTA 6 cars by Speed rating (Nov 21, 2026)"),
+          ("https://meowdb.com/gta6/best-cars", "MeowDB: GTA 6 cars by stats (Nov 22, 2026)"),
+          ("https://gamingbolt.com/gta-6-guide-the-10-fastest-cars-and-where-to-find-them", "GamingBolt: the 10 fastest cars and where to find them (Nov 21, 2026)"),
+          ("https://gamerant.com/gta-6-nitrous-emerus-supercar-location-waxman-island-robbery/", "Game Rant: the Waxman Island heist and its Emerus (Nov 21, 2026)"),
+          ("https://detonated.com/gta-6-best-car-locations/", "Detonated: rare car locations in GTA 6 (Nov 22, 2026)"),
           (RS_ED, "Rockstar Support: GTA VI editions (Ultimate Edition contents)")],
  related=["money/keep-cars-garages.html", "money/make-money.html", "pc-online/price-editions.html"]),
 
