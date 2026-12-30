@@ -419,13 +419,21 @@ dict(es="preguntas/notas-analisis.html", en="questions/review-scores.html",
  related=["questions/how-long-to-beat.html", "questions/endings-choices.html", "issues/ps5-pro-vs-ps5-vs-xbox.html"]),
 
 dict(es="preguntas/perder-a-la-policia.html", en="questions/lose-wanted-level.html",
- reviewed=("2026-12-11", "Reviewed December 11, 2026"),
- title="How to Lower Your Criminal Profile in GTA 6 and Lose the Cops",
+ reviewed=("2026-12-30", "Reviewed December 30, 2026"),
+ title="How to Get Rid of Appearance Known in GTA 6 (and Lose Cops)",
  h1="How do you lose the cops in GTA 6?",
- desc="How to lower your criminal profile in GTA 6: stay stealthy, shoot arms and legs, avoid kills and be kind to animals. Plus how to shake the police.",
+ desc="How to remove Appearance Known in GTA 6: change accessories, visit a barber or use a mask. Plus how to lower your criminal profile and lose the cops.",
  chip=OK,
- answer="To lower your criminal profile in GTA 6, play stealthily and kill as few people as possible: per GTABase, crouch, knock enemies out instead of killing them, and avoid explosives and headshots. To lose the cops, change your clothes and your getaway car.",
- body="""<h2>What's new compared with GTA V</h2>
+ answer="To get rid of Appearance Known in GTA 6, change your accessories (cap, glasses, mask) or your hairstyle at a barber while out of police sight; changing clothes alone only clears Outfit Known, per allthings.how and GTABoom (not confirmed by Rockstar). To lower your criminal profile in GTA 6, play stealthily and kill as few people as possible: per GTABase, crouch, knock enemies out instead of killing them, and avoid explosives and headshots. To lose the cops, change your clothes and your getaway car.",
+ body="""<h2 id="appearance-known">How to get rid of Appearance Known</h2>
+<p>“Appearance known” means the police know what your character looks like. It shows on the pause map next to the area where cops are searching for you, and it is separate from “Outfit known” (your clothes) and from your vehicle. Per <a href="https://allthings.how/gta-6-heat-recognition-icons-explained/" rel="noopener" target="_blank">allthings.how</a> (updated Dec 23, 2026), you clear it by:</p>
+<ol>
+<li><strong>Changing accessories:</strong> use your loadout (L1 on PlayStation) to put on or take off a cap, glasses or a mask.</li>
+<li><strong>Changing your hairstyle</strong> at a barber; the Crosstown Cutz menu reads “Change to remove appearance heat”.</li>
+<li><strong>Wearing a mask before a crime</strong> and taking it off once you're out of sight.</li>
+</ol>
+<p>Note that swapping clothes only clears “Outfit known”, not appearance (<a href="https://www.gtaboom.com/how-to-lose-heat-in-gta-6-by-swapping-outfits-from-your-trunk-bfb7" rel="noopener" target="_blank">GTABoom</a>, Nov 19, 2026), and the vehicle needs a new car or a respray. Do it out of the police's line of sight. Even with the icons cleared, the search area stays: a new crime there can bring your Wanted Level back. <span class="chip warn">Unconfirmed</span> These are third-party guides, Rockstar hasn't published these details, and allthings.how notes that in one clothing store a mask didn't clear the icon, so results may vary. If your level won't drop, see <a href="#bug-wanted">the fixed bugs</a>.</p>
+<h2>What's new compared with GTA V</h2>
 <ul>
 <li><strong>Criminal profile:</strong> the game tracks how you behave, and that changes how police and the wider world treat you (Push Square, Kotaku).</li>
 <li><strong>Radio descriptions:</strong> officers share details about Jason and Lucia with each other over the radio, so your look matters (Kotaku).</li>
@@ -446,9 +454,11 @@ dict(es="preguntas/perder-a-la-policia.html", en="questions/lose-wanted-level.ht
 <p><span class="chip warn">Unconfirmed</span> Level names differ between sources: GTABase lists Professional, Hardened, Violent, Psycho and Irredeemable, while <a href="https://www.pcgamer.com/games/grand-theft-auto/gta-6s-criminal-profile-system-sounds-pretty-interesting-isnt-a-direct-copy-of-red-deads-honor-system/" rel="noopener" target="_blank">PC Gamer</a>, relaying another outlet's preview, lists Professional, Aggressive, Violent, Psycho and a “shattered” state that can't change. Rockstar hasn't published the list, so treat the names as indicative (reviewed December 11, 2026).</p>
 <h2>What follows from that</h2>
 <p>Getting out of sight and changing your look works better than fleeing at full speed in the same car and outfit. This page summarizes what reviews describe; we'll expand it as reliable guides cover the wanted system in more detail.</p>
-<h2>If your Wanted Level won't drop</h2>
+<h2 id="bug-wanted">If your Wanted Level won't drop</h2>
 <p>That was a bug. Per Rockstar's official notes, the November 23 update fixes not being able to lose your Wanted Level, and the November 30 update fixes Wanted levels rising, falling or applying with no witnesses. Install the latest version (see <a href="../pc-online/patch-notes-updates.html">patch notes</a>).</p>""",
- sources=[("https://www.gtabase.com/gta-6/articles/how-to-lower-criminal-profile-in-gta-6", "GTABase: how to lower your criminal profile"),
+ sources=[("https://allthings.how/gta-6-heat-recognition-icons-explained/", "allthings.how: GTA 6 heat recognition icons (Dec 23, 2026)"),
+          ("https://www.gtaboom.com/how-to-lose-heat-in-gta-6-by-swapping-outfits-from-your-trunk-bfb7", "GTABoom: lose heat by swapping outfits (Nov 19, 2026)"),
+          ("https://www.gtabase.com/gta-6/articles/how-to-lower-criminal-profile-in-gta-6", "GTABase: how to lower your criminal profile"),
           ("https://www.pcgamer.com/games/grand-theft-auto/gta-6s-criminal-profile-system-sounds-pretty-interesting-isnt-a-direct-copy-of-red-deads-honor-system/", "PC Gamer: GTA 6 criminal profile system"),
           (TK, "Kotaku: Grand Theft Auto 6 review"),
           (PSQ, "Push Square: Grand Theft Auto 6 review"),
