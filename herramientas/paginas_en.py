@@ -37,6 +37,7 @@ SECCIONES_EN = {
 
 DEC04 = ("2026-12-04", "Reviewed December 4, 2026")
 DEC16 = ("2026-12-16", "Reviewed December 16, 2026")
+DEC31 = ("2026-12-31", "Reviewed December 31, 2026")
 OK = ("ok", "Per cited sources")
 PART = ("warn", "Partly confirmed")
 ONE = ("warn", "Single source")
@@ -1066,12 +1067,12 @@ dict(es="novedades/gta-plus.html", en="pc-online/gta-plus.html",
  related=["pc-online/price-editions.html", "questions/buy-houses.html", "money/make-money.html"]),
 
 dict(es="novedades/actualizaciones-parches.html", en="pc-online/patch-notes-updates.html",
- reviewed=DEC16,
+ reviewed=DEC31,
  title="GTA 6 Patch Notes: Update 1.003.001 (December 8) and Every Fix",
  h1="GTA 6 patch notes: what each update fixes",
  desc="Official GTA 6 patch notes: update 01.003.001 from December 8, which unblocks three missions, and 01.003.000 from November 30 with 100+ fixes.",
  chip=OK,
- answer="The latest is 01.003.001, released December 8, 2026. Per Rockstar's official notes, it unblocks three story missions (Fully Catered, Power Play and The Cartel Heist) and fixes autosaves, Wanted levels and several graphics bugs, with no new content. The one before, 01.003.000 on November 30, brought 100+ fixes.",
+ answer="The latest is 01.003.001, released December 8, 2026. Per Rockstar's official notes, it unblocks three story missions (Fully Catered, Power Play and The Cartel Heist) and fixes autosaves, Wanted levels and several graphics bugs, with no new content. The one before, 01.003.000 on November 30, brought 100+ fixes. As of December 31, 2026 there is no later one; the January 4 date going around is press speculation (Game Rant, December 26), not a Rockstar announcement.",
  body="""<h2>Every update so far</h2>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Table (scroll for more)">
 <table>
