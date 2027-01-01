@@ -117,9 +117,9 @@ dict(es="preguntas/cambiar-jason-lucia.html", en="questions/switch-characters.ht
 dict(es="preguntas/cuanto-dura.html", en="questions/how-long-to-beat.html",
  title="How Long Is GTA 6? Story Length and 100% Completion Time",
  h1="How long is GTA 6?",
- desc="Rockstar's Rob Nelson put the main story at about 80 hours; reviewers report 50 to 70. What reviews say about 100% completion.",
+ desc="How long is GTA 6? About 65 hours for the story per Vandal, 50 to 80 per others, and 100 to 200 hours for 100% completion. Sourced.",
  chip=EST,
- answer="The main story takes roughly 50 to 80 hours depending on who's counting and how much you wander. Estimates for 100% completion run from about 200 to 300+ hours.",
+ answer="GTA 6 takes 50 to 80 hours for the main story alone (about 65 per Vandal, in a normal playthrough) and roughly 100 to 200 hours for 100% completion. These are early figures from the weeks after the Nov 19, 2026 launch and will shift as more players finish.",
  body="""<h2>What Rockstar said</h2>
 <p>Rob Nelson of Rockstar North told The New York Times that a full run of the main story took him about 80 hours, roughly double GTA V. He was describing a playthrough during development in February, as reported by Spanish outlet Vandal in August 2026, so the final game may differ.</p>
 <h2>What reviewers measured</h2>
@@ -130,13 +130,29 @@ dict(es="preguntas/cuanto-dura.html", en="questions/how-long-to-beat.html",
 <li><strong>MeriStation (Spanish), via Demócrata:</strong> 70 hours for the five chapters and 95 story missions, including some exploration; about 50 hours for the campaign alone.</li>
 </ul>
 <h2>What about 100%?</h2>
-<p>MeriStation's figure is about 200 hours. Push Square says a 100% save could take up to 300 hours or more; that's a single reviewer's estimate and depends on whether you use guides. Treat both as rough.</p>
-<p>Worried about missing something? Read up on <a href="endings-choices.html">endings and choices</a>. We'll update this page when player data is available.</p>""",
- sources=[(PSQ, "Push Square: Grand Theft Auto 6 review"),
+<p>Estimates for completing everything vary a lot. MeriStation (Spanish) took about 70 hours for its five chapters and 95 missions and puts 100% at about 200 hours; the same summary on Demócrata gives about 50 hours for the campaign alone. Vandal (Nov 18, 2026) gives no 100% figure, only “tens and tens of hours” of extra content.</p>
+<p><span class="chip warn">Unconfirmed</span> A roundup by Arkaia Corp (Nov 25, 2026) quotes HowLongToBeat averages, with few playthroughs logged: about 49 hours story only, about 70 with extras and about 100 at 100%, plus about 200 hours for the Platinum per PowerPyx. Treat them as third-party data that will move. Push Square's “up to 300 hours or more” is a single reviewer's estimate and depends on whether you use guides.</p>
+<h2>Summary by play style</h2>
+<table><thead><tr><th>Play style</th><th>Approx. hours</th><th>Source</th></tr></thead><tbody>
+<tr><td>Story only, direct</td><td>50-55</td><td>3DJuegos, Demócrata/MeriStation</td></tr>
+<tr><td>Story at a normal pace</td><td>60-65</td><td>Vandal (65), Push Square (60)</td></tr>
+<tr><td>Story plus plot side missions</td><td>80</td><td>Rob Nelson, Rockstar; Push Square</td></tr>
+<tr><td>100% (community average)</td><td>100-200</td><td>HowLongToBeat via Arkaia; MeriStation</td></tr>
+<tr><td>Everything, with Platinum</td><td>200+</td><td>PowerPyx (via Arkaia), Push Square (up to 300)</td></tr>
+</tbody></table>
+<h2>How many days will it take?</h2>
+<p>Our own arithmetic from the figures above: at 2 hours a day, about 65 hours of story is roughly 33 days and 100 hours is about 50; at 4 hours a day, about 17 and 25. A 200-hour 100% run is about 100 days at 2 hours a day.</p>
+<h2>How many missions?</h2>
+<p>Rockstar has not published an official total. MeriStation counts 95 missions across five chapters; see the breakdown in <a href="chapter-1-missions.html">how many chapters and missions GTA 6 has</a>.</p>
+<p>Worried about missing something? Read up on <a href="endings-choices.html">endings and choices</a>, how to <a href="replay-missions.html">replay missions</a> and what the <a href="trophies-achievements.html">Platinum trophy</a> asks for. You might also want to <a href="switch-characters.html">switch between Jason and Lucia</a>. We'll update the figures when more player data is available.</p>""",
+ sources=[("https://vandal.elespanol.com/noticia/2026322026/cuanto-dura-gta-6-esto-es-lo-que-te-llevara-llegar-al-final-de-su-historia-principal-en-una-partida-normal/", "Vandal (Spanish): How long GTA 6 takes in a normal playthrough (Nov 18, 2026)"),
+          ("https://arkaiacorp.com/blog/gta-6-cuanto-dura-historia-misiones-100", "Arkaia Corp (Spanish): GTA 6 length (Nov 25, 2026; HowLongToBeat, PowerPyx)"),
+          (PSQ, "Push Square: Grand Theft Auto 6 review"),
           (TK, "Kotaku: Grand Theft Auto 6 review"),
           ("https://vandal.elespanol.com/noticia/2026240004/cuanto-durara-gta-6-rockstar-habla-de-la-duracion-de-su-historia-y-apunta-al-doble-de-horas-que-gta-v/", "Vandal (Spanish): Rockstar on GTA 6's story length (Aug 28, 2026)"),
           ("https://www.3djuegos.com/juegos/grand-theft-auto-vi/analisis/analisis-gta-vi-videojuego-perfecto", "3DJuegos (Spanish): GTA VI review"),
           ("https://www.democrata.es/cultura/gta-vi-nota-10-analisis-cuanto-dura-historia/", "Demócrata (Spanish): MeriStation's review, 70 hours and 95 missions")],
+ reviewed=("2027-01-01", "Reviewed January 1, 2027"),
  related=["questions/endings-choices.html", "questions/chapter-1-missions.html", "questions/trophies-achievements.html"]),
 
 dict(es="preguntas/guardar-partida.html", en="questions/how-to-save.html",
